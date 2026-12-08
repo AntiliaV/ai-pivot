@@ -28,3 +28,5 @@ The two own projects are the **pacing project** (with Ernest Lo and Charles Dill
 ## Backup
 
 A private GitHub repository, `AntiliaV/ai-pivot`, committed and pushed through GitHub Desktop. Audio and video files are not backed up there (see `.gitignore`).
+
+The pacing explorer website's code is not in this folder: it lives in its own public repository, `AntiliaV/verifying-pacing-agreements` (see `3. Own projects/Pacing — verification vs invasiveness/2. Code/README.md`).
