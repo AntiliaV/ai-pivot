@@ -302,7 +302,6 @@ All scores reflect our judgement, based on the sources listed on each tool's pag
 - **H100-equivalent:** A unit for counting AI chips of different types. One H100-equivalent is the computing power of one Nvidia H100, a widely used AI chip.
 - **Frontier:** The most capable AI models at a given time, and the large-scale computing needed to build them.
 - **Training:** Building an AI model by running very large computations over data. A training run is one such computation, and training frontier models requires very large numbers of chips.
-- **Inference:** Running an AI model that has already been trained, for example to answer requests. Data centres limited to inference can run existing models but cannot train new ones.
 - **AI chip:** A specialised processor built for AI computations. Advanced AI chips are made by a handful of firms.
 - **Lithography machine:** A machine that prints circuit patterns onto chips. Very few firms make the most advanced ones.
 - **Cluster:** A group of AI chips connected so that they can work together on one task.
