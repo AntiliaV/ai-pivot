@@ -14,10 +14,6 @@ Committed the interface redesign made with ChatGPT (presentation only, plus a se
 
 Implemented the 25 November decisions in the site: new introduction, tools introduction and package section; trade-off map and `chart.js` removed (`chart.js` to `Archive/_to_delete/`). The invasiveness limit now covers each tool's whole chain of supporting measures, so at Medium and Low the bandwidth cap is left out (physical chip inspection is Heavy). "Foundation" renamed "supporting measure"; validator reads dependency reasons from the Supporting measures list. *Why:* to match `Website text.md`. Touched: `2. Code/pacing-explorer/` (four commits).
 
-### 2026-11-22 — Pacing explorer website: version 2 built
-
-Rebuilt the pacing explorer for five tools (FlexHEGs removed): a main page, five tool pages, and a validator that fails if site text, scores, stances, readiness or sources differ from `Website text.md` and the mappings. *Why:* a short site for policymakers whose every word and score traces to a source. Touched: `3. Own projects/Pacing — verification vs invasiveness/2. Code/pacing-explorer/` (four commits, not yet pushed). Open questions are in the session summary.
-
 ### 2026-11-25 — Pacing website: trade-off map removed; stricter package rule; ChatGPT draft archived
 
 Removed the trade-off map from the site (judged unhelpful). The package builder's invasiveness limit now also applies to supporting measures: a tool whose required support exceeds the limit is left out, with the reason given. New introduction and package text. The earlier ChatGPT version of the site and its rewritten text were moved to `Archive/` (it changed the content; a UI-only redesign is to replace it). Touched: `Website text.md`, `2. Code/pacing-explorer/`.
@@ -29,6 +25,10 @@ Dropped readiness (all five tools are available now), the "Where it acts" tag an
 ### 2026-11-23 — Pacing mappings: effectiveness reframed as relevance to pacing
 
 Effectiveness now asks how many routes to capability progress the rule a tool verifies would close if fully respected, shown as "Relevance to pacing". *Why:* verification tools do not slow AI development themselves; the old wording penalised tools for only providing information. Ledger and inspections 2→3. Touched: `Scoring method.md`, the six mappings, `Website text.md`.
+
+### 2026-11-22 — Pacing explorer website: version 2 built
+
+Rebuilt the pacing explorer for five tools (FlexHEGs removed): a main page, five tool pages, and a validator that fails if site text, scores, stances, readiness or sources differ from `Website text.md` and the mappings. *Why:* a short site for policymakers whose every word and score traces to a source. Touched: `3. Own projects/Pacing — verification vs invasiveness/2. Code/pacing-explorer/` (four commits, not yet pushed). Open questions are in the session summary.
 
 ### 2026-11-22 — Pacing website: FlexHEGs dropped; Claude outputs folder moved
 
