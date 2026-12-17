@@ -51,7 +51,7 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 **Scoring (her point 5).**
 
 - **Read the comparison** (`4. Drafting/Scoring criteria in other projects (review).md`) and decide, with Ernest and Charles, among its options A–G. Claude's suggested order: fix the setting the scores apply to (national law or an agreement between states) before anything else; borrow existing scales for readiness and invasiveness; three people score independently; then the rest.
-- Seven PDFs filed in `0. Inputs/*Readings/` on 17 Dec and read (depth stated in the comparison). **Still to find:** Bonin et al. (2020) and the IPNDV working-group paper (2019); links are in section 6 of the comparison.
+- Eight PDFs filed in `0. Inputs/*Readings/` on 17 Dec and read (depth stated in the comparison). Bonin et al. (2020) is the only one not found; optional, since nothing in the options rests on it (link in section 6 of the comparison).
 
 **Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
 
