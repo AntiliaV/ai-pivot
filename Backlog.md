@@ -42,16 +42,19 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
   2. Claude's classifications on the site, all filled from the proposal texts and tool pages: the strategic-differences table (Table 1); the chart positions (Figure 1); the rule-to-mechanism table (Table 2); the "Proposals that impose it" and tool columns of the rules summary (Table 3); the `routes` field per tool.
   3. That part 2 of Amodei's essay makes capability evaluation Core in his column.
   4. What he meant by linking the methods in the tools to his articles (each tool page has an empty "long-form article" link waiting for his addresses), and how he wants to contribute to the public repository. Both asked on 10 Dec, unanswered.
+  5. The objectives draft (`4. Drafting/Verification objectives by rule (draft for review).md`), in particular its lists for release gating and for limits on AI improving AI, which rest least on the tool pages, and the conditions in brackets.
+  6. Whether to add one tool for hidden capacity next ("detecting undeclared sites": satellite and power monitoring, intelligence, whistleblowers), and score it first under the revised scoring method.
+  7. With Charles too: the scoring package (see "Scoring" below), which needs a call.
 
 **Package builder, second version (scope agreed 17 Dec, `Decisions.md`).** It should answer three questions: what verifying one rule takes; what verifying a whole proposal takes; what package is feasible under given constraints.
 
-- **Review the objectives draft** (`4. Drafting/Verification objectives by rule (draft for review).md`): six rules, each broken into four to six things that must be established, with the tool that establishes each. Its four questions at the end are for Antilia and Ernest. No code until it is agreed.
+- **Objectives draft** (`4. Drafting/Verification objectives by rule (draft for review).md`): six rules, each broken into four or five things that must be established, with the tool that establishes each and on what condition. Revised on 17 Dec after Antilia's review; its remaining questions are for Ernest ("To ask Ernest", 5 and 6). To decide: start the builder on this structure now, with the two model-level lists marked provisional, or wait for Ernest.
 - Then, in order: an evidence-source field per tool; the builder rebuilt around the three questions, with manual selection of tools and coverage shown by objective; a fuller text export.
 
 **Scoring (her point 5).**
 
-- **Read the comparison** (`4. Drafting/Scoring criteria in other projects (review).md`) and decide, with Ernest and Charles, among its options A–G. Claude's suggested order: fix the setting the scores apply to (national law or an agreement between states) before anything else; borrow existing scales for readiness and invasiveness; three people score independently; then the rest.
-- Eight PDFs filed in `0. Inputs/*Readings/` on 17 Dec and read (depth stated in the comparison). Bonin et al. (2020) is the only one not found; optional, since nothing in the options rests on it (link in section 6 of the comparison).
+- **Review the draft revision of the scoring method** (`4. Drafting/Scoring method.md`, section "Proposed revision (draft, not in force)"), then take it to Ernest and Charles. It is the package Antilia chose on 17 Dec from the comparison (`4. Drafting/Scoring criteria in other projects (review).md`): one setting (an agreement between states) with a tag for tools that also work under national law; tags for evidence source and deployment requirement; five defined levels per criterion, with borrowed scales for readiness and invasiveness; three people score independently and confidence is read off their agreement; relevance to pacing replaced by the objectives mapping; criteria not split.
+- Eight PDFs filed in `0. Inputs/*Readings/` on 17 Dec and read (depth stated in the comparison). Bonin et al. (2020) was read in the browser; its PDF is not in the folder.
 
 **Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
 
