@@ -34,24 +34,36 @@
 
 With Ernest Lo and Charles Dillon; at least one day a week. The project's conversation is in the pacing.tech Slack (#q12 and the DM with Ernest; `CLAUDE.md`, "Slack"). Call notes: `3. Own projects/Pacing — verification vs invasiveness/1. Notes & call notes/Call notes.md`. *Rewritten on 17 Dec 2026 from the Slack record. The October items (map one procedure end to end; draft the output format) are done: six background mappings and the public explorer site exist.*
 
-**Pacing explorer MVP (Ernest's ask, DM 11 Dec; built 17 Dec, logged in `Decisions.md`).** Left to do:
+**Pacing explorer (Ernest's ask, DM 11 Dec; MVP built and reviewed in four rounds on 17 Dec, logged in `Decisions.md`; live).**
 
-- **Push the three site commits** in GitHub Desktop (Push origin); that publishes the new version. GitHub Desktop may first say it cannot find the repository, because the folder moved up one level: click Locate and choose `~/Developer/verifying-pacing-agreements`.
-- **Check Claude's classifications** on the site, with Ernest: the Verifies / Helps / — cells of the rules-by-tools table, the five positions on the "Where the proposals sit" chart, and the `routes` field per tool (which routes to more capable AI each reaches). Also confirm that part 2 of Amodei's essay makes capability evaluation Core in his column (which moved it to rank 2).
-- **Reply to Ernest's 11 Dec message** with what changed (unanswered as of 17 Dec). Two of her 10 Dec questions are also still unanswered by him: what he meant by linking the methods in the tools to his articles (the site now has an empty per-tool "long-form article" link waiting for his addresses), and how he can contribute to the public repository.
-- **Check Claude's classifications** also in the strategic-differences table (Table 1), the rule-to-mechanism table (Table 2: which rules each proposal imposes and the verification it names, in its own terms) and the "Proposals that impose it" column of the rules summary (Table 3), all filled from the proposal texts.
+- **Reply to Ernest's 11 Dec message** with what changed (unanswered as of 17 Dec).
+- **To ask Ernest** (one list, so nothing is asked twice):
+  1. Does the group know Koopmanschap & Barten (June 2026), "How to Catch a GPU"? It maps eight proposals onto about thirty verification policies in tables close to the site's Tables 2 and 4, so the novelty of those tables is not established.
+  2. Claude's classifications on the site, all filled from the proposal texts and tool pages: the strategic-differences table (Table 1); the chart positions (Figure 1); the rule-to-mechanism table (Table 2); the "Proposals that impose it" and tool columns of the rules summary (Table 3); the `routes` field per tool.
+  3. That part 2 of Amodei's essay makes capability evaluation Core in his column.
+  4. What he meant by linking the methods in the tools to his articles (each tool page has an empty "long-form article" link waiting for his addresses), and how he wants to contribute to the public repository. Both asked on 10 Dec, unanswered.
+
+**Package builder, second version (scope agreed 17 Dec, `Decisions.md`).** It should answer three questions: what verifying one rule takes; what verifying a whole proposal takes; what package is feasible under given constraints.
+
+- **Review the objectives draft** (`4. Drafting/Verification objectives by rule (draft for review).md`): six rules, each broken into four to six things that must be established, with the tool that establishes each. Its four questions at the end are for Antilia and Ernest. No code until it is agreed.
+- Then, in order: an evidence-source field per tool; the builder rebuilt around the three questions, with manual selection of tools and coverage shown by objective; a fuller text export.
+
+**Scoring (her point 5).**
+
+- **Read the comparison** (`4. Drafting/Scoring criteria in other projects (review).md`) and decide, with Ernest and Charles, among its options A–F (tighten the scales; split merged criteria; add tags; replace "Relevance to pacing" by the objectives mapping; three scorers and a lab-side view on invasiveness; show confidence).
+- **Save the source PDFs** listed at the end of that file in `0. Inputs/*Readings/` (Claude could not download them: no route to arXiv or OSTI from the shell). Then Claude checks the five sources it read only through a summarising tool.
 
 **Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
 
 1. Show how representative the five chosen proposals are. Done on 17 Dec as a 3 × 3 chart (how far a proposal slows the frontier × who it binds), in place of a soft-to-hardcore spectrum. Ernest's wider point stands: many current proposals are US bills; a workflow that quickly analyses any new proposal would remove the need to justify the choice (see "Later" below).
 2. Align with Rethink Priorities' five policy strategies (their note is in `0. Inputs/`). Done on 17 Dec as the rules section (six rules: Rethink's five, with "approved training" added and "deployment lag" widened to release gating) and a rules-by-tools table. Ernest doubts Rethink's list is comprehensive: the list is marked as a working one; extend it as proposals are added.
 3. Amodei's part 2 essay. Done on 17 Dec: one entry covering both essays, part 1's three steps kept on their own; capability evaluation is now Core in his column. To confirm with Ernest.
-4. Refine the package builder. Done on 17 Dec (rule to verify, what it asks for, blind spots, copy as text); further refinements as Ernest reacts.
-5. Make the policy scoring less arbitrary. Partly done on 17 Dec: the rubric row now appears under every score, and the site's README explains how a score is produced (rubric → mapping → validator) so a reader or an AI scorer can follow it. Still open: how taxonomy construction and policy scoring are done in other projects.
+4. Refine the package builder. First round done on 17 Dec (rule to verify, what it asks for, who would work around it, blind spots, copy as text); second version scoped (see above).
+5. Make the policy scoring less arbitrary. Partly done on 17 Dec: the rubric row appears under every score, the site's README explains how a score is produced, and a first comparison with other projects exists (see "Scoring" above). Still open: the group's decision, and re-scoring.
 
 **Later (Ernest, 11 Dec): an AI workflow that ingests a proposal, lists its rules or strategies, and records whether it names verification mechanisms or leaves them unsaid.** For both the verification work and the megapaper. `core (provisional)`: Ernest asked for the MVP first.
 
-- Research plan readings still open (section 3, verification, monitoring and enforcement): Wasil et al. (2024) in full (the executive summary is read), and optionally Ansari (2026). `if-time`
+- Research plan readings still open (section 3, verification, monitoring and enforcement): Wasil et al. (2024) in full (the executive summary is read), and optionally Ansari (2026), which is one of the sources in the scoring comparison. `if-time`
 
 ### 1.2 AI character evaluation: altruism in AI agents `evals` `if-time`
 
