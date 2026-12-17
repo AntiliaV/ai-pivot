@@ -34,17 +34,20 @@
 
 With Ernest Lo and Charles Dillon; at least one day a week. The project's conversation is in the pacing.tech Slack (#q12 and the DM with Ernest; `CLAUDE.md`, "Slack"). Call notes: `3. Own projects/Pacing — verification vs invasiveness/1. Notes & call notes/Call notes.md`. *Rewritten on 17 Dec 2026 from the Slack record. The October items (map one procedure end to end; draft the output format) are done: six background mappings and the public explorer site exist.*
 
-**Ernest's near-term ask (DM, 11 Dec 2026): ideas for a minimal version (MVP) of the explorer site.** What to include, at what level of detail, what is missing, from the point of view of a policymaker new to pacing verification. His test: someone in the pacing circle opens it and knows at once what it does and what it is for. Not every proposal or mechanism is needed. Feeds Gavin's megapaper (deadlines table).
+**Pacing explorer MVP (Ernest's ask, DM 11 Dec; built 17 Dec, logged in `Decisions.md`).** Left to do:
 
-- **Reply to Ernest's 11 Dec message** (unanswered as of 17 Dec). Two of her 10 Dec questions are also still unanswered by him: what he meant by linking the methods in the tools to his articles, and how he can contribute to the public repository.
+- **Push the three site commits** in GitHub Desktop (Push origin); that publishes the new version. GitHub Desktop may first say it cannot find the repository, because the folder moved up one level: click Locate and choose `~/Developer/verifying-pacing-agreements`.
+- **Check Claude's classifications** on the site, with Ernest: the Verifies / Helps / — cells of the rules-by-tools table, the five positions on the "Where the proposals sit" chart, and the `routes` field per tool (which routes to more capable AI each reaches). Also confirm that part 2 of Amodei's essay makes capability evaluation Core in his column (which moved it to rank 2).
+- **Reply to Ernest's 11 Dec message** with what changed (unanswered as of 17 Dec). Two of her 10 Dec questions are also still unanswered by him: what he meant by linking the methods in the tools to his articles (the site now has an empty per-tool "long-form article" link waiting for his addresses), and how he can contribute to the public repository.
+- Open question for the MVP: the site has both "What to expect from the other side" (the trailing state's response per tool) and the new "Blind spots" list (every actor expected to work around the package). They overlap; decide whether to keep both.
 
 **Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
 
-1. Show how representative the five chosen proposals are of the pacing space (her idea: a spectrum from soft to hardcore on pacing). Ernest: many current proposals are US bills; widen the scope, or build a workflow that quickly analyses any new proposal, which may remove the need to justify the choice.
-2. Align with Rethink Priorities' five policy strategies (compute cap, deployment lag, pause, rules on AI improving itself, price-based benchmarks; their note is in `0. Inputs/`): add a section on pacing strategies between the proposals and the tools, and a table of which tools apply to which strategy. Ernest agrees with the three levels (proposal → rules or strategies → verification or enforcement mechanism) but doubts Rethink's list is comprehensive.
-3. Amodei's part 2 essay: Ernest suggests a combined "Dario v2" entry that also keeps what part 1 said on its own. This affects which tools count as core to each proposal.
-4. Refine the package builder (built from a single Claude prompt). This is Ernest's near-term ask, above.
-5. Make the policy scoring less arbitrary: learn how taxonomy construction and policy scoring are done in other projects. Ernest: whatever the method, write it down so readers and an AI scorer can follow it, and keep it quick to adapt when it changes.
+1. Show how representative the five chosen proposals are. Done on 17 Dec as a 3 × 3 chart (how far a proposal slows the frontier × who it binds), in place of a soft-to-hardcore spectrum. Ernest's wider point stands: many current proposals are US bills; a workflow that quickly analyses any new proposal would remove the need to justify the choice (see "Later" below).
+2. Align with Rethink Priorities' five policy strategies (their note is in `0. Inputs/`). Done on 17 Dec as the rules section (six rules: Rethink's five, with "approved training" added and "deployment lag" widened to release gating) and a rules-by-tools table. Ernest doubts Rethink's list is comprehensive: the list is marked as a working one; extend it as proposals are added.
+3. Amodei's part 2 essay. Done on 17 Dec: one entry covering both essays, part 1's three steps kept on their own; capability evaluation is now Core in his column. To confirm with Ernest.
+4. Refine the package builder. Done on 17 Dec (rule to verify, what it asks for, blind spots, copy as text); further refinements as Ernest reacts.
+5. Make the policy scoring less arbitrary. Partly done on 17 Dec: the rubric row now appears under every score, and the site's README explains how a score is produced (rubric → mapping → validator) so a reader or an AI scorer can follow it. Still open: how taxonomy construction and policy scoring are done in other projects.
 
 **Later (Ernest, 11 Dec): an AI workflow that ingests a proposal, lists its rules or strategies, and records whether it names verification mechanisms or leaves them unsaid.** For both the verification work and the megapaper. `core (provisional)`: Ernest asked for the MVP first.
 
