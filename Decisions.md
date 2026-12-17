@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-17 — Pacing explorer: review round 4 (rule-to-mechanism table; ranked summaries; tool pages)
+
+Section 03 renamed "What kind of verification does each proposal entail?" and restructured: a table that links each rule a proposal imposes to the verification the proposal itself names, with "Checks?" where it names none (no Core/Partial/Option brackets, no mapping to our tools); the rules section folded in as a ranked summary of the most popular rules, with the proposals that impose each; the centrality matrix shown as a ranked summary of the most core tools. Both summaries are computed on the page and show a fixed top five, agreed as the way these tables scale. Tool pages: no "Tool n of N", no switcher, overview reduced to the two flat boxes, expected behaviours its own section. The rule-to-mechanism cells and the "proposals that impose it" column are Claude's reading of the proposal texts. Touched: `Website text.md`, the guide, the public repository (one commit).
+
 ### 2026-12-17 — Pacing explorer: review round 3; package page sections merged; chart kept; Amodei part 2 filed
 
 Applied Antilia's third round: the proposals section now has three subsections (proposals considered; a new table of strategic differences, filled by Claude from the proposal texts; invasiveness differences, the chart renamed); captions are small, centred, just above each table or figure; wide tables say "Scroll →". Decided to merge "What to expect from the other side" into one "Who would work around it" list by actor with reasons (Blind spots keep the routes), and to keep the chart as it is (four proposals at "stop on frontier training" is the selection, not an error). Saved Amodei's part 2 essay in the pacing project's `0. Inputs/*Readings/`. Touched: `Website text.md`, the guide, the public repository (one commit).

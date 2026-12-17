@@ -39,7 +39,7 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 - **Push the three site commits** in GitHub Desktop (Push origin); that publishes the new version. GitHub Desktop may first say it cannot find the repository, because the folder moved up one level: click Locate and choose `~/Developer/verifying-pacing-agreements`.
 - **Check Claude's classifications** on the site, with Ernest: the Verifies / Helps / — cells of the rules-by-tools table, the five positions on the "Where the proposals sit" chart, and the `routes` field per tool (which routes to more capable AI each reaches). Also confirm that part 2 of Amodei's essay makes capability evaluation Core in his column (which moved it to rank 2).
 - **Reply to Ernest's 11 Dec message** with what changed (unanswered as of 17 Dec). Two of her 10 Dec questions are also still unanswered by him: what he meant by linking the methods in the tools to his articles (the site now has an empty per-tool "long-form article" link waiting for his addresses), and how he can contribute to the public repository.
-- **Check Claude's classifications** also in the new strategic-differences table (Table 1), filled from the proposal texts.
+- **Check Claude's classifications** also in the strategic-differences table (Table 1), the rule-to-mechanism table (Table 2: which rules each proposal imposes and the verification it names, in its own terms) and the "Proposals that impose it" column of the rules summary (Table 3), all filled from the proposal texts.
 
 **Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
 

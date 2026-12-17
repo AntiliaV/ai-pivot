@@ -21,13 +21,13 @@
 
 ## 3. Layout and format
 
-1. **Order of the main page:** title; executive summary box; numbered sections (01 Introduction, then proposals, how central each tool is, rules, tools, package explorer, appendix). Section numbers and the contents list must agree. Subsections have bold run-in titles (h3): in the proposals section, "Pacing proposals considered", "Strategic differences between proposals", "Invasiveness differences between proposals".
+1. **Order of the main page:** title; executive summary box; numbered sections (01 Introduction; 02 Pacing proposals; 03 What kind of verification does each proposal entail?; 04 Verification interventions; 05 the package explorer; 06 Appendix). Section numbers and the contents list must agree. Subsections have bold run-in titles (h3): in 02, "Pacing proposals considered", "Strategic differences between proposals", "Invasiveness differences between proposals"; in 03, "What each proposal says and leaves unsaid", then the two summaries (rules, then tools).
 2. **Executive summary:** a boxed block under the title (pale green fill, dark green border), two paragraphs, then the three policy questions as flat, full-width rows, each a link to its section.
 3. **Headings never balance their line breaks** (`text-wrap: balance` is not used). Titles run to the full width of the text column.
 4. **Boxes are flat and full width**, one per row (tool cards, policy questions). No tall boxes dividing the page into columns.
 5. **Legends list one entry per line.**
 6. **Tables and the figure on the main page are numbered** ("Table 1 · Title", "Figure 1 · Title"), in page order. The caption is a single small, centred line in the sans-serif face, **just above** the table or figure, for tables and figures alike (settled 17 Dec 2026: above, not underneath). A caption is never a subsection title: the subsection has its own heading, and the caption names what the table shows, not the subsection's name. No sentence introduces a captioned table; the caption and the column headings do that. Tool pages and the appendix key are not numbered.
-7. **Cells with several items are bulleted**, each item starting with a capital. In the drafting file and the data the items are separated by "; "; the page renders the list. Column titles are written as the reader's question or choice where that reads naturally ("How to handle software progress", "Keep or remove the physical capacity to accelerate").
+7. **Cells with several items are bulleted**, each item starting with a capital; group labels inside a cell ("Part 1", "Part 2") sit above their bullets, not among them. In the drafting file and the data the items are separated by "; "; the page renders the list. Column titles are written as the reader's question or choice where that reads naturally ("How to handle software progress", "Keep or remove the physical capacity to accelerate").
 8. **Tool names in tables are links** to the tool's page.
 9. **Charts show the data as a list where it is read as one** (the proposals in each cell of Figure 1 are bullets).
 10. **Colours:** the existing palette only (ink, paper, line, muted, link, the greens of the badges and the summary box). Badges: dark green for the strongest category (Core), pale green for the middle (Partial), dashed for the weakest (Option), a dash for none.
@@ -40,6 +40,9 @@
 17. **Defined terms** are marked with a dotted underline and explained on hover or tap; the glossary is the single list of them.
 18. **The package page** keeps this order: the tools (chain and cards); why this package; who would work around it (by actor, with reasons); what it asks for; blind spots (routes only); how this was worked out (collapsed); copy as text. Its choices (rule, priorities, limit) travel in the address, nothing is stored in the browser.
 19. **Appendix** blocks ("How we score", "Glossary") are collapsed by default and open for printing.
+20. **Summaries that rank are computed, not written, and show a fixed number of rows** (`topN` in the data, 5). The tools most core across proposals are ranked from the centrality matrix; the most popular rules from the count of proposals that impose them. The source tables hold every row; the page shows the top. This is how a per-proposal or per-tool table stays readable as the site grows.
+21. **A rule-to-mechanism table draws the link.** Where a proposal names the verification for a rule, an arrow leads from the rule to a dark-green pill with the mechanism in the proposal's own terms; where it names none, the arrow runs on to a dashed "Checks?" box in the last column. No Core/Partial/Option brackets in that table, and no mapping to our tools: it records what the text says.
+22. **Tool pages:** no "Tool n of N" line and no tool switcher; the breadcrumb and the previous/next links are the navigation. Section order: Introduction; Overview (only the two flat full-width boxes, What it achieves and What it costs); Contribution to pacing; Expected behaviours; Failure scenarios; Regulatory burden; Sources.
 
 ## 4. Process
 
