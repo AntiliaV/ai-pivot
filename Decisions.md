@@ -6,6 +6,14 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-17 — Rethink material filed; pacing backlog rewritten from Slack; Slack section added to CLAUDE.md
+
+Filed Rethink Priorities' note on the policies they will evaluate (pacing project `0. Inputs/`) and the email thread arranging the 27 Nov call (new talk folder); added Jack Malde, Kieran Keohane and Gavin Leech to `Contacts.md`. Rewrote Backlog §1.1 from #q12 and the DM with Ernest; deleted the October items as done (six mappings, the explorer site). *Why:* the Rethink work and the December exchange with Ernest had no trace in the folder. Added a "Slack" section to `CLAUDE.md` so sessions know where the project's conversation lives.
+
+### 2026-11-27 — Call with Jack Malde (Rethink Priorities), with Ernest
+
+Rethink is assessing the economic impact of ways the US could pace frontier AI (five policy groups; note in the pacing project's `0. Inputs/`). Outcome, from Ernest's summary in #q12: introductions only; they see the verification work as complementary and may need it later; collaboration likely as both mature. *Reconstructed on 17 Dec from Slack.* Touched: new talk folder, `Contacts.md`.
+
 ### 2026-12-08 — Pacing explorer: one public repository for the code; drafting stays private
 
 The public repository `AntiliaV/verifying-pacing-agreements` is now the only copy of the site's code, including the self-checks, validator and README (reverses the 26 November split; no reason to keep them private). The drafting text and mappings stay private here; the validator reads their location, and the text the site leaves out, from a git-ignored settings file. *Why:* the private and public copies had already drifted, and three copies made every change ambiguous. Touched: both site folders to `Archive/` (agreed), pointer in `2. Code/README.md`, `CLAUDE.md`, `README.md`, the public repository.

@@ -12,7 +12,13 @@
 
 **Edmund** (surname to add) — Oxford AI Safety Initiative; works on AI character evaluations. Not yet contacted.
 
-**Ernest Lo** — collaborator on the pacing project; has worked before on precursors to its question.
+**Kieran Keohane** — Rethink Priorities; works with Jack Malde on the economic analysis of US pacing policies. Copied on the emails arranging the 27 Nov 2026 call. Not spoken to directly.
+
+**Gavin Leech** — Arb Research; started the pacing.tech project (Ernest: "the main guy that started all this"). In December 2026 he called for a "megapaper" assessing all pacing proposals in circulation, due early to mid January 2027, with about eight contributors including Ernest. Not met directly; she has been copied on emails with him.
+
+**Ernest Lo** — collaborator on the pacing project; has worked before on precursors to its question. Based in London, works partly US hours. Day-to-day planning happens in the pacing.tech Slack (#q12 and their DM; see `CLAUDE.md`, "Slack"). His own site is the Pacing Verification Atlas (AI-generated).
+
+**Jack Malde** — Rethink Priorities; leads, with Kieran Keohane, a project assessing the economic impact of ways the US could pace frontier AI. Introduced by Nowe in November 2026. Call on 27 Nov 2026 with Ernest: introductions, and their work is complementary to the verification work. He sent a two-page note on the policies they will evaluate. Notes: `0. Inputs & context/4. Talks & conversations/2026-11-27 — Call with Jack Malde (Rethink Priorities)/`.
 
 **Nowe (Nikola) Moore** — also written "Nicola". Facilitator of her BlueDot AGI Strategy course (September 2026); co-author of *Pacing the Frontier: A Framework & Research Agenda* (Douglas et al., 2026) and connected to the pacing working group. Call on 7 Oct 2026: suggested grantmaking as a good fit, recommended the pacing project's question 12, the BlueDot Frontier AI Governance course and blogging, and offered to review her writing and introduce Tom. Notes: `0. Inputs & context/4. Talks & conversations/2026-10-07 — Call with Nowe (Nikola) Moore/`.
 

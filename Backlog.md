@@ -12,6 +12,7 @@
 
 | Date | What | Path | Status | Source of the date (checked) |
 |----|----|----|----|----|
+| **Early–mid Jan 2027** | **Gavin Leech's pacing "megapaper"**: assesses all pacing proposals in circulation, possibly with interactive tools; about eight contributors, including Ernest. Not hers to deliver, but Ernest wants the verification work solid enough to feed into it, and his near-term ask is the MVP (Backlog §1.1). | `governance` | Ernest's ask is in §1.1 | Ernest's DM, 11 Dec 2026 (read 17 Dec) |
 | Late Nov 2026 | LENS Academy intermediate courses. Tom: new, quality unknown, low bar, worth trying. | `general` | Not checked | Her transition plan |
 | Opens ~Dec 2026 | SPAR Spring 2027 (part-time research projects with a mentor). The previous round's applications were open for three weeks. | `evals` `governance` | Watch for the opening | sparai.org: "Spring 2027 applications open around December" (27 Oct 2026) |
 | Dec 2026 or 2 Feb–6 Mar 2027 | MARS (part-time research programme, Cambridge; has a governance track). Her plan says 2 Feb–6 Mar 2027; the saved `MARS.pdf` says the next cohort (MARS VI) runs in December 2026, with an expression of interest. | `governance` | **Dates disagree: to check** | Her transition plan; `MARS.pdf` (saved July 2026) |
@@ -31,11 +32,23 @@
 
 ### 1.1 Pacing project: verification vs invasiveness `governance` `core`
 
-With Ernest Lo and Charles Dillon; at least one day a week. Notes: `3. Own projects/Pacing — verification vs invasiveness/1. Notes & call notes/Call notes.md`. *Pruned with Antilia on 27 Oct.*
+With Ernest Lo and Charles Dillon; at least one day a week. The project's conversation is in the pacing.tech Slack (#q12 and the DM with Ernest; `CLAUDE.md`, "Slack"). Call notes: `3. Own projects/Pacing — verification vs invasiveness/1. Notes & call notes/Call notes.md`. *Rewritten on 17 Dec 2026 from the Slack record. The October items (map one procedure end to end; draft the output format) are done: six background mappings and the public explorer site exist.*
 
-- **Map the chosen verification procedure end to end** (chosen by 27 Oct): its touch points, what it needs from the labs, the incentives and the trade-offs. Then repeat for about five high-impact procedures. *Which procedure was chosen isn't recorded in the folder yet.*
-- **Still open from the 21 Oct goals:** draft what the output should include and in what format, aimed at being easy for policymakers to use (AI 2040 given as an example); write down what she thinks the gaps in the field are; write down any broad ideas for the project.
-- **Research plan readings still open** (section 3, verification, monitoring and enforcement): Wasil et al. (2024) in full (the executive summary is read), and optionally Ansari (2026).
+**Ernest's near-term ask (DM, 11 Dec 2026): ideas for a minimal version (MVP) of the explorer site.** What to include, at what level of detail, what is missing, from the point of view of a policymaker new to pacing verification. His test: someone in the pacing circle opens it and knows at once what it does and what it is for. Not every proposal or mechanism is needed. Feeds Gavin's megapaper (deadlines table).
+
+- **Reply to Ernest's 11 Dec message** (unanswered as of 17 Dec). Two of her 10 Dec questions are also still unanswered by him: what he meant by linking the methods in the tools to his articles, and how he can contribute to the public repository.
+
+**Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
+
+1. Show how representative the five chosen proposals are of the pacing space (her idea: a spectrum from soft to hardcore on pacing). Ernest: many current proposals are US bills; widen the scope, or build a workflow that quickly analyses any new proposal, which may remove the need to justify the choice.
+2. Align with Rethink Priorities' five policy strategies (compute cap, deployment lag, pause, rules on AI improving itself, price-based benchmarks; their note is in `0. Inputs/`): add a section on pacing strategies between the proposals and the tools, and a table of which tools apply to which strategy. Ernest agrees with the three levels (proposal → rules or strategies → verification or enforcement mechanism) but doubts Rethink's list is comprehensive.
+3. Amodei's part 2 essay: Ernest suggests a combined "Dario v2" entry that also keeps what part 1 said on its own. This affects which tools count as core to each proposal.
+4. Refine the package builder (built from a single Claude prompt). This is Ernest's near-term ask, above.
+5. Make the policy scoring less arbitrary: learn how taxonomy construction and policy scoring are done in other projects. Ernest: whatever the method, write it down so readers and an AI scorer can follow it, and keep it quick to adapt when it changes.
+
+**Later (Ernest, 11 Dec): an AI workflow that ingests a proposal, lists its rules or strategies, and records whether it names verification mechanisms or leaves them unsaid.** For both the verification work and the megapaper. `core (provisional)`: Ernest asked for the MVP first.
+
+- Research plan readings still open (section 3, verification, monitoring and enforcement): Wasil et al. (2024) in full (the executive summary is read), and optionally Ansari (2026). `if-time`
 
 ### 1.2 AI character evaluation: altruism in AI agents `evals` `if-time`
 

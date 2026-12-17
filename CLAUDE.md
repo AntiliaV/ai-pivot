@@ -106,6 +106,17 @@ The folder is backed up to a private GitHub repository (`AntiliaV/ai-pivot`, rem
 
 The pacing project's website ("Verifying agreements to pace AI") has its own **public** GitHub repository, `AntiliaV/verifying-pacing-agreements`, at `/Users/antilia/Developer/verifying-pacing-agreements/verifying-pacing-agreements/` on her Mac. It is the only copy of the site's code (pages, self-checks, validator); this folder keeps only the private drafting material it copies from (`4. Drafting/`: `Website text.md`, the background mappings, `Scoring method.md`). Same rule there: Claude commits, Antilia pushes, and pushing publishes the change on the live site. Everything committed there is public, so nothing personal and nothing from `4. Drafting/` goes in; its private instructions for Claude are in its git-ignored `CLAUDE.local.md`. Decisions and to-dos about the site still go in this folder's `Decisions.md` and `Backlog.md`.
 
+### Where the pacing project talks: the pacing.tech Slack
+
+The pacing project's day-to-day conversation lives in the **pacing.tech Slack**, reached through the Slack connector; the folder holds no copy of it. Two places matter:
+
+- **#q12** (private channel, ID `C0C5F7V8GCV`): the group channel for question 12, with Ernest Lo, Charles Dillon and Nowe (Nikola) Moore. The choice of proposals and tools, the shape of the output and the Rethink Priorities connection were all settled here.
+- **The DM with Ernest Lo** (ID `D0C8XH919S8`): one-to-one planning and his asks.
+
+The group's shared working document is a Google doc (linked in #q12 on 14 Oct 2026) with a tab per person; Ernest's "Research plan" tab holds the reading list. Ernest's own site is the Pacing Verification Atlas (`pacing-atlas.acacianimrod.chatgpt.site`, AI-generated); Antilia's is the public explorer (above).
+
+Slack is a source to **read**. Read both places, since an ask in the DM may answer a question raised in the channel. What it yields is filed like any other input, with the message date: to-dos and asks to `Backlog.md`, decisions to `Decisions.md`, people to `Contacts.md`, and a summary to `4. Talks & conversations/` when a Slack message is the only record of a call. Never post, react or draft in Slack unless Antilia asks for it in that turn, and show her any message before it is sent.
+
 ------------------------------------------------------------------------
 
 ## Part 2: How to work with Antilia
