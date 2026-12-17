@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-17 — Table 3: tool columns computed from the objectives; invasiveness change goes to the group as drafted
+
+Antilia agreed to replace Table 3's two tool columns by computed ones: what all the tools together establish for a rule (count, tools, link to the part-by-part view) and the parts no tool establishes. *Why:* the objectives tables are then the only statement of which tools bear on a rule, so the home page and the package page cannot disagree, and a new tool or rule changes the table without editing. She also accepted the three choices of the first increment, and is comfortable taking the narrower definition of invasiveness (compliance effort moved to a tag) to Ernest and Charles as drafted. Touched: site repository, `Website text.md` (Table 3 now three columns), the design guide.
+
 ### 2026-12-17 — Package builder, second version: first increment built
 
 The package page now reports, rule by rule, what a package establishes, only supports and leaves open, with conditions; a whole proposal can be chosen as the thing to verify; tools can be added or removed by hand; the text export carries it. Three choices made while building: (1) Table 3's tool columns were renamed and refilled from the objectives, because the old cells contradicted them for four rules ("directly verify" overclaimed); (2) a tool that establishes part of the chosen rule is included whatever its fit, after the old rule proposed, for release gating, a package without the only tool that establishes anything; (3) the two model-level lists are shown unmarked, as the guide's no-hedges rule requires, and listed for Ernest in `Backlog.md`. Fit-based selection is kept when no rule is chosen, until the scoring revision is agreed. Touched: site repository (data, builder, package page, validator, 102 self-checks), `Website text.md`, the design guide.

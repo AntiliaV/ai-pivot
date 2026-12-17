@@ -90,16 +90,16 @@ The proposals were chosen for being the most discussed and the most specific abo
 
 ### Summary: verification tools implied by the most popular pacing rules
 
-A proposal is a bundle of rules, and each rule sets its own verification task. For each rule, the table shows which proposals impose it, which tools establish at least one part of what must be shown, and which only add supporting evidence.
+A proposal is a bundle of rules, and each rule sets its own verification task. For each rule, the table shows which proposals impose it, how much of what must be shown the tools establish, and what stays open.
 
-| Rule | What it means | Proposals that impose it | Tools that establish part of it | Tools that only add evidence |
-|-----------|-----------|-----------|-----------|-----------|
-| Compute cap | A limit on the computing power that may be used for frontier training or AI research, as a share or as an amount. | MIRI agreement; We Must Pace the Frontier | Chip production ledger; Cloud workload metering | Physical chip inspection; Interconnect bandwidth cap |
-| Training pause | No frontier training runs above a threshold, for a set period or until conditions are met. | AI 2040: Plan A; Building the Pause Button; Hardwired Pause | Chip production ledger; Physical chip inspection; Interconnect bandwidth cap | Independent capability evaluation; Cloud workload metering |
-| Approved training | Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques. | MIRI agreement | Chip production ledger; Independent capability evaluation; Cloud workload metering | Physical chip inspection |
-| Release gating | A new model may not be released, or used, until it has passed agreed tests or a waiting period. | AI 2040: Plan A; Hardwired Pause; We Must Pace the Frontier | Independent capability evaluation | Chip production ledger; Cloud workload metering |
-| Limits on AI improving AI | Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research. | We Must Pace the Frontier | — | Independent capability evaluation; Cloud workload metering |
-| Price-based measures | A tax on research compute or on model use, instead of a quantity limit. | — | Chip production ledger; Cloud workload metering | Physical chip inspection |
+| Rule | What it means | Proposals that impose it |
+|-----------|-----------|-----------|
+| Compute cap | A limit on the computing power that may be used for frontier training or AI research, as a share or as an amount. | MIRI agreement; We Must Pace the Frontier |
+| Training pause | No frontier training runs above a threshold, for a set period or until conditions are met. | AI 2040: Plan A; Building the Pause Button; Hardwired Pause |
+| Approved training | Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques. | MIRI agreement |
+| Release gating | A new model may not be released, or used, until it has passed agreed tests or a waiting period. | AI 2040: Plan A; Hardwired Pause; We Must Pace the Frontier |
+| Limits on AI improving AI | Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research. | We Must Pace the Frontier |
+| Price-based measures | A tax on research compute or on model use, instead of a quantity limit. | — |
 
 Two rows stand out. Release gating rests on a single tool, so that tool's failure scenarios are the rule's. Limits on AI improving AI have no tool here that establishes any part of them: the proposals that impose them rely on evaluators' access inside companies.
 
