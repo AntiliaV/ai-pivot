@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-18 — Package builder: second increment, built against the three policy questions
+
+Antilia asked whether the builder answered her three questions (a rule; a proposal or bill; a set of constraints). Assessment: the first mostly, the second only for the five listed proposals, the third hardly. She asked for all five fixes: several rules ticked at once, with proposals as presets (any bill can now be entered by hand); a burden limit beside the invasiveness limit; conditions from three facts per tool; the fit filter kept only for picked priorities; and a section saying what the choices cost in parts of each rule. *Why the fit filter was cut back:* someone asking about a rule has set no priorities, and the filter left out tools that add evidence. All five tools are "available now" in the mappings, so that condition filters nothing yet. Touched: site repository (120 self-checks), `Website text.md` (new table "What each tool requires"), the design guide.
+
 ### 2026-12-17 — Table 3: tool columns computed from the objectives; invasiveness change goes to the group as drafted
 
 Antilia agreed to replace Table 3's two tool columns by computed ones: what all the tools together establish for a rule (count, tools, link to the part-by-part view) and the parts no tool establishes. *Why:* the objectives tables are then the only statement of which tools bear on a rule, so the home page and the package page cannot disagree, and a new tool or rule changes the table without editing. She also accepted the three choices of the first increment, and is comfortable taking the narrower definition of invasiveness (compliance effort moved to a tag) to Ernest and Charles as drafted. Touched: site repository, `Website text.md` (Table 3 now three columns), the design guide.
