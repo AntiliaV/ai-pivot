@@ -32,6 +32,8 @@ The site addresses three practical policy questions:
 
 ## 3. Pacing proposals
 
+### Pacing proposals considered
+
 We use recently published pacing proposals as reference points; each mentions which verification tools it would rely on.
 
 [**MIRI agreement**](https://arxiv.org/abs/2511.10783) (Scher, Abecassis, Barnett & Abeyta, 2025). Proposed by the Machine Intelligence Research Institute, this is an international treaty to stop the development of superintelligent AI until it can be done safely. Parties register every cluster of AI chips above 16 H100-equivalents and gather them in declared, monitored facilities. Training runs above 10²⁴ FLOP are banned, while runs between 10²² and 10²⁴ FLOP require prior approval, with inspectors present. A treaty body monitors how chips are used, approves every chip transfer and limits which training techniques may be used; it can also restrict how fast chips communicate, so that they can run existing models but not train new ones.
@@ -58,7 +60,19 @@ In the meantime, chip export controls protect the US lead.
 
 The second essay turns these steps into five principles for legislation aimed at frontier companies: risk assessments before each new frontier model is trained or used internally, with serious incidents disclosed; mandatory testing by government agencies or licensed third parties, with the power to block releases and internal training; evaluators embedded in companies with employee-like access, on the model of bank supervision; a waiting period, initially of about 60 to 90 days, before a more capable model may be used to improve future models; and capability thresholds set by a qualified agency, which can block training or deployment above them. It prefers this blocking approach to limits on compute, and keeps export controls and blocks on Chinese remote access to US data centres as the measures towards China.
 
-### Where the proposals sit
+### Strategic differences between proposals
+
+The proposals share the aim of buying time, and differ in four choices.
+
+| Proposal | What continues while society buys time | Trust in safety evidence | Software progress | Physical capacity to accelerate |
+|-----------|-----------|-----------|-----------|-----------|
+| MIRI agreement | Existing models keep running; training above the thresholds stops | Low: development stops until it can be shown to be safe | Restricted directly: the treaty body limits which training techniques may be used | Kept, but locked down: chips registered, gathered in monitored sites, their links restricted |
+| AI 2040: Plan A | Existing models keep serving, from data centres converted to run them only | Relied on for releases: verified evaluations gate every new model | Not targeted directly | Kept, but converted: large data centres run existing models only; every chip tracked |
+| Building the Pause Button | Everything below the computing-power threshold | Low as a trigger: tests miss failures nobody anticipated, so they only adjust the threshold | Not targeted directly | Kept, but controlled: hardware limits on how chips connect, chips tracked, violators cut off |
+| Hardwired Pause | Approved models, run by licensed operators separate from AI companies | Relied on for what may run: only models that pass evaluation are served | Not targeted; treated as the clock on the pause, since hidden chips gain value as algorithms improve | Removed over time: training chips counted until verified destruction; operators move to chips that cannot train |
+| We Must Pace the Frontier | Most of it: development continues at a pace safety work can match | High: capability thresholds and testing decide what may proceed | Capability-based rules rather than input caps; a waiting period before a new model improves the next | Kept; export controls keep it out of rivals' hands |
+
+### Invasiveness differences between proposals
 
 The proposals were chosen for being the most discussed and the most specific about verification, not for spanning the range of views on pacing. The chart places each on two axes: how far it would slow frontier development, and who it would bind.
 
@@ -333,7 +347,7 @@ We score each tool on six criteria, shown on five-point meters (dots for what a 
 
 **Expected behaviours.** For four actors (AI labs, chip and cloud firms, a leading state, a trailing state), we state whether we expect them to *cooperate*, *circumvent* (comply on paper while evading in practice) or *undermine* (work to weaken the rule).
 
-**Our classifications.** In the table of how much each proposal relies on each tool, tools are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the tool with more Core entries. The scores, the rules table, each proposal's position on the chart and the routes to more capable AI that each tool reaches are our reading of the proposals and of the sources listed on each tool's page.
+**Our classifications.** In the table of how much each proposal relies on each tool, tools are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the tool with more Core entries. The scores, the strategic differences table, the rules table, each proposal's position on the chart and the routes to more capable AI that each tool reaches are our reading of the proposals and of the sources listed on each tool's page.
 
 ### Glossary
 

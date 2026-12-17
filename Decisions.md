@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-17 — Pacing explorer: review round 3; package page sections merged; chart kept; Amodei part 2 filed
+
+Applied Antilia's third round: the proposals section now has three subsections (proposals considered; a new table of strategic differences, filled by Claude from the proposal texts; invasiveness differences, the chart renamed); captions are small, centred, just above each table or figure; wide tables say "Scroll →". Decided to merge "What to expect from the other side" into one "Who would work around it" list by actor with reasons (Blind spots keep the routes), and to keep the chart as it is (four proposals at "stop on frontier training" is the selection, not an error). Saved Amodei's part 2 essay in the pacing project's `0. Inputs/*Readings/`. Touched: `Website text.md`, the guide, the public repository (one commit).
+
 ### 2026-12-17 — Pacing explorer: review rounds 1 and 2 applied; design and writing guide created
 
 Antilia's review of the MVP applied in two rounds (executive summary box under the title; introduction numbered 01; no hard-coded counts; chart commentary cut; proposals table before the ranking, both with bulleted cells; one rules table with linked tool lists; flat full-width boxes; legends one per line; headings no longer balanced; numbered captions Table 1–3 and Figure 1; three qualifying passages cut; weighting rule and the "our classifications" line moved to one appendix paragraph). Created `4. Drafting/Site design and writing guide.md`, agreed with Antilia, recording each layout and wording choice with its reason, so future sessions do not repeat the same mistakes; pointed to from `CLAUDE.md`, the site README and the repository's private instructions. *Why:* the same formatting choices were being made twice, and the first draft restated charts and hedged in the body. Touched: `Website text.md`, the public repository (two commits), `CLAUDE.md`.

@@ -21,17 +21,19 @@
 
 ## 3. Layout and format
 
-1. **Order of the main page:** title; executive summary box; numbered sections (01 Introduction, then proposals, how central each tool is, rules, tools, package explorer, appendix). Section numbers and the contents list must agree.
+1. **Order of the main page:** title; executive summary box; numbered sections (01 Introduction, then proposals, how central each tool is, rules, tools, package explorer, appendix). Section numbers and the contents list must agree. Subsections have bold run-in titles (h3): in the proposals section, "Pacing proposals considered", "Strategic differences between proposals", "Invasiveness differences between proposals".
 2. **Executive summary:** a boxed block under the title (pale green fill, dark green border), two paragraphs, then the three policy questions as flat, full-width rows, each a link to its section.
 3. **Headings never balance their line breaks** (`text-wrap: balance` is not used). Titles run to the full width of the text column.
 4. **Boxes are flat and full width**, one per row (tool cards, policy questions). No tall boxes dividing the page into columns.
 5. **Legends list one entry per line.**
-6. **Tables and the figure on the main page are numbered** ("Table 1 · Title", "Figure 1 · Title"), in page order. Tool pages and the appendix key are not numbered.
+6. **Tables and the figure on the main page are numbered** ("Table 1 · Title", "Figure 1 · Title"), in page order, and the caption is a single small, centred line in the sans-serif face, just above the table or figure. A caption is never a subsection title: the subsection has its own heading, and the caption names what the table shows. Tool pages and the appendix key are not numbered.
 7. **Cells with several items are bulleted.** In the drafting file and the data the items are separated by "; "; the page renders the list.
 8. **Tool names in tables are links** to the tool's page.
 9. **Charts show the data as a list where it is read as one** (the proposals in each cell of Figure 1 are bullets).
 10. **Colours:** the existing palette only (ink, paper, line, muted, link, the greens of the badges and the summary box). Badges: dark green for the strongest category (Core), pale green for the middle (Partial), dashed for the weakest (Option), a dash for none.
 11. **Nothing external:** no libraries, fonts or network requests; nothing stored in the browser.
+12. **Scrolling hint on wide tables** reads "Scroll →", nothing longer.
+13. **One font family for body text and interface** (the sans-serif stack), the serif for the title, section headings and the first paragraph of the introduction only. Tables, captions, legends, cards and the package explorer are all sans-serif.
 
 ## 4. Process
 
