@@ -50,8 +50,8 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 
 **Scoring (her point 5).**
 
-- **Read the comparison** (`4. Drafting/Scoring criteria in other projects (review).md`) and decide, with Ernest and Charles, among its options A–F (tighten the scales; split merged criteria; add tags; replace "Relevance to pacing" by the objectives mapping; three scorers and a lab-side view on invasiveness; show confidence).
-- **Save the source PDFs** listed at the end of that file in `0. Inputs/*Readings/` (Claude could not download them: no route to arXiv or OSTI from the shell). Then Claude checks the five sources it read only through a summarising tool.
+- **Read the comparison** (`4. Drafting/Scoring criteria in other projects (review).md`) and decide, with Ernest and Charles, among its options A–G. Claude's suggested order: fix the setting the scores apply to (national law or an agreement between states) before anything else; borrow existing scales for readiness and invasiveness; three people score independently; then the rest.
+- Seven PDFs filed in `0. Inputs/*Readings/` on 17 Dec and read (depth stated in the comparison). **Still to find:** Bonin et al. (2020) and the IPNDV working-group paper (2019); links are in section 6 of the comparison.
 
 **Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
 
@@ -60,6 +60,8 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 3. Amodei's part 2 essay. Done on 17 Dec: one entry covering both essays, part 1's three steps kept on their own; capability evaluation is now Core in his column. To confirm with Ernest.
 4. Refine the package builder. First round done on 17 Dec (rule to verify, what it asks for, who would work around it, blind spots, copy as text); second version scoped (see above).
 5. Make the policy scoring less arbitrary. Partly done on 17 Dec: the rubric row appears under every score, the site's README explains how a score is produced, and a first comparison with other projects exists (see "Scoring" above). Still open: the group's decision, and re-scoring.
+
+**Proposals to consider adding** (from Koopmanschap & Barten's list of eight, two of which the site covers): Miotti et al. (2025), *A Narrow Path*; Aguirre (2025), *Keep the Future Human*. `if-time`
 
 **Later (Ernest, 11 Dec): an AI workflow that ingests a proposal, lists its rules or strategies, and records whether it names verification mechanisms or leaves them unsaid.** For both the verification work and the megapaper. `core (provisional)`: Ernest asked for the MVP first.
 
