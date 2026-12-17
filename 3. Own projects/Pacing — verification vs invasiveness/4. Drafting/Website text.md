@@ -18,11 +18,11 @@ The central finding is that a credible regime would need complementary tools. A 
 
 The design challenge is therefore to obtain enough assurance about a specified restriction while limiting unnecessary disclosure, disruption and external control. More access can improve assurance, but it can also make an agreement harder to negotiate and sustain. Better technical design and governance may reduce both problems.
 
-This is a comparison of verification options, rather than an assessment of whether any particular pause is justified. It develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how verification requirements and the responses they induce affect the prospects for coordinated restraint.
+This note develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how verification requirements and the responses they induce affect the prospects for coordinated restraint.
 
 ## 2. Executive summary
 
-Any credible, substantive and sustained agreement to pace frontier AI development must be accompanied by solid verification mechanisms, irrespective of the specific pacing policy adopted. This site compares tools for verifying such agreement, and what each verification tool would ask of governments, AI developers and infrastructure providers.
+Any credible, substantive and sustained agreement to pace frontier AI development must be accompanied by solid verification mechanisms, irrespective of the specific pacing policy adopted. This site compares tools for verifying such an agreement, and what each verification tool would ask of governments, AI developers and infrastructure providers.
 
 The site addresses three practical policy questions:
 
@@ -66,8 +66,6 @@ The proposals were chosen for being the most discussed and the most specific abo
 
 ### What each proposal says, and leaves unsaid
 
-For each proposal: the rules it would impose, the verification it names, and what it leaves to be worked out.
-
 | Proposal | Rules it would impose | Verification it names | Left to be worked out |
 |-----------|-----------|-----------|-----------|
 | MIRI agreement | Register every chip cluster above 16 H100-equivalents, in monitored facilities; ban training runs above 10²⁴ FLOP; approve runs between 10²² and 10²⁴ FLOP, with inspectors present; limit which training techniques may be used; approve every chip transfer | Chip production ledger (core); physical chip inspection (core); cloud workload metering (partial); independent capability evaluation (partial); interconnect bandwidth cap (option) | Checks on which training techniques a run uses |
@@ -77,8 +75,6 @@ For each proposal: the rules it would impose, the verification it names, and wha
 | Amodei | Part 1: independent evaluators with employee-like access; common limits among companies in democratic countries, based on capabilities; agreements sought with China; export controls meanwhile; Part 2: risk assessments before training or internal use; mandatory testing with the power to block releases and internal training; a waiting period of about 60 to 90 days before a new model may be used to improve the next; capability thresholds set by an agency that can block training or deployment | Independent capability evaluation (core), with evaluators embedded in companies; export controls, which this comparison does not cover | The other tools are not discussed; how a waiting period on using models for AI research would be verified, beyond evaluators' access |
 
 ### How much each proposal relies on each tool
-
-The table below shows how much each proposal relies on each tool.
 
 | Rank | Tool | MIRI agreement | AI 2040: Plan A | Building the Pause Button | Hardwired Pause | Amodei |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|
@@ -123,7 +119,7 @@ The tools address different parts of the problem: some establish an inventory an
 
 The package explorer uses the assessments in this note to illustrate how different priorities change the selection of tools. A rule to verify, up to three priorities and a preferred limit on invasiveness can be selected; tools that have no bearing on the chosen rule are left out. The explanation shows which tools meet the scoring rule, which are added as supporting measures, and what trade-offs follow. It also lists what the package asks of AI labs and of government, and its blind spots: the routes to more capable AI that no tool in it reaches, and the actors expected to work around it.
 
-The result is a starting point for discussion. It does not estimate the combined probability of detecting violations, the total cost of a regime or the likelihood that states would accept it. Several tools may share the same blind spot, and a package can require more access than any headline mechanism suggests.
+A package does not estimate the combined probability of detecting violations, the total cost of a regime or the likelihood that states would accept it.
 
 Supporting measures in the configuration assessed here:
 
@@ -337,9 +333,7 @@ We score each tool on six criteria, shown on five-point meters (dots for what a 
 
 **Expected behaviours.** For four actors (AI labs, chip and cloud firms, a leading state, a trailing state), we state whether we expect them to *cooperate*, *circumvent* (comply on paper while evading in practice) or *undermine* (work to weaken the rule).
 
-All scores reflect our judgement, based on the sources listed on each tool's page.
-
-**Other classifications.** In the table of how much each proposal relies on each tool, tools are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the tool with more Core entries. The rules table, each proposal's position on the chart and the routes to more capable AI that each tool reaches are our reading of the proposals and of the tool pages.
+**Our classifications.** In the table of how much each proposal relies on each tool, tools are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the tool with more Core entries. The scores, the rules table, each proposal's position on the chart and the routes to more capable AI that each tool reaches are our reading of the proposals and of the sources listed on each tool's page.
 
 ### Glossary
 
