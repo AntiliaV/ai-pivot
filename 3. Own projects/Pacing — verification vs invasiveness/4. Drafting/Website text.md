@@ -90,18 +90,18 @@ The proposals were chosen for being the most discussed and the most specific abo
 
 ### Summary: verification tools implied by the most popular pacing rules
 
-A proposal is a bundle of rules, and each rule sets its own verification task. For each rule, the table shows which proposals impose it, which tools could establish compliance directly and which supply supporting evidence.
+A proposal is a bundle of rules, and each rule sets its own verification task. For each rule, the table shows which proposals impose it, which tools establish at least one part of what must be shown, and which only add supporting evidence.
 
-| Rule | What it means | Proposals that impose it | Tools to directly verify | Complementary tools |
+| Rule | What it means | Proposals that impose it | Tools that establish part of it | Tools that only add evidence |
 |-----------|-----------|-----------|-----------|-----------|
 | Compute cap | A limit on the computing power that may be used for frontier training or AI research, as a share or as an amount. | MIRI agreement; We Must Pace the Frontier | Chip production ledger; Cloud workload metering | Physical chip inspection; Interconnect bandwidth cap |
-| Training pause | No frontier training runs above a threshold, for a set period or until conditions are met. | AI 2040: Plan A; Building the Pause Button; Hardwired Pause | Physical chip inspection; Interconnect bandwidth cap | Chip production ledger; Independent capability evaluation; Cloud workload metering |
-| Approved training | Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques. | MIRI agreement | Physical chip inspection | Chip production ledger; Independent capability evaluation; Cloud workload metering |
-| Release gating | A new model may not be released, or used, until it has passed agreed tests or a waiting period. | AI 2040: Plan A; Hardwired Pause; We Must Pace the Frontier | Independent capability evaluation | — |
-| Limits on AI improving AI | Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research. | We Must Pace the Frontier | — | Independent capability evaluation |
-| Price-based measures | A tax on research compute or on model use, instead of a quantity limit. | — | Cloud workload metering | Chip production ledger |
+| Training pause | No frontier training runs above a threshold, for a set period or until conditions are met. | AI 2040: Plan A; Building the Pause Button; Hardwired Pause | Chip production ledger; Physical chip inspection; Interconnect bandwidth cap | Independent capability evaluation; Cloud workload metering |
+| Approved training | Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques. | MIRI agreement | Chip production ledger; Independent capability evaluation; Cloud workload metering | Physical chip inspection |
+| Release gating | A new model may not be released, or used, until it has passed agreed tests or a waiting period. | AI 2040: Plan A; Hardwired Pause; We Must Pace the Frontier | Independent capability evaluation | Chip production ledger; Cloud workload metering |
+| Limits on AI improving AI | Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research. | We Must Pace the Frontier | — | Independent capability evaluation; Cloud workload metering |
+| Price-based measures | A tax on research compute or on model use, instead of a quantity limit. | — | Chip production ledger; Cloud workload metering | Physical chip inspection |
 
-Two rows stand out. Release gating rests on a single tool, so that tool's failure scenarios are the rule's. Limits on AI improving AI have no tool here that verifies them: the proposals that impose them rely on evaluators' access inside companies.
+Two rows stand out. Release gating rests on a single tool, so that tool's failure scenarios are the rule's. Limits on AI improving AI have no tool here that establishes any part of them: the proposals that impose them rely on evaluators' access inside companies.
 
 ### Summary: verification tools most core across proposals
 
@@ -131,7 +131,7 @@ The tools address different parts of the problem: some establish an inventory an
 
 ## 6. What could a verification package include
 
-The package explorer uses the assessments in this note to illustrate how different priorities change the selection of tools. A rule to verify, up to three priorities and a preferred limit on invasiveness can be selected; tools that have no bearing on the chosen rule are left out. The explanation shows which tools meet the scoring rule, which are added as supporting measures, and what trade-offs follow. It also lists what the package asks of AI labs and of government, and its blind spots: the routes to more capable AI that no tool in it reaches, and the actors expected to work around it.
+The package explorer uses the assessments in this note to illustrate how different priorities change the selection of tools. A rule or a whole proposal to verify, up to three priorities and a preferred limit on invasiveness can be selected; tools that have no bearing on what is to be verified are left out. The explanation shows which tools meet the scoring rule, which are added as supporting measures, and what trade-offs follow. Tools can then be added or removed by hand. For each rule, the package page shows what the package establishes, what it only supports and what stays open. It also lists what the package asks of AI labs and of government, and its blind spots: the routes to more capable AI that no tool in it reaches, and the actors expected to work around it.
 
 A package does not estimate the combined probability of detecting violations, the total cost of a regime or the likelihood that states would accept it.
 
@@ -141,6 +141,67 @@ Supporting measures in the configuration assessed here:
 - **A physical interconnect cap is linked to inspection.** Inspectors check network layouts and physical restrictions. Seals, monitoring or other controls are needed to maintain confidence between visits; a visit alone cannot establish that cables will remain disconnected afterwards.
 
 The explorer checks each tool together with all its required supporting measures. If any component exceeds the selected invasiveness ceiling, that candidate is omitted and the conflict is explained. Relaxing the ceiling reveals the alternative; supporting tools are never added above the limit automatically.
+
+### What must be established to verify each rule
+
+Verifying a rule means establishing several separate things: what falls under the rule, whether what is declared is accurate, whether it meets the rule, and whether anything is left undeclared, at known sites or elsewhere. The split is adapted from Baker et al. (2025) and Koopmanschap and Barten (2026). A tool establishes one of these when it can do so on its own, within the actors and sites it reaches and on the condition given in brackets; it supports one when it supplies evidence but cannot establish it alone.
+
+#### Compute cap
+
+| What must be established | Kind | Established by | Supported by | What stays open |
+|----|----|----|----|----|
+| How much computing power each covered actor holds, and where | Inventory | Chip production ledger (if every new chip is registered when it is made) | Physical chip inspection (checks declared sites against the ledger) | Existing stock that was never registered |
+| How much compute each training project used | Declared activity | Cloud workload metering (if every cloud provider in the agreement reports) | — | Labs' own data centres, where provider and developer are the same company |
+| That the compute counted was training or AI research, not another use | Declared activity | — | Cloud workload metering | Billing records show how much, not what for; classifiers are about 95% accurate, too unreliable for enforcement |
+| That no project passes the cap by splitting work across accounts, providers or sites | Completeness at declared sites | — | Cloud workload metering (identity checks, project labels); Interconnect bandwidth cap (limits how chips are combined) | Splitting across many providers or countries |
+| That no chips are used outside the count | Completeness elsewhere | — | Chip production ledger (a shortfall shows chips are missing, not where they are) | Undeclared sites: inspections only reach declared ones |
+
+#### Training pause
+
+| What must be established | Kind | Established by | Supported by | What stays open |
+|----|----|----|----|----|
+| Where every chip able to train a frontier model is | Inventory | Chip production ledger (if every new chip is registered when it is made) | Physical chip inspection | Existing stock that was never registered |
+| That chips at declared sites are in the declared state: off, sealed, or serving existing models only | Declared activity | Physical chip inspection (if enough sites and chips are checked) | — | The state of a site between visits |
+| That connected chips cannot train at scale | Compliance | Interconnect bandwidth cap (if inspections confirm the cap is in place) | Physical chip inspection (checks network layout and pod size) | Training inside one pod; methods that need less communication |
+| That declared sites are not altered between checks | Completeness at declared sites | — | Physical chip inspection (seals, cameras, surprise visits); Cloud workload metering (reports large new projects) | Seals can be defeated; cables are quickly reconnected |
+| That no training happens at undeclared sites | Completeness elsewhere | — | Chip production ledger; Independent capability evaluation (a more capable model appearing would show that training took place) | Undeclared sites; only models that are submitted get tested |
+
+#### Approved training
+
+| What must be established | Kind | Established by | Supported by | What stays open |
+|----|----|----|----|----|
+| Who holds enough compute to run above the threshold | Inventory | Chip production ledger (if every new chip is registered when it is made) | Physical chip inspection | Existing stock that was never registered |
+| That every run above the threshold is declared for approval | Declared activity | Cloud workload metering (if every cloud provider in the agreement reports) | — | Labs' own data centres |
+| That an approved run stays within what was approved: its size and any conditions | Compliance | — | Cloud workload metering (size); Physical chip inspection (the hardware present, not what it computed) | Conditions on training techniques: no tool here observes them |
+| That the resulting model stays within the approved capabilities | Compliance | Independent capability evaluation (if the model tested is the model that was trained) | — | Underperformance under test |
+| That no unapproved run happens at undeclared sites | Completeness elsewhere | — | Chip production ledger | Undeclared sites |
+
+#### Release gating
+
+| What must be established | Kind | Established by | Supported by | What stays open |
+|----|----|----|----|----|
+| Which models exist that the gate applies to | Inventory | — | Chip production ledger (shows who could have run one); Cloud workload metering (shows that a large run took place) | Models never submitted; models used only inside a developer |
+| That the model tested is the model released or used | Declared activity | — | — | The hardest problem for evaluation; the proposed fixes (weight fingerprints, secure hardware) are outside these tools |
+| That the model meets the agreed tests or thresholds | Compliance | Independent capability evaluation (if the model tested is the model released) | — | Underperformance under test; risks nobody wrote a test for; lenient national evaluators |
+| That nothing is released, or used internally, before it passes | Completeness at declared sites | — | — | A public release is visible to all; internal use is not |
+
+#### Limits on AI improving AI
+
+| What must be established | Kind | Established by | Supported by | What stays open |
+|----|----|----|----|----|
+| When a significantly more capable model exists (the start of a waiting period) | Inventory | — | Independent capability evaluation; Cloud workload metering (shows a large run finished) | Models not submitted |
+| What the developer uses the model for during the period | Declared activity | — | — | Needs access inside the developer; the proposals rely on embedded evaluators, outside these tools |
+| That AI's share of research compute stays under a cap (for that variant of the rule) | Compliance | — | Cloud workload metering | Labs' own data centres; telling research from other use |
+| That exceptions for safety and security work are not used as cover | Completeness at declared sites | — | — | Needs access inside the developer |
+
+#### Price-based measures
+
+| What must be established | Kind | Established by | Supported by | What stays open |
+|----|----|----|----|----|
+| How much compute each actor holds | Inventory | Chip production ledger (if every new chip is registered when it is made) | Physical chip inspection | Existing stock that was never registered |
+| How much compute, or model use, each actor is taxed on | Declared activity | Cloud workload metering (if every cloud provider in the agreement reports) | — | Labs' own data centres |
+| That taxed and untaxed uses are told apart (research versus serving) | Compliance | — | Cloud workload metering | Relabelling of use |
+| That activity does not move to untaxed providers or countries | Completeness elsewhere | — | Chip production ledger (shows where chips are) | Providers outside the agreement |
 
 ## Intervention pages
 
@@ -347,7 +408,7 @@ We score each tool on six criteria, shown on five-point meters (dots for what a 
 
 **Expected behaviours.** For four actors (AI labs, chip and cloud firms, a leading state, a trailing state), we state whether we expect them to *cooperate*, *circumvent* (comply on paper while evading in practice) or *undermine* (work to weaken the rule).
 
-**Our classifications.** In the summary of the tools most core across proposals, tools are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the tool with more Core entries, and the most core are shown. In the summary of the most popular pacing rules, rules are ordered by how many proposals impose them, and the most popular are shown. The scores, the strategic differences table, the rules table, each proposal's position on the chart and the routes to more capable AI that each tool reaches are our reading of the proposals and of the sources listed on each tool's page.
+**Our classifications.** In the summary of the tools most core across proposals, tools are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the tool with more Core entries, and the most core are shown. In the summary of the most popular pacing rules, rules are ordered by how many proposals impose them, and the most popular are shown. The scores, the strategic differences table, the rules table, each proposal's position on the chart, the routes to more capable AI that each tool reaches and what each tool establishes for each rule are our reading of the proposals and of the sources listed on each tool's page.
 
 ### Glossary
 

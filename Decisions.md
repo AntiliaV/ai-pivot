@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-17 — Package builder, second version: first increment built
+
+The package page now reports, rule by rule, what a package establishes, only supports and leaves open, with conditions; a whole proposal can be chosen as the thing to verify; tools can be added or removed by hand; the text export carries it. Three choices made while building: (1) Table 3's tool columns were renamed and refilled from the objectives, because the old cells contradicted them for four rules ("directly verify" overclaimed); (2) a tool that establishes part of the chosen rule is included whatever its fit, after the old rule proposed, for release gating, a package without the only tool that establishes anything; (3) the two model-level lists are shown unmarked, as the guide's no-hedges rule requires, and listed for Ernest in `Backlog.md`. Fit-based selection is kept when no rule is chosen, until the scoring revision is agreed. Touched: site repository (data, builder, package page, validator, 102 self-checks), `Website text.md`, the design guide.
+
 ### 2026-12-17 — Scoring: revision package chosen and drafted (not in force)
 
 Antilia chose, from the comparison with twelve other projects, one package to take to Ernest and Charles: one stated setting (an agreement between states); tags for facts; five defined levels per criterion, with published scales borrowed for readiness and invasiveness; three independent scorers, confidence read off their agreement; relevance to pacing replaced by the objectives mapping. Criteria are not split: eight criteria cost more than they add. *Why:* nobody else publishes undefined 1–5 scores, and in Hatz & Lundgren human checking changed 72 of 180 model-coded values. Two definitional changes follow from "one criterion, one thing": coverage is narrowed to targeting, and compliance effort leaves invasiveness for a tag. Touched: `4. Drafting/Scoring method.md` (draft section only; the agreed method and the site's scores are unchanged).
