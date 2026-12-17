@@ -11,7 +11,7 @@ Two searches (alphaXiv for AI verification, Consensus for arms control), then re
 - **Read in part from the PDF:** Harack et al. (2025), 172 pages: the executive summary, the sections on the transparency–security trade-off and on negative claims, what must be verified and how certain, and the opening of the section on regulatory agreements. Roughly a sixth of the report.
 - **Read in part earlier, through an excerpting tool:** Baker et al. (2025), Scher & Thiergart (2024), Wasil et al. (2024). All three are in the readings folder and could be read in full.
 - **Read from the PDF (added 17 Dec, later):** the IPNDV working-group paper (2019): Paper 2, on evaluating confidence in compliance, in full; the start of Paper 3, on resolving inspection ambiguities. It confirms that in the Arms Control Evaluation Criteria the protection of sensitive information is the one criterion examined from the inspected state's perspective only; the other five are examined jointly by both sides.
-- **Read in the browser (17 Dec, later; PDF not saved in the folder):** Bonin et al. (2020), ten pages, in full.
+- **Read in full (17 Dec, later):** Bonin et al. (2020), ten pages.
 - **Still second-hand** (a summarising tool's account): the Alva Myrdal Centre page (2026). Nothing in the options below rests on it alone.
 
 The search was not systematic. A source the group already knows may be missing.
@@ -83,7 +83,7 @@ Not decided, and in no order of preference.
 
 In `0. Inputs/*Readings/`: Baker et al. (2025); Scher & Thiergart (2024); Wasil et al. (2024); and, added on 17 December 2026, Koopmanschap & Barten (2026), Harack et al. (2025), Ansari (2026, the "Ansari (2026)" of the research plan's reading list), Hatz & Lundgren (2026), Strait & Edmunds (1991), Knowles et al. (2020, the Y-12 study), and Padilla et al. (2023), Sandia slides on information barriers, which arrived in place of Bonin et al. and are useful mainly for one point: each verification design favours either the host's secrecy or the inspector's confidence; and the IPNDV Working Group 4 paper (2019).
 
-Read online on 17 December 2026 (PDF not saved in the folder):
+Also in the readings folder:
 
 - Bonin, B., Uribe, E., Reinhardt, J. & Hamel, M. (2020). *Facilitating International Cooperation through a Metrics Framework for Comparative Assessment of Nuclear Arms Control Verification Methods.* Sandia National Laboratories, INMM 61st Annual Meeting. https://www.osti.gov/servlets/purl/1798426
 

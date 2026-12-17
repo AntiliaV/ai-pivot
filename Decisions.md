@@ -6,6 +6,14 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-17 — Scoring: revision package chosen and drafted (not in force)
+
+Antilia chose, from the comparison with twelve other projects, one package to take to Ernest and Charles: one stated setting (an agreement between states); tags for facts; five defined levels per criterion, with published scales borrowed for readiness and invasiveness; three independent scorers, confidence read off their agreement; relevance to pacing replaced by the objectives mapping. Criteria are not split: eight criteria cost more than they add. *Why:* nobody else publishes undefined 1–5 scores, and in Hatz & Lundgren human checking changed 72 of 180 model-coded values. Two definitional changes follow from "one criterion, one thing": coverage is narrowed to targeting, and compliance effort leaves invasiveness for a tag. Touched: `4. Drafting/Scoring method.md` (draft section only; the agreed method and the site's scores are unchanged).
+
+### 2026-12-17 — Objectives layer: five types; "established" in words with a condition
+
+Accepted after review of the objectives draft: "Outcome" dropped as a type (the only one not in Baker et al. or Koopmanschap & Barten; its two uses became Compliance and supporting evidence on completeness); "established" stays in words and carries its condition, not the tool's detection score (one score per tool cannot describe several objectives, and the IPNDV paper warns against a single measure of confidence); one hidden-capacity tool proposed as the next addition, to be scored first under the revised method. The lists for release gating and for limits on AI improving AI are provisional until Ernest has read them. Touched: `4. Drafting/Verification objectives by rule (draft for review).md`.
+
 ### 2026-12-17 — Package builder, second version: scope agreed; objectives and scoring review drafted
 
 Scope agreed after reviewing a ChatGPT brainstorm (a seven-stage "Verification by Design" platform): **in**, an objectives layer between rules and tools, an evidence-source field per tool, three entry points (a rule; a proposal; a set of constraints), manual selection of tools, a fuller text export; **out**, an optimiser and Pareto chart, a step-by-step wizard, any language model at run time, a 15–25 mechanism library before the objectives exist, a research roadmap, readiness tiers. *Why out:* with five tools an optimiser's thresholds would be as arbitrary as the scores it is meant to discipline, and the site is static by design. Drafted for review, both in `4. Drafting/`: `Verification objectives by rule (draft for review).md` and `Scoring criteria in other projects (review).md` (twelve sources; several read only in part). Touched: `Backlog.md`.

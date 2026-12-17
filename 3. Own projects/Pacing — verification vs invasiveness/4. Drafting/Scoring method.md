@@ -45,7 +45,7 @@ Scores are shown as 5-dot meters with a word, not as raw numbers: Low / Medium /
 
 ## Proposed revision (draft, not in force)
 
-*Draft by Claude, 17 December 2026, for Antilia, then Ernest and Charles. Nothing above this line has changed, and the scores on the site still follow it. The reasons for each change are in `Scoring criteria in other projects (review).md`. In the scales below, levels 1, 3 and 5 keep the agreed wording; levels 2 and 4, and the invasiveness and readiness scales, are new.*
+*Draft by Claude, 17 December 2026, for Antilia, then Ernest and Charles. Nothing above this line has changed, and the scores on the site still follow it. The reasons for each change are in `Scoring criteria in other projects (review).md`. In the scales below, levels 1, 3 and 5 keep the agreed wording (for targeting, the half of it about spillover); levels 2 and 4, and the invasiveness and readiness scales, are new.*
 
 ### 1. The setting, fixed before any score
 
@@ -63,6 +63,7 @@ A tool that also works under one state's law alone gets a tag saying so (below).
 | What deployment requires | One state can do it alone; needs the verified state's cooperation; needs firms' cooperation | Koopmanschap & Barten's "deployment requirement" |
 | Works under national law alone | Yes; partly; no | Ansari's mapping of mechanisms to governance scenarios |
 | Readiness | Currently deployable; near-term; requires R&D; speculative. Where sources disagree, the more conservative level; where variants of a tool differ, both | Ansari (2026), tied to technology readiness levels 7–9, 4–6, 2–3 and 1. Replaces "available now; in 1–3 years; in 3+ years" |
+| Who bears the compliance cost | Governments; firms; both | Hatz & Lundgren's "distribution of burden". Takes over "compliance effort" from the definition of invasiveness (see section 6) |
 | Lifecycle stage | Unchanged | — |
 
 Incentive compatibility (expected behaviours of the four actors) is unchanged.
@@ -75,7 +76,7 @@ Incentive compatibility (expected behaviours of the four actors) is unchanged.
 
 | Criterion | 1 | 2 | 3 | 4 | 5 |
 |----|----|----|----|----|----|
-| Coverage and targeting | Reaches few relevant actors, or hits mainly beneficial work | Reaches some declared or large actors; a known class of relevant actors is outside it | Reaches declared or large actors; some spillover onto beneficial work | Reaches all declared actors and gives some evidence on undeclared ones; little spillover | Reaches nearly all relevant actors, with little spillover |
+| Targeting | Hits mainly beneficial work | Hits beneficial work about as much as the activity the rule aims at | Some spillover onto beneficial work | Spillover limited to work that closely resembles the activity the rule aims at | Little spillover |
 | Verifiability and enforceability | Violations mostly undetectable | Detectable only from the violator's own reports, or too late to act on | Detectable for declared or large activity; blind to undeclared activity | Detected with confidence for declared activity, in time to act; some evidence on undeclared activity | Detected quickly and with confidence; enforcement credible or automatic |
 | Regulatory burden | Light reporting on records firms already keep | New records or reports from firms, handled by an existing body | A new body plus periodic audits | National bodies plus a shared international function (common standards, exchange of data, occasional joint checks) | A standing international inspectorate or new hardware standards |
 | Robustness and flexibility | Breaks when circumstances shift; hard to lift | Works now but rests on a fixed parameter that is already moving (for example a compute threshold), with no way to revise it | Degrades gracefully but needs active revision | Stays useful if the compute needed for a violation falls tenfold, or has a built-in way to be revised; lifting it takes some unwinding | Adapts by design; can be lifted without an overhang |
@@ -98,11 +99,14 @@ Two rules of use:
 
 The next tool added to the site is scored this way first, before the existing tools are rescored.
 
-### 6. Open points
+### 6. What this changes in what the group agreed
 
-- Is the setting sentence right?
-- Once the objectives mapping exists, "Coverage and targeting" overlaps with its completeness objectives. Keep the criterion for spillover only?
-- The borrowed invasiveness scale has no separate place for compliance effort, which is part of the project's definition. Acceptable?
-- The site shows three words for five levels (Low, Medium, High). Keep that?
-- Inference to check: on the borrowed scale the interconnect bandwidth cap, which needs inspected hardware restrictions, would sit above the "Light" it has now.
+Each change applies one principle: a criterion measures one thing, and nothing is measured twice. Ernest and Charles have not seen them.
 
+1. **Scores apply to one stated setting**, an agreement between states. Before, each tool was scored "in the configuration the pacing proposals use it".
+2. **Relevance to pacing is no longer scored.** It rated the rule, not the tool; the objectives mapping now says what a tool establishes.
+3. **"Coverage and targeting" becomes "Targeting".** Which actors a tool reaches, declared or not, is what the completeness objectives record. Scoring it as well would count it twice. What is left is spillover onto work the rule does not aim at.
+4. **Invasiveness no longer includes compliance effort.** It keeps how far others reach into a lab: access, what is disclosed, and loss of control. Effort is a cost, and is recorded in the tag "Who bears the compliance cost". This changes the project's definition of invasiveness, so it needs the group's agreement more than any other point.
+5. **Readiness uses four published levels** in place of three time bands.
+
+The display is unchanged: five dots and a word.

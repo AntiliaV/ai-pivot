@@ -54,7 +54,7 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 **Scoring (her point 5).**
 
 - **Review the draft revision of the scoring method** (`4. Drafting/Scoring method.md`, section "Proposed revision (draft, not in force)"), then take it to Ernest and Charles. It is the package Antilia chose on 17 Dec from the comparison (`4. Drafting/Scoring criteria in other projects (review).md`): one setting (an agreement between states) with a tag for tools that also work under national law; tags for evidence source and deployment requirement; five defined levels per criterion, with borrowed scales for readiness and invasiveness; three people score independently and confidence is read off their agreement; relevance to pacing replaced by the objectives mapping; criteria not split.
-- Eight PDFs filed in `0. Inputs/*Readings/` on 17 Dec and read (depth stated in the comparison). Bonin et al. (2020) was read in the browser; its PDF is not in the folder.
+- Nine source PDFs filed in `0. Inputs/*Readings/` on 17 Dec and read (depth stated in the comparison).
 
 **Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
 
