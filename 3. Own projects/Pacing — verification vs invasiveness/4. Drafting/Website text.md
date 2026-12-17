@@ -12,7 +12,7 @@ An agreement to slow frontier AI development faces a practical problem: how can 
 
 Pacing means deliberately moderating the development, deployment or spread of AI capabilities. Its purpose may be to give safety research, institutions and public deliberation more time to respond to emerging risks. Agreements can take different forms: a limit on training compute, a temporary pause, or a requirement to demonstrate specified safeguards before developing or releasing a model. Each creates a different verification task.
 
-This note compares five tools: chip production ledgers, physical chip inspections, independent capability evaluations, interconnect bandwidth caps and cloud workload metering. It examines what each can establish, how that evidence could support pacing, and what compliance would require from governments, AI developers and infrastructure providers. Five recent proposals provide reference points for the comparison.
+This note compares verification tools: chip production ledgers, physical chip inspections, independent capability evaluations, interconnect bandwidth caps and cloud workload metering. It examines what each can establish, how that evidence could support pacing, and what compliance would require from governments, AI developers and infrastructure providers. Recent pacing proposals provide reference points for the comparison.
 
 The central finding is that a credible regime would need complementary tools. A ledger records where chips should be; inspections check those declarations; metering and network controls provide evidence about, or place limits on, their use; evaluations test selected model capabilities. None establishes, by itself, that frontier capability development has stopped.
 
@@ -20,9 +20,11 @@ The design challenge is therefore to obtain enough assurance about a specified r
 
 This is a comparison of verification options, rather than an assessment of whether any particular pause is justified. It develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how verification requirements and the responses they induce affect the prospects for coordinated restraint.
 
-## 2. Start here
+## 2. Executive summary
 
-This site compares five tools for verifying an agreement to pace frontier AI, and what each would ask of governments, AI developers and infrastructure providers. Start from the question that is on your desk.
+Any credible, substantive and sustained agreement to pace frontier AI development must be accompanied by solid verification mechanisms, irrespective of the specific pacing policy adopted. This site compares tools for verifying such agreement, and what each verification tool would ask of governments, AI developers and infrastructure providers.
+
+The site addresses three practical policy questions:
 
 - **A proposal or bill is on my desk. What would verifying it take?** See which tools each proposal relies on and what it leaves unsaid, and which tools can verify each rule a proposal might impose.
 - **I know how much intrusion is acceptable. Which tools fit?** Choose a rule, what matters most and a limit on invasiveness; the package explorer shows which tools fit, what the package asks for and where its blind spots are.
@@ -30,7 +32,7 @@ This site compares five tools for verifying an agreement to pace frontier AI, an
 
 ## 3. Pacing proposals
 
-We use five recently published pacing proposals as reference points; each mentions which verification tools it would rely on.
+We use recently published pacing proposals as reference points; each mentions which verification tools it would rely on.
 
 [**MIRI agreement**](https://arxiv.org/abs/2511.10783) (Scher, Abecassis, Barnett & Abeyta, 2025). Proposed by the Machine Intelligence Research Institute, this is an international treaty to stop the development of superintelligent AI until it can be done safely. Parties register every cluster of AI chips above 16 H100-equivalents and gather them in declared, monitored facilities. Training runs above 10²⁴ FLOP are banned, while runs between 10²² and 10²⁴ FLOP require prior approval, with inspectors present. A treaty body monitors how chips are used, approves every chip transfer and limits which training techniques may be used; it can also restrict how fast chips communicate, so that they can run existing models but not train new ones.
 
@@ -58,13 +60,25 @@ The second essay turns these steps into five principles for legislation aimed at
 
 ### Where the proposals sit
 
-The five proposals were chosen because they are the most discussed and the most specific about verification, not because they span the range of views on pacing. To show where they sit, the chart places each on two axes read from its text: how far it would slow frontier development (from testing and gating of releases, through limits on compute or training, to a stop on frontier training) and who it would bind (one company's own commitment, national law, or an agreement between states).
-
-Four of the five sit at the far end of both axes: an agreement between states that stops or pauses frontier training (Building the Pause Button would pause only once a computing-power threshold is crossed). Amodei's essays are the exception, starting from one company's commitment and national law, and gating releases by capability rather than limiting compute. Proposals that stop at national law, such as the bills now before US legislators, would sit in the middle row alongside Amodei's; they are not yet covered here. The positions are our reading of each proposal, not the authors'.
+The proposals were chosen for being the most discussed and the most specific about verification, not for spanning the range of views on pacing. The chart places each on two axes: how far it would slow frontier development, and who it would bind.
 
 ## 4. How central each tool is to the proposals
 
-The table below shows how much each proposal relies on each tool. Tools are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the tool with more Core entries.
+### What each proposal says, and leaves unsaid
+
+For each proposal: the rules it would impose, the verification it names, and what it leaves to be worked out.
+
+| Proposal | Rules it would impose | Verification it names | Left to be worked out |
+|-----------|-----------|-----------|-----------|
+| MIRI agreement | Register every chip cluster above 16 H100-equivalents, in monitored facilities; ban training runs above 10²⁴ FLOP; approve runs between 10²² and 10²⁴ FLOP, with inspectors present; limit which training techniques may be used; approve every chip transfer | Chip production ledger (core); physical chip inspection (core); cloud workload metering (partial); independent capability evaluation (partial); interconnect bandwidth cap (option) | Checks on which training techniques a run uses |
+| AI 2040: Plan A | Pause frontier training after a joint US–China declaration; convert data centres above 10,000 H100-equivalents to run existing models only; smaller sites report and face spot checks; verified evaluations before any release | Chip production ledger (core); physical chip inspection (core); interconnect bandwidth cap (core); independent capability evaluation (partial); cloud workload metering (partial) | Each rule has a tool named against it |
+| Building the Pause Button | Pause once a computing-power threshold is crossed; track chips from factory to user, with identity checks on cloud customers; limit how chips connect, later in the chips themselves; cut violators off from firmware updates, design software, cloud access and chipmaking tools | Chip production ledger (core); interconnect bandwidth cap (core); independent capability evaluation (partial); physical chip inspection (option); cloud workload metering (option) | How a pause, once triggered, would be checked |
+| Hardwired Pause | Count every chip able to train frontier models, registered at licensed factories until verified destruction; during the pause, licensed operators separate from AI companies run approved models only, eventually on chips that cannot train; buybacks and an amnesty for past export-control evasion | Chip production ledger (core); physical chip inspection (core); independent capability evaluation (core); interconnect bandwidth cap (partial); cloud workload metering (partial) | Each rule has a tool named against it |
+| Amodei | Part 1: independent evaluators with employee-like access; common limits among companies in democratic countries, based on capabilities; agreements sought with China; export controls meanwhile; Part 2: risk assessments before training or internal use; mandatory testing with the power to block releases and internal training; a waiting period of about 60 to 90 days before a new model may be used to improve the next; capability thresholds set by an agency that can block training or deployment | Independent capability evaluation (core), with evaluators embedded in companies; export controls, which this comparison does not cover | The other tools are not discussed; how a waiting period on using models for AI research would be verified, beyond evaluators' access |
+
+### How much each proposal relies on each tool
+
+The table below shows how much each proposal relies on each tool.
 
 | Rank | Tool | MIRI agreement | AI 2040: Plan A | Building the Pause Button | Hardwired Pause | Amodei |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|
@@ -76,43 +90,24 @@ The table below shows how much each proposal relies on each tool. Tools are rank
 
 **Core:** central or required. **Partial:** a broader or closely related check is discussed. **Option:** described as a possibility, without commitment. **—:** not discussed.
 
-The table below reads the same proposals the other way round: the rules each would impose, the verification it names, and what it leaves to be worked out. A rule with no tool named against it is where verification is left unsaid.
-
-| Proposal | Rules it would impose | Verification it names | Left to be worked out |
-|-----------|-----------|-----------|-----------|
-| MIRI agreement | Registration of every chip cluster above 16 H100-equivalents, gathered in monitored facilities; a ban on training runs above 10²⁴ FLOP, and prior approval with inspectors present between 10²² and 10²⁴; limits on which training techniques may be used; approval of every chip transfer | Chip production ledger and physical chip inspection (core); cloud workload metering and capability evaluation (partial); interconnect bandwidth cap (option) | How limits on training techniques would be checked: none of the five tools observes which techniques a training run uses |
-| AI 2040: Plan A | A pause on frontier training after a joint US–China declaration; data centres above 10,000 H100-equivalents converted to run existing models only; smaller sites report and face spot checks; verified evaluations before any release | Chip production ledger, physical chip inspection and interconnect bandwidth cap (core); capability evaluation and cloud workload metering (partial) | Little: each rule has a tool named against it |
-| Building the Pause Button | A pause triggered by a computing-power threshold; tracking of chips from factory to user, with identity checks on cloud customers; limits on how chips connect, later built into the chips; legal rules, with violators cut off from firmware updates, design software, cloud access and chipmaking tools | Chip production ledger and interconnect bandwidth cap (core); capability evaluation (partial); physical chip inspection and cloud workload metering (option) | How the pause itself would be verified once triggered: the proposal builds the means to pause but says less about checking that a pause is kept |
-| Hardwired Pause | A census of every chip able to train frontier models, with registration at licensed factories and verified destruction; during the pause, licensed operators separate from AI companies run approved models only, eventually on chips that cannot train; buybacks and an amnesty for past export-control evasion | Chip production ledger, physical chip inspection and capability evaluation (core); interconnect bandwidth cap and cloud workload metering (partial) | Little: each rule has a tool named against it |
-| Amodei | Part 1: independent evaluators with employee-like access; common limits among companies in democratic countries, backed by regulation and based on capabilities; agreements sought with China; export controls meanwhile. Part 2: risk assessments before training or internal use; mandatory testing with the power to block releases and internal training; a waiting period of about 60 to 90 days before a new model may be used to improve the next; capability thresholds set by an agency that can block training or deployment | Independent capability evaluation (core), with evaluators embedded in companies; export controls, which this comparison does not cover | Chip production ledger, physical chip inspection, interconnect bandwidth cap and cloud workload metering are not discussed. How a waiting period on using models for AI research would be verified, beyond evaluators' access |
-
 ## 5. Pacing rules and the tools that can verify them
 
-A proposal is a bundle of rules, and each rule sets its own verification task. The rules below recur across the proposals above and in the policy options now being analysed by others; the list is a working one, not a complete taxonomy. For each rule, the table shows which of the five tools could establish compliance directly, which could help, and which has no bearing on it. This is our classification, read from the tool pages below.
+A proposal is a bundle of rules, and each rule sets its own verification task. For each rule, the table shows which tools could establish compliance directly and which supply supporting evidence.
 
-- **Compute cap.** A limit on the computing power that may be used for frontier training or AI research, as a share or as an amount.
-- **Training pause.** No frontier training runs above a threshold, for a set period or until conditions are met.
-- **Approved training.** Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques.
-- **Release gating.** A new model may not be released, or used, until it has passed agreed tests or a waiting period.
-- **Limits on AI improving AI.** Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research.
-- **Price-based measures.** A tax on research compute or on model use, instead of a quantity limit.
+| Rule | What it means | Tools to directly verify | Complementary tools |
+|-----------|-----------|-----------|-----------|
+| Compute cap | A limit on the computing power that may be used for frontier training or AI research, as a share or as an amount. | Chip production ledger; Cloud workload metering | Physical chip inspection; Interconnect bandwidth cap |
+| Training pause | No frontier training runs above a threshold, for a set period or until conditions are met. | Physical chip inspection; Interconnect bandwidth cap | Chip production ledger; Independent capability evaluation; Cloud workload metering |
+| Approved training | Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques. | Physical chip inspection | Chip production ledger; Independent capability evaluation; Cloud workload metering |
+| Release gating | A new model may not be released, or used, until it has passed agreed tests or a waiting period. | Independent capability evaluation | — |
+| Limits on AI improving AI | Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research. | — | Independent capability evaluation |
+| Price-based measures | A tax on research compute or on model use, instead of a quantity limit. | Cloud workload metering | Chip production ledger |
 
-| Rule | Chip production ledger | Physical chip inspection | Independent capability evaluation | Interconnect bandwidth cap | Cloud workload metering |
-|-----------|-----------|-----------|-----------|-----------|-----------|
-| Compute cap | Verifies | Helps | — | Helps | Verifies |
-| Training pause | Helps | Verifies | Helps | Verifies | Helps |
-| Approved training | Helps | Verifies | Helps | — | Helps |
-| Release gating | — | — | Verifies | — | — |
-| Limits on AI improving AI | — | — | Helps | — | — |
-| Price-based measures | Helps | — | — | — | Verifies |
-
-**Verifies:** can establish compliance with the rule on its own, within the actors and sites it reaches. **Helps:** supplies evidence the rule needs, but cannot establish compliance alone. **—:** has no bearing on the rule.
-
-Two rows stand out. Release gating rests on a single tool, so that tool's failure scenarios are the rule's. Limits on AI improving AI have no tool here that verifies them: the proposals that impose them rely on evaluators' access inside companies, which this comparison does not yet cover.
+Two rows stand out. Release gating rests on a single tool, so that tool's failure scenarios are the rule's. Limits on AI improving AI have no tool here that verifies them: the proposals that impose them rely on evaluators' access inside companies.
 
 ## 6. Verification interventions (short descriptions)
 
-The tools address different parts of the problem. The first two establish an inventory and check its physical counterpart. The remaining three examine capabilities, restrict communication or account for compute use.
+The tools address different parts of the problem: some establish an inventory and check its physical counterpart; others examine capabilities, restrict communication or account for compute use.
 
 **Chip production ledger.** A register of every advanced AI chip, recording who made it, who holds it and where it is. It makes the world's AI computing power countable, so that limits on it can be checked.
 
@@ -192,7 +187,7 @@ Provided gaps are measured and published, the ledger holds up well over time. Si
 - Inspections of chip factories can enforce a halt or cap on production. Fewer than 20 factories make the most advanced AI chips, and their output can be reconciled with production records.
 - Inspectors can check physical limits on training, such as how chips are cabled together, or devices that let a data centre run models but not train them.
 
-Four of the five proposals use inspections, with the MIRI agreement, AI 2040 and the Hardwired Pause treating them as core – for example, to confirm that chips have been gathered in declared sites or converted to running models only.
+Four of the proposals use inspections, with the MIRI agreement, AI 2040 and the Hardwired Pause treating them as core – for example, to confirm that chips have been gathered in declared sites or converted to running models only.
 
 Coverage is narrow, since inspections only reach declared sites or sites identified by intelligence. Additionally, costs grow with the number of sites, at roughly \$9–49 per chip inspected plus \$2,600–6,000 per visit to a cluster (CSET estimate), so that in practice inspections focus on large facilities and chip factories, chosen according to risk. Importantly, inspections do not stop chips from being used, and monitored data centres can keep serving AI models.
 
@@ -343,6 +338,8 @@ We score each tool on six criteria, shown on five-point meters (dots for what a 
 **Expected behaviours.** For four actors (AI labs, chip and cloud firms, a leading state, a trailing state), we state whether we expect them to *cooperate*, *circumvent* (comply on paper while evading in practice) or *undermine* (work to weaken the rule).
 
 All scores reflect our judgement, based on the sources listed on each tool's page.
+
+**Other classifications.** In the table of how much each proposal relies on each tool, tools are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the tool with more Core entries. The rules table, each proposal's position on the chart and the routes to more capable AI that each tool reaches are our reading of the proposals and of the tool pages.
 
 ### Glossary
 
