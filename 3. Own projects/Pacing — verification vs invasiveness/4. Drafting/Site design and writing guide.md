@@ -6,7 +6,7 @@
 
 - Readers are policy people new to pacing verification. The test for the whole site: someone in the pacing circle opens it and knows at once what it does and what it is for.
 - The site is organised in three levels: pacing proposals, the rules a proposal imposes, and the tools that can verify each rule. New material goes at the level it belongs to.
-- It is built to grow: more proposals, rules and tools will be added. Nothing in the text or the layout may depend on how many there are today.
+- **It is built to grow**, and every design choice is tested against growth: would it still work with twice the proposals, rules and tools? Nothing in the text or the layout may depend on how many there are today. Adding a proposal must mean one paragraph, one row in each proposals table, one chart point and one column in the reliance table; adding a tool one mapping, one data entry and names in the rules table; adding a rule one row. The known weak point is any table with one column per proposal (the reliance table): when it stops fitting a screen, move it to the tool pages ("which proposals rely on this tool") rather than shrink it.
 
 ## 2. Writing
 
@@ -26,14 +26,20 @@
 3. **Headings never balance their line breaks** (`text-wrap: balance` is not used). Titles run to the full width of the text column.
 4. **Boxes are flat and full width**, one per row (tool cards, policy questions). No tall boxes dividing the page into columns.
 5. **Legends list one entry per line.**
-6. **Tables and the figure on the main page are numbered** ("Table 1 · Title", "Figure 1 · Title"), in page order, and the caption is a single small, centred line in the sans-serif face, just above the table or figure. A caption is never a subsection title: the subsection has its own heading, and the caption names what the table shows. Tool pages and the appendix key are not numbered.
-7. **Cells with several items are bulleted.** In the drafting file and the data the items are separated by "; "; the page renders the list.
+6. **Tables and the figure on the main page are numbered** ("Table 1 · Title", "Figure 1 · Title"), in page order. The caption is a single small, centred line in the sans-serif face, **just above** the table or figure, for tables and figures alike (settled 17 Dec 2026: above, not underneath). A caption is never a subsection title: the subsection has its own heading, and the caption names what the table shows, not the subsection's name. No sentence introduces a captioned table; the caption and the column headings do that. Tool pages and the appendix key are not numbered.
+7. **Cells with several items are bulleted**, each item starting with a capital. In the drafting file and the data the items are separated by "; "; the page renders the list. Column titles are written as the reader's question or choice where that reads naturally ("How to handle software progress", "Keep or remove the physical capacity to accelerate").
 8. **Tool names in tables are links** to the tool's page.
 9. **Charts show the data as a list where it is read as one** (the proposals in each cell of Figure 1 are bullets).
 10. **Colours:** the existing palette only (ink, paper, line, muted, link, the greens of the badges and the summary box). Badges: dark green for the strongest category (Core), pale green for the middle (Partial), dashed for the weakest (Option), a dash for none.
 11. **Nothing external:** no libraries, fonts or network requests; nothing stored in the browser.
 12. **Scrolling hint on wide tables** reads "Scroll →", nothing longer.
 13. **One font family for body text and interface** (the sans-serif stack), the serif for the title, section headings and the first paragraph of the introduction only. Tables, captions, legends, cards and the package explorer are all sans-serif.
+14. **A subsection follows one pattern:** bold heading (h3), at most one sentence of setup, then the caption and the table or figure, then at most one paragraph of what stands out. The proposals list is the exception: collapsible entries with an "Expand all" control.
+15. **Tables:** shaded header row; the first column sticky when the table scrolls sideways; wide tables scroll inside the page with the hint "Scroll →"; tool names link to the tool's page.
+16. **Scores** are shown as five-point meters with a word (Low … High, Light … Heavy), never as bare numbers; clicking a meter opens its justification and the rubric row it was scored against.
+17. **Defined terms** are marked with a dotted underline and explained on hover or tap; the glossary is the single list of them.
+18. **The package page** keeps this order: the tools (chain and cards); why this package; who would work around it (by actor, with reasons); what it asks for; blind spots (routes only); how this was worked out (collapsed); copy as text. Its choices (rule, priorities, limit) travel in the address, nothing is stored in the browser.
+19. **Appendix** blocks ("How we score", "Glossary") are collapsed by default and open for printing.
 
 ## 4. Process
 

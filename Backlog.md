@@ -40,7 +40,6 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 - **Check Claude's classifications** on the site, with Ernest: the Verifies / Helps / — cells of the rules-by-tools table, the five positions on the "Where the proposals sit" chart, and the `routes` field per tool (which routes to more capable AI each reaches). Also confirm that part 2 of Amodei's essay makes capability evaluation Core in his column (which moved it to rank 2).
 - **Reply to Ernest's 11 Dec message** with what changed (unanswered as of 17 Dec). Two of her 10 Dec questions are also still unanswered by him: what he meant by linking the methods in the tools to his articles (the site now has an empty per-tool "long-form article" link waiting for his addresses), and how he can contribute to the public repository.
 - **Check Claude's classifications** also in the new strategic-differences table (Table 1), filled from the proposal texts.
-- **Captions: settle the placement.** Her feedback asked both for captions underneath and for small centred captions just above; the site now has them just above. Confirm or switch.
 
 **Her own five points (DM, 10 Dec 2026), with Ernest's answers (11 Dec):**
 

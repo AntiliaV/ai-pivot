@@ -64,7 +64,7 @@ The second essay turns these steps into five principles for legislation aimed at
 
 The proposals share the aim of buying time, and differ in four choices.
 
-| Proposal | What continues while society buys time | Trust in safety evidence | Software progress | Physical capacity to accelerate |
+| Proposal | What continues while society buys time | Trust in safety evidence | How to handle software progress | Keep or remove the physical capacity to accelerate |
 |-----------|-----------|-----------|-----------|-----------|
 | MIRI agreement | Existing models keep running; training above the thresholds stops | Low: development stops until it can be shown to be safe | Restricted directly: the treaty body limits which training techniques may be used | Kept, but locked down: chips registered, gathered in monitored sites, their links restricted |
 | AI 2040: Plan A | Existing models keep serving, from data centres converted to run them only | Relied on for releases: verified evaluations gate every new model | Not targeted directly | Kept, but converted: large data centres run existing models only; every chip tracked |
