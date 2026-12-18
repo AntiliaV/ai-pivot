@@ -46,6 +46,12 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
   6. Whether to add one tool for hidden capacity next ("detecting undeclared sites": satellite and power monitoring, intelligence, whistleblowers), and score it first under the revised scoring method.
   7. With Charles too: the scoring package (see "Scoring" below), which needs a call.
 
+**New site architecture (Antilia, 18 Dec; `Decisions.md`; rules in section 5 of the design guide).** Stage 1 is built: vocabulary ("verification mechanism" everywhere), section 01 with search, filters and proposals to tick, section 02 with the ranked table and the mechanism explorer, contents list with subsections, stronger underline for defined terms.
+
+- **To review on the site:** the new main page; the three policy questions in the summary; her second summary sentence, where "tools" and "verification tool" became "mechanisms" and "verification mechanism"; the filter value given to each proposal (Amodei's "kept unconditionally" is the least certain).
+- **Stage 2, next:** "Strategic considerations", a few paragraphs in Antilia style, based on the Agenda and the other readings, for her review before it goes on the site.
+- **Stage 3:** the builder's second step as a choice of weights on assurance, cost, feasibility and intrusiveness, showing the packages no other package beats and how the winner changes with the weights; the setting (one state's law or an agreement between states) asked in step 1; "reaches the right actors" dropped as a score; "holds up over time" kept on the mechanism pages only.
+
 **Package builder, second version (scope agreed 17 Dec, `Decisions.md`).** It should answer three questions: what verifying one rule takes; what verifying a whole proposal takes; what package is feasible under given constraints.
 
 - **First increment built on 17 Dec** (`Decisions.md`): the package page shows, rule by rule, what a package establishes, supports and leaves open; a whole proposal can be chosen; tools can be added or removed by hand; the text export carries all of it. The objectives tables now live in `Website text.md`, section 6; the draft file keeps the reasoning. Table 3's last two columns are now computed from those tables ("What the tools establish", "What stays open"). **To review on the site:** the new section of the package page; Table 3; the tick boxes for tools, which were not tried in a browser.

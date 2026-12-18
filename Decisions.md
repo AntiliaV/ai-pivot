@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-18 — New site architecture; "verification mechanism"; an optimiser is back in scope
+
+Antilia redesigned the main page around three steps: explore and tick proposals (search and three filters; none ticked at the start), see what the ticked proposals say and which mechanisms they rely on, then build a package. Tables and figures she did not name (strategic differences, the chart, the rules table) leave the main page; their data stays for the filters and the builder. Vocabulary fixed at one word per level; "mechanism" chosen over "intervention" because the Agenda uses "intervention" 208 times for a pacing measure. **Reverses 17 Dec:** an optimiser over weights is now wanted, because assurance has a non-arbitrary measure (objectives established); it will show the packages no other beats, not one answer. Also: the setting becomes a step-1 question; "reaches the right actors" is dropped as a score; two cells of "What each mechanism requires" set to "Partly" pending Ernest. Stage 1 built.
+
 ### 2026-12-18 — Package builder: second increment, built against the three policy questions
 
 Antilia asked whether the builder answered her three questions (a rule; a proposal or bill; a set of constraints). Assessment: the first mostly, the second only for the five listed proposals, the third hardly. She asked for all five fixes: several rules ticked at once, with proposals as presets (any bill can now be entered by hand); a burden limit beside the invasiveness limit; conditions from three facts per tool; the fit filter kept only for picked priorities; and a section saying what the choices cost in parts of each rule. *Why the fit filter was cut back:* someone asking about a rule has set no priorities, and the filter left out tools that add evidence. All five tools are "available now" in the mappings, so that condition filters nothing yet. Touched: site repository (120 self-checks), `Website text.md` (new table "What each tool requires"), the design guide.
