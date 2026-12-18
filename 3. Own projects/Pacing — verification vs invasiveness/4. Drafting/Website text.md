@@ -397,7 +397,7 @@ Thresholds and counting rules are easy to update, and metering can be lifted wit
 
 **Regulatory burden.** Regulators set common counting rules and thresholds, receive providers' reports, and audit their records and identity checks. Most of the work therefore falls on providers and reuses billing and customer checks that already exist for export controls, while agreed counting conventions avoid disputes about what counts. Reconciling reports across countries would, however, require an international body, for example one modelled on the Financial Action Task Force against money laundering.
 
-## 4. The method
+## 4. Appendix
 
 ### How we score
 

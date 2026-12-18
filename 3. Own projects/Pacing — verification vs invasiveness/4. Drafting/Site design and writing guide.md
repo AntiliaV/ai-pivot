@@ -60,8 +60,8 @@
 *Antilia's redesign. Where a rule above says otherwise (the page order in 3.1, the ranked summaries in 3.20, Table 3 in 3.24, the form in 3.25), this section wins.*
 
 1. **One word per level, everywhere:** proposal, rule, objective, verification mechanism, package. Not "tool", and not "intervention": the Agenda uses "intervention" for a pacing measure. The builder is the "verification package builder".
-2. **Main page order:** title; executive summary; introduction (no number); 01 Pacing proposals and how to verify them; 02 Verification mechanisms; 03 Verification package builder; 04 The method.
-3. **Section 01** has two subsections. "Explore proposals": a search box, three filters (how it handles physical compute; how it handles software progress; who it binds), a list of proposals to tick, then the descriptions of the ticked proposals. Nothing is ticked at the start. "What kind of verification does each proposal entail?": the rule-to-mechanism table, for the ticked proposals only.
+2. **Main page order:** title; executive summary; introduction (no number); 01 Pacing proposals and how to verify them; 02 Verification mechanisms; 03 Verification package builder; 04 Appendix.
+3. **Section 01** has two subsections. "Explore proposals": a search box, three filters (how it handles physical compute; how it handles software progress; who it binds), a list of proposals to tick, then the descriptions of the ticked proposals. Nothing is ticked at the start, and the list itself stays closed until "Show all proposals" is clicked or a search or filter narrows it. "What kind of verification does each proposal entail?": the rule-to-mechanism table, one closed entry per ticked proposal, opened by a click like the descriptions.
 4. **Section 02** has three subsections. "Verification mechanisms most core to the proposals": the ranked table, with columns for the ticked proposals only. "Strategic considerations": a short written note (to come). "Explore verification mechanisms": a search box, three filters (rule it helps verify; what it establishes; where it acts), one card per mechanism.
 5. **A table that depends on the ticked proposals shows a dashed box when none is ticked**, saying where to tick. It is never shown empty.
 6. **Anything not named in this architecture is off the main page:** the strategic-differences table, the chart of proposals, the rules table. Their content stays in `Website text.md` under "Kept for the filters and the builder" or under section 3, because the filters and the builder use it.
@@ -69,5 +69,5 @@
 8. **The contents list shows subsections**, indented under their section, without numbers.
 9. **Defined terms** have a dotted underline in the link colour, two pixels thick. No sentence tells the reader to hover or tap. The key words of the site (rule, objective, verification mechanism, verification package) are in the glossary.
 10. **Captions are renumbered in page order:** Table 1 is the rule-to-mechanism table, Table 2 the ranked mechanisms.
-11. **Filters are chips** (small rounded tick boxes) in three columns above the list they filter; each proposal in the list shows its three filter values as small tags.
+11. **Filters are menus** ("Any", then the options), like "Start from a proposal" in the builder, in three columns above the list they filter. A proposal's box in the list shows its name only: no filter values, and no number in front of a ticked proposal's entry.
 
