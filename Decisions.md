@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-18 — Builder step 2: four weights, and the packages no other package beats
+
+Built as agreed: every package is measured on assurance, intrusiveness, cost and feasibility; packages beaten on all four are dropped; the one with the highest weighted total is shown, with the share of all weights for which each would come first. *Why this form:* nothing is added up across mechanisms, so the 1-to-5 scores are only compared, and the page shows the alternatives instead of one "optimal" answer (in the Y-12 study equal weights gave a winner its authors rejected). The form's limits, conditions and priorities are gone; the setting is asked in step 1. "Strategic considerations" approved by Antilia and added to section 02. Not done, on purpose: removing "reaches the right actors" as a score, which waits for the rescoring.
+
 ### 2026-12-18 — New site architecture; "verification mechanism"; an optimiser is back in scope
 
 Antilia redesigned the main page around three steps: explore and tick proposals (search and three filters; none ticked at the start), see what the ticked proposals say and which mechanisms they rely on, then build a package. Tables and figures she did not name (strategic differences, the chart, the rules table) leave the main page; their data stays for the filters and the builder. Vocabulary fixed at one word per level; "mechanism" chosen over "intervention" because the Agenda uses "intervention" 208 times for a pacing measure. **Reverses 17 Dec:** an optimiser over weights is now wanted, because assurance has a non-arbitrary measure (objectives established); it will show the packages no other beats, not one answer. Also: the setting becomes a step-1 question; "reaches the right actors" is dropped as a score; two cells of "What each mechanism requires" set to "Partly" pending Ernest. Stage 1 built.
