@@ -8,16 +8,6 @@ Verifying agreements to pace AI
 
 ## Introduction
 
-An agreement to slow frontier AI development faces a practical problem: how can participants gain enough confidence that others are exercising the same restraint? A company that delays training may lose ground to a competitor. A state that accepts limits may fear a rival's undisclosed programme. Verification can reduce these uncertainties, but it also requires access to commercially and strategically sensitive information, infrastructure or decisions.
-
-Pacing means deliberately moderating the development, deployment or spread of AI capabilities. Its purpose may be to give safety research, institutions and public deliberation more time to respond to emerging risks. Agreements can take different forms: a limit on training compute, a temporary pause, or a requirement to demonstrate specified safeguards before developing or releasing a model. Each creates a different verification task.
-
-This note compares verification mechanisms: chip production ledgers, physical chip inspections, independent capability evaluations, interconnect bandwidth caps and cloud workload metering. It examines what each can establish, how that evidence could support pacing, and what compliance would require from governments, AI developers and infrastructure providers. Recent pacing proposals provide reference points for the comparison.
-
-The central finding is that a credible regime would need complementary mechanisms. A ledger records where chips should be; inspections check those declarations; metering and network controls provide evidence about, or place limits on, their use; evaluations test selected model capabilities. None establishes, by itself, that frontier capability development has stopped.
-
-The design challenge is therefore to obtain enough assurance about a specified restriction while limiting unnecessary disclosure, disruption and external control. More access can improve assurance, but it can also make an agreement harder to negotiate and sustain. Better technical design and governance may reduce both problems.
-
 This note develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how verification requirements and the responses they induce affect the prospects for coordinated restraint.
 
 ## Executive summary
@@ -34,7 +24,7 @@ The site addresses three practical policy questions:
 
 ### Explore proposals
 
-We use recently published pacing proposals as reference points; each mentions which verification mechanisms it would rely on.
+We use recently published pacing proposals as reference points.
 
 [**MIRI agreement**](https://arxiv.org/abs/2511.10783) (Scher, Abecassis, Barnett & Abeyta, 2025). Proposed by the Machine Intelligence Research Institute, this is an international treaty to stop the development of superintelligent AI until it can be done safely. Parties register every cluster of AI chips above 16 H100-equivalents and gather them in declared, monitored facilities. Training runs above 10²⁴ FLOP are banned, while runs between 10²² and 10²⁴ FLOP require prior approval, with inspectors present. A treaty body monitors how chips are used, approves every chip transfer and limits which training techniques may be used; it can also restrict how fast chips communicate, so that they can run existing models but not train new ones.
 
@@ -110,8 +100,6 @@ Sources: Douglas et al. (2026), [*Pacing the Frontier*](https://pacing.tech/); H
 
 ### Explore verification mechanisms
 
-The mechanisms address different parts of the problem: some establish an inventory and check its physical counterpart; others examine capabilities, restrict communication or account for compute use.
-
 **Chip production ledger.** A register of every advanced AI chip, recording who made it, who holds it and where it is. It makes the world's AI computing power countable, so that limits on it can be checked.
 
 **Physical chip inspection.** Inspectors visit facilities to check that the chips there match what was declared. Inspection keeps the ledger honest and can confirm that chips are switched off or sealed.
@@ -123,17 +111,6 @@ The mechanisms address different parts of the problem: some establish an invento
 **Cloud workload metering.** Cloud providers check who their customers are and report when a project's use of computing power nears a limit. It is quick to set up, but blind to labs' own data centres.
 
 ## 3. Verification package builder
-
-The package builder combines verification mechanisms into packages and compares them on four dimensions. Assurance is the share of the chosen rules' objectives that a package establishes, an objective it only supports counting for half. Intrusiveness is the deepest access any of its mechanisms needs from AI labs. Cost is the heaviest burden any of them places on government. Feasibility is how soon its slowest mechanism is available, and how well each fits the chosen setting. One or several rules are ticked, or the rules of a proposal, and the setting is chosen: one state's law, or an agreement between states. Four weights then say how much each dimension matters. The builder lists every package that no other package beats on all four dimensions, shows the one that scores highest for the chosen weights, and reports for what share of all possible weights each package would come first. For each rule, the package page shows what the package establishes, what it only supports and what stays open. Mechanisms can then be added or removed by hand. It also lists what the package asks of AI labs and of government, and its blind spots: the routes to more capable AI that no mechanism in it reaches, and the actors expected to work around it.
-
-A package does not estimate the combined probability of detecting violations, the total cost of a regime or the likelihood that states would accept it.
-
-Supporting measures in the configuration assessed here:
-
-- **Physical chip inspection is linked to the chip ledger.** The ledger supplies the declared inventory against which inspectors check a facility. Inspections can also use other records or investigate suspected sites, so this is a design choice for the builder rather than a universal prerequisite for inspection.
-- **A physical interconnect cap is linked to inspection.** Inspectors check network layouts and physical restrictions. Seals, monitoring or other controls are needed to maintain confidence between visits; a visit alone cannot establish that cables will remain disconnected afterwards.
-
-A package always contains the supporting measures that its mechanisms require; a mechanism is never counted without them.
 
 ### The rules
 
@@ -481,3 +458,34 @@ The proposals share the aim of buying time, and differ in four choices.
 ### Invasiveness differences between proposals
 
 The proposals were chosen for being the most discussed and the most specific about verification, not for spanning the range of views on pacing. The chart places each on two axes: how far it would slow frontier development, and who it would bind.
+
+### Package builder: how it works, and supporting measures
+
+The package builder combines verification mechanisms into packages and compares them on four dimensions. Assurance is the share of the chosen rules' objectives that a package establishes, an objective it only supports counting for half. Intrusiveness is the deepest access any of its mechanisms needs from AI labs. Cost is the heaviest burden any of them places on government. Feasibility is how soon its slowest mechanism is available, and how well each fits the chosen setting. One or several rules are ticked, or the rules of a proposal, and the setting is chosen: one state's law, or an agreement between states. Four weights then say how much each dimension matters. The builder lists every package that no other package beats on all four dimensions, shows the one that scores highest for the chosen weights, and reports for what share of all possible weights each package would come first. For each rule, the package page shows what the package establishes, what it only supports and what stays open. Mechanisms can then be added or removed by hand. It also lists what the package asks of AI labs and of government, and its blind spots: the routes to more capable AI that no mechanism in it reaches, and the actors expected to work around it.
+
+A package does not estimate the combined probability of detecting violations, the total cost of a regime or the likelihood that states would accept it.
+
+Supporting measures in the configuration assessed here:
+
+- **Physical chip inspection is linked to the chip ledger.** The ledger supplies the declared inventory against which inspectors check a facility. Inspections can also use other records or investigate suspected sites, so this is a design choice for the builder rather than a universal prerequisite for inspection.
+- **A physical interconnect cap is linked to inspection.** Inspectors check network layouts and physical restrictions. Seals, monitoring or other controls are needed to maintain confidence between visits; a visit alone cannot establish that cables will remain disconnected afterwards.
+
+A package always contains the supporting measures that its mechanisms require; a mechanism is never counted without them.
+
+### Earlier prose of the main page (removed 18 December 2026, kept for the rewrite)
+
+*Introduction, first five paragraphs:*
+
+An agreement to slow frontier AI development faces a practical problem: how can participants gain enough confidence that others are exercising the same restraint? A company that delays training may lose ground to a competitor. A state that accepts limits may fear a rival's undisclosed programme. Verification can reduce these uncertainties, but it also requires access to commercially and strategically sensitive information, infrastructure or decisions.
+
+Pacing means deliberately moderating the development, deployment or spread of AI capabilities. Its purpose may be to give safety research, institutions and public deliberation more time to respond to emerging risks. Agreements can take different forms: a limit on training compute, a temporary pause, or a requirement to demonstrate specified safeguards before developing or releasing a model. Each creates a different verification task.
+
+This note compares verification mechanisms: chip production ledgers, physical chip inspections, independent capability evaluations, interconnect bandwidth caps and cloud workload metering. It examines what each can establish, how that evidence could support pacing, and what compliance would require from governments, AI developers and infrastructure providers. Recent pacing proposals provide reference points for the comparison.
+
+The central finding is that a credible regime would need complementary mechanisms. A ledger records where chips should be; inspections check those declarations; metering and network controls provide evidence about, or place limits on, their use; evaluations test selected model capabilities. None establishes, by itself, that frontier capability development has stopped.
+
+The design challenge is therefore to obtain enough assurance about a specified restriction while limiting unnecessary disclosure, disruption and external control. More access can improve assurance, but it can also make an agreement harder to negotiate and sustain. Better technical design and governance may reduce both problems.
+
+*Explore verification mechanisms, lead paragraph:*
+
+The mechanisms address different parts of the problem: some establish an inventory and check its physical counterpart; others examine capabilities, restrict communication or account for compute use.
