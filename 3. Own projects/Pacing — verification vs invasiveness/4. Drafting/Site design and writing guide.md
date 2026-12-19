@@ -69,7 +69,7 @@
 8. **The contents list shows subsections**, indented under their section, without numbers.
 9. **Defined terms** have a dotted underline in the link colour, two pixels thick. No sentence tells the reader to hover or tap. The key words of the site (rule, objective, verification mechanism, verification package) are in the glossary.
 10. **Captions are renumbered in page order:** Table 1 is the rule-to-mechanism table, Table 2 the ranked mechanisms.
-11. **Filters are menus** ("Any", then the options), like "Start from a proposal" in the builder, in three columns above the list they filter. A proposal's box in the list shows its name only: no filter values, and no number in front of a ticked proposal's entry. Each option shows in brackets how many items it would leave, given the search and the other filters; an option that would leave none is greyed out and cannot be chosen (19 Dec 2026).
+11. **Filters are menus** ("Any", then the options), like "Start from a proposal" in the builder, in three columns above the list they filter. A proposal's box in the list shows its name only: no filter values, and no number in front of a ticked proposal's entry. An option that would leave nothing, given the search and the other filters, is greyed out and cannot be chosen; no count is shown beside the options (19 Dec 2026).
 12. **"Strategic considerations"** sits between the ranked table and the mechanism explorer: a few paragraphs in Antilia's style, general enough to survive new proposals and mechanisms, each claim followed by its source (author and year), and a last small line listing the sources.
 13. **The builder has two steps.** Step 1: the rules to verify (a menu "Start from a proposal", tick boxes with each rule's meaning under its name) and a menu "Who the rules would bind" (an agreement between states; one state's law), which a proposal sets when it is chosen. Step 2: "How much does each matter?", four sliders from 0 to 4 (assurance; low intrusiveness for AI labs; low cost for government; feasibility). No limits, conditions or priorities.
 14. **The package page built from weights** shows, after the mechanisms and the list for ticking by hand, a table "Packages that no other package beats": one row per package, most assurance first, with its four measures in words and the share of all weights for which it would come first; the package shown above is marked, the others link to their own page. No single package is called optimal.
@@ -97,12 +97,12 @@
     - Each party in "What implementation requires" has a small line icon, in one colour, to the left of its name. The items do not name their mechanism.
     - The comparison section is called "Compare your options" and the package's column "Current verification package" (her wording; an exception to item 5).
     - There is no section on sensitivity to priorities, and the share of weightings for which a package comes first is shown nowhere.
-    - "How to read this" sits at the top of the page, above the card: one sentence that says what an objective is, always shown, then the fuller text and the three badges behind a click. In the card, "objectives" is a defined term.
+    - "How to read this" sits at the top of the page, above the card: one sentence that says what an objective is, always shown, with its four key terms in bold, then the fuller text and the three badges behind a click. In the card, "objectives" is a defined term.
     - "Compare your options" holds the table and the closed list of packages only, with no text on what is gained or given up.
     - "Implications for the agreement" keeps the prerequisites, the research priorities and the negotiation priorities only.
 12. **In section 03 of the main page**, the four dimensions (assurance, intrusiveness, cost, feasibility) are a bulleted list.
 
-13. **"How we score" is on each mechanism's page**, closed, before the sources (Antilia, 19 Dec 2026): the main page shows no scores. The main page's appendix holds the glossary only. Its source stays under section 4 of `Website text.md`.
+13. **Each mechanism's page ends with a section "Appendix"** holding two closed blocks, "How we score" and "Sources" (Antilia, 19 Dec 2026): the main page shows no scores. The main page's appendix holds "Our classifications" and the glossary. In `Website text.md` both texts stay under section 4, "How we score".
 
 ## 7. Links back
 
