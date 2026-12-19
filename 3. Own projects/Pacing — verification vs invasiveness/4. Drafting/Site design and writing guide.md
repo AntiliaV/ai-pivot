@@ -22,7 +22,7 @@
 ## 3. Layout and format
 
 1. **Order of the main page:** title; executive summary box; numbered sections (01 Introduction; 02 Pacing proposals; 03 What kind of verification does each proposal entail?; 04 Verification mechanisms; 05 the package builder; 06 Appendix). Section numbers and the contents list must agree. Subsections have bold run-in titles (h3): in 02, "Pacing proposals considered", "Strategic differences between proposals", "Invasiveness differences between proposals"; in 03, "What each proposal says and leaves unsaid", then the two summaries (rules, then mechanisms).
-2. **Executive summary:** a boxed block under the title (pale green fill, dark green border), two paragraphs, then the three policy questions as flat, full-width rows, each a link to its section.
+2. **Executive summary:** a boxed block under the title (pale green fill, dark green border), two paragraphs, then the three policy questions as flat, full-width rows, each a link to its section. Each row shows the question only, in bold, across the full width (Antilia, 19 Dec 2026); the sentence that used to sit beside it stays in `Website text.md` and is not shown.
 3. **Headings never balance their line breaks** (`text-wrap: balance` is not used). Titles run to the full width of the text column.
 4. **Boxes are flat and full width**, one per row (mechanism cards, policy questions). No tall boxes dividing the page into columns.
 5. **Legends list one entry per line.**
@@ -96,11 +96,17 @@
     - The three status badges are explained inside "How to read this", one per line, after its text. They are not shown under the section title.
     - Each party in "What implementation requires" has a small line icon, in one colour, to the left of its name. The items do not name their mechanism.
     - The comparison section is called "Compare your options" and the package's column "Current verification package" (her wording; an exception to item 5).
-    - There is no section on sensitivity to priorities.
+    - There is no section on sensitivity to priorities, and the share of weightings for which a package comes first is shown nowhere.
+    - "How to read this" sits at the top of the page, above the card: one sentence that says what an objective is, always shown, then the fuller text and the three badges behind a click. In the card, "objectives" is a defined term.
+    - "Compare your options" holds the table and the closed list of packages only, with no text on what is gained or given up.
     - "Implications for the agreement" keeps the prerequisites, the research priorities and the negotiation priorities only.
 12. **In section 03 of the main page**, the four dimensions (assurance, intrusiveness, cost, feasibility) are a bulleted list.
 
-## 7. Citations
+## 7. Links back
+
+1. **A mechanism's page leads back to where the reader came from**, with their choices. Opened from a package, it shows "Back to the verification package" before "All mechanisms"; opened from the main page with proposals ticked, "All mechanisms" returns there with the same proposals ticked. The way back travels in the address and is kept when moving to the previous or next mechanism. A link back names its destination; none says only "Back".
+
+## 8. Citations
 
 1. **Citations are hyperlinks** (Antilia, 19 Dec 2026), in preference to author and year in brackets: link the words that carry the claim, or the title in a line of sources. A link goes to the source's own page, to the section where the source has one.
 
