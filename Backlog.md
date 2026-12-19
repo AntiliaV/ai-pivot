@@ -65,6 +65,7 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 
 **Scoring (her point 5).**
 
+- **First scoring round, not started.** The tools are in `4. Drafting/Scoring/` (19 Dec): prompts, `scoring.py`, and the page for the human check, with a demonstration page on invented data. To decide: which mechanism goes first, and where the Opus 5.5 runs are made. Not yet tried on a real source: the check that each passage is in its source file.
 - **Review the draft revision of the scoring method** (`4. Drafting/Scoring method.md`, section "Proposed revision (draft, not in force)"), then take it to Ernest and Charles. It is the package Antilia chose on 17 Dec from the comparison (`4. Drafting/Scoring criteria in other projects (review).md`): one setting (an agreement between states) with a tag for tools that also work under national law; tags for evidence source and deployment requirement; five defined levels per criterion, with borrowed scales for readiness and invasiveness; one AI model fixed in advance (Claude Opus 5.5) scores in five blind runs from an evidence sheet, and one person checks every score (changed on 19 Dec, `Decisions.md`; it replaces three people scoring independently; no second scorer and no blind pilot for now); relevance to pacing replaced by the objectives mapping; criteria not split.
 - Nine source PDFs filed in `0. Inputs/*Readings/` on 17 Dec and read (depth stated in the comparison).
 
