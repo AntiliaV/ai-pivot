@@ -97,8 +97,9 @@
     - Each party in "What implementation requires" has a small line icon, in one colour, to the left of its name. The items do not name their mechanism.
     - The comparison section is called "Compare your options" and the package's column "Current verification package" (her wording; an exception to item 5).
     - There is no section on sensitivity to priorities, and the share of weightings for which a package comes first is shown nowhere.
-    - The page opens with a section "Introduction and key terms", on the page background with nothing folded away: a sentence on what the page is, the sentence that defines the key terms (in bold), the paragraph on what establishing and supporting mean, and the three badges with a line each. There is no line above the page's title. In the card, "objectives" is a defined term.
-    - Anything that opens on a click looks like it: each objective is a white box with an arrow at the right, and each pacing rule's heading has an arrow at the left.
+    - The page opens with a section "Introduction and key terms", on the page background with nothing folded away and kept lean: one short paragraph that says what the page is and defines the key terms (in bold), then the three badges with a line each. There is no line above the page's title. In the card, "objectives" is a defined term.
+    - In "What can and cannot be verified", each pacing rule is a white box that opens, with an arrow at the left of its name. The objectives inside are plain rows; a row still opens on a click.
+    - Section titles use the same serif style and size as on the main page and the mechanism pages.
     - "Compare your options" holds the table and the closed list of packages only, with no text on what is gained or given up.
     - "Implications for the agreement" keeps the prerequisites, the research priorities and the negotiation priorities only.
 12. **In section 03 of the main page**, the four dimensions (assurance, intrusiveness, cost, feasibility) are a bulleted list.
