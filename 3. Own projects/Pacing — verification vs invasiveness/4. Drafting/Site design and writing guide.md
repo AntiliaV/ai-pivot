@@ -75,3 +75,22 @@
 14. **The package page built from weights** shows, after the mechanisms and the list for ticking by hand, a table "Packages that no other package beats": one row per package, most assurance first, with its four measures in words and the share of all weights for which it would come first; the package shown above is marked, the others link to their own page. No single package is called optimal.
 15. **Prose on the main page** (written on 18–19 Dec 2026 by a ChatGPT agent from Antilia's prompt, then edited by her; this replaces the minimum-prose rule of 18 Dec). Each of these places has a short text of its own: the introduction; the opening of sections 01, 02 and 03; above the proposal filters; above Table 1; above Table 2; "Strategic considerations"; above the mechanism filters. Each is a paragraph in `Website text.md` under its heading, a field in `data/interventions.js` and a check in the validator, so a new place needs all three plus one line in `js/app.js`. Claims in "Strategic considerations" no longer carry author and year in the text (her edit, which replaces that part of item 12); the line of sources under the note stays. The introduction's last sentence links *Pacing the Frontier* to the Agenda.
 
+## 6. The package page as an assessment (19 December 2026)
+
+*Built from a mock-up Antilia chose (a ChatGPT suggestion). It replaces rules 3.18, 3.23 and 3.26 for the package page.*
+
+1. **Order of the page:** the assessment card (mechanisms, four measures, what they mean for the agreement, the principal unresolved issue, the key implementation requirement); what can and cannot be verified; what implementation requires; what alternative packages buy or give up; how sensitive the suggestion is to priorities; implications for the agreement; further detail, closed (why this package, who would work around it, blind spots, how it was worked out); print and copy.
+2. **Nothing is written for a particular package.** Every sentence is assembled from data held per rule, per objective and per mechanism, so a new rule or mechanism changes the page without editing.
+3. **Assurance is shown as a count with a bar in three parts** ("3 of 5 objectives established"), never as a percentage: it is not a probability of detection.
+4. **The three statuses keep their three badges** (dark green, pale green, dashed). No red or amber. An objective that no mechanism on the site establishes carries the flag "No mechanism establishes it"; this stands in for "critical gaps", for which there is no data.
+5. **No "you" in headings** (rule 2.8): "What this means for the agreement", not "your agreement".
+6. **What implementation requires is listed by party**, in the executive summary's words (governments, AI developers, infrastructure providers) plus the parties to the agreement. The source is the table "What each mechanism asks of each party" in `Website text.md`, section 3: one row per mechanism, items separated by "; ", each drawn from that mechanism's page. Each item on the page names its mechanism. The scores stay one click away.
+7. **Two alternatives are shown beside the package**, both taken from the packages no other package beats: the less intrusive one that keeps the most assurance, and the one with the most assurance. The difference is said in objectives that change status, not in points. The full list is one click away.
+8. **Sensitivity to priorities** shows the share of all weightings for which each package comes first, and says so when another package comes first more often than the one shown.
+9. **Implications are computed:** prerequisites (supporting measures and the conditions in brackets), what is not established under any package, what adding a mechanism would close, where new mechanisms are needed, what needs the verified state's cooperation, and how far the mechanisms verify each rule. "Possible changes to the rule" is not shown: the site holds nothing on how a reworded rule would be verified.
+10. **The printed copy** opens every closed block and carries the page's address, which holds every choice.
+
+## 7. Citations
+
+1. **Citations are hyperlinks** (Antilia, 19 Dec 2026), in preference to author and year in brackets: link the words that carry the claim, or the title in a line of sources. A link goes to the source's own page, to the section where the source has one.
+

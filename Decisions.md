@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-19 — Suggested-package page rebuilt as an assessment; citations become hyperlinks
+
+Antilia chose a ChatGPT mock-up for the page the builder opens and asked for all of it. Built: an assessment card, coverage by rule, what implementation requires by party, two alternatives with what they give up or gain, sensitivity to priorities, implications for the agreement, and a print layout; the earlier sections are kept, closed. Claude's departures, each for lack of data or to follow the guide: assurance as counts, not a percentage; "no mechanism establishes it" in place of "critical gaps"; no "possible changes to the rule"; no "you"; no red or amber. New classification by Claude: the table of what each mechanism asks of each party. She also set citations as hyperlinks by default. Touched: site code, data and validator; `Website text.md`; guide sections 6 and 7.
+
 ### 2026-12-19 — Scoring procedure sized for one person: no second scorer, no blind pilot
 
 Antilia is the only person working on the project for now, so the scoring procedure cannot require two people. Dropped from the draft: a second independent scorer, a blind pilot in which she would score a mechanism before seeing the model's runs, and a separate lab-side score for invasiveness. Kept: five blind runs of one model and one human check of every score. *Cost, stated in the draft:* nothing measures how far the model and a person agree, since she sees the model's score before judging. To revisit when the team has more capacity. Touched: `Scoring method.md` (draft revision, sections 4 to 6).
