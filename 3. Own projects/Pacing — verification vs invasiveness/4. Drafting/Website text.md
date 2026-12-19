@@ -136,13 +136,10 @@ The filters connect the rule being checked to the evidence needed to check it. T
 
 The verification package builder brings these assessments together. First, choose the rules to verify, directly or by starting from a proposal, and the setting in which they would apply. Then choose how much weight to give each dimension of the comparison.
 
-**Assurance:** the share of the chosen rules' objectives that a package establishes, an objective it only supports counting for half.
-
-**Intrusiveness:** the deepest access any mechanism in the package needs from AI labs.
-
-**Cost:** the heaviest burden any of them places on government.
-
-**Feasibility:** how soon the slowest mechanism is available, and how well each fits the setting (one state's law, or an agreement between states).
+- **Assurance:** the share of the chosen rules' objectives that a package establishes, an objective it only supports counting for half.
+- **Intrusiveness:** the deepest access any mechanism in the package needs from AI labs.
+- **Cost:** the heaviest burden any of them places on government.
+- **Feasibility:** how soon the slowest mechanism is available, and how well each fits the setting (one state's law, or an agreement between states).
 
 The builder lists every package that no other package beats on all four dimensions, shows the one that scores highest for the chosen weights, and reports for what share of all possible weights each would come first. The comparison makes explicit what a different balance between assurance and demands on the parties would buy.
 

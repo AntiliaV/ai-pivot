@@ -33,7 +33,7 @@
 10. **Colours:** the existing palette only (ink, paper, line, muted, link, the greens of the badges and the summary box). Badges: dark green for the strongest category (Core), pale green for the middle (Partial), dashed for the weakest (Option), a dash for none.
 11. **Nothing external:** no libraries, fonts or network requests; nothing stored in the browser.
 12. **Scrolling hint on wide tables** reads "Scroll →", nothing longer.
-13. **One font family for body text and interface** (the sans-serif stack), the serif for the title, section headings and the first paragraph of the introduction only. Tables, captions, legends, cards and the package builder are all sans-serif.
+13. **One font family for body text and interface** (the sans-serif stack), the serif for the title and section headings only (the introduction's first paragraph is in the body font like the rest: Antilia, 19 Dec 2026). Tables, captions, legends, cards and the package builder are all sans-serif.
 14. **A subsection follows one pattern:** bold heading (h3), at most one sentence of setup, then the caption and the table or figure, then at most one paragraph of what stands out. The proposals list is the exception: collapsible entries with an "Expand all" control.
 15. **Tables:** shaded header row; the first column sticky when the table scrolls sideways; wide tables scroll inside the page with the hint "Scroll →"; mechanism names link to the mechanism's page.
 16. **Scores** are shown as five-point meters with a word (Low … High, Light … Heavy), never as bare numbers; clicking a meter opens its justification and the rubric row it was scored against.
@@ -89,6 +89,16 @@
 8. **Sensitivity to priorities** shows the share of all weightings for which each package comes first, and says so when another package comes first more often than the one shown.
 9. **Implications are computed:** prerequisites (supporting measures and the conditions in brackets), what is not established under any package, what adding a mechanism would close, where new mechanisms are needed, what needs the verified state's cooperation, and how far the mechanisms verify each rule. "Possible changes to the rule" is not shown: the site holds nothing on how a reworded rule would be verified.
 10. **The printed copy** opens every closed block and carries the page's address, which holds every choice.
+
+11. **After Antilia's review of the page (19 Dec 2026), which wins over items 1, 5, 6, 8 and 9 where they differ:**
+    - The page has no outer white box: it sits on the page background, and only the boxes inside it are white (the assessment card, the closed blocks, the tables).
+    - The reader cannot change the mechanisms by hand. An alternative package can still be opened from the comparison table; it carries a link back to the suggested one.
+    - The three status badges are explained inside "How to read this", one per line, after its text. They are not shown under the section title.
+    - Each party in "What implementation requires" has a small line icon, in one colour, to the left of its name. The items do not name their mechanism.
+    - The comparison section is called "Compare your options" and the package's column "Current verification package" (her wording; an exception to item 5).
+    - There is no section on sensitivity to priorities.
+    - "Implications for the agreement" keeps the prerequisites, the research priorities and the negotiation priorities only.
+12. **In section 03 of the main page**, the four dimensions (assurance, intrusiveness, cost, feasibility) are a bulleted list.
 
 ## 7. Citations
 

@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-19 — Package page trimmed after Antilia's review
+
+Removed at her request: the list for changing the mechanisms by hand; the section on sensitivity to priorities; and, under implications, what no package establishes, what adding a mechanism would close, and how far the mechanisms verify each rule. Also: no outer white box, the status badges explained inside "How to read this", an icon per party and no mechanism name per item, "Compare your options" with "Current verification package". On the main page the introduction's first paragraph takes the body font and the four dimensions in section 03 are bullets. Touched: site code and data; `Website text.md`; guide 3.13 and section 6.
+
 ### 2026-12-19 — Suggested-package page rebuilt as an assessment; citations become hyperlinks
 
 Antilia chose a ChatGPT mock-up for the page the builder opens and asked for all of it. Built: an assessment card, coverage by rule, what implementation requires by party, two alternatives with what they give up or gain, sensitivity to priorities, implications for the agreement, and a print layout; the earlier sections are kept, closed. Claude's departures, each for lack of data or to follow the guide: assurance as counts, not a percentage; "no mechanism establishes it" in place of "critical gaps"; no "possible changes to the rule"; no "you"; no red or amber. New classification by Claude: the table of what each mechanism asks of each party. She also set citations as hyperlinks by default. Touched: site code, data and validator; `Website text.md`; guide sections 6 and 7.
