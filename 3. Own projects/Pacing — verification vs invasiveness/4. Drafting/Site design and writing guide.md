@@ -59,7 +59,7 @@
 
 *Antilia's redesign. Where a rule above says otherwise (the page order in 3.1, the ranked summaries in 3.20, Table 3 in 3.24, the form in 3.25), this section wins.*
 
-1. **One word per level, everywhere:** proposal, rule, objective, verification mechanism, package. Not "tool", and not "intervention": the Agenda uses "intervention" for a pacing measure. The builder is the "verification package builder".
+1. **One name per level, in its full form by default** (Antilia, 19 Dec 2026): proposal, pacing rule, verification objective, verification mechanism, verification package. The short form (rule, objective, mechanism, package) is kept only where the context makes the meaning obvious: a second mention in the same paragraph, a column heading, a count ("5 of 10 objectives"), a mechanism's own page. Never "tool", and not "intervention": the Agenda uses "intervention" for a pacing measure. The builder is the "verification package builder". The glossary's entries are "Pacing rule" and "Verification objective".
 2. **Main page order:** title; executive summary; introduction (no number); 01 Pacing proposals and how to verify them; 02 Verification mechanisms; 03 Verification package builder; 04 Appendix.
 3. **Section 01** has two subsections. "Explore proposals": a search box, three filters (how it handles physical compute; how it handles software progress; who it binds), a list of proposals to tick, then the descriptions of the ticked proposals. Nothing is ticked at the start, and the list itself stays closed until "Show all proposals" is clicked or a search or filter narrows it. "What kind of verification does each proposal entail?": the rule-to-mechanism table, one closed entry per ticked proposal, opened by a click like the descriptions.
 4. **Section 02** has three subsections. "Verification mechanisms most core to the proposals": the ranked table, with columns for the ticked proposals only. "Strategic considerations": a short written note (to come). "Explore verification mechanisms": a search box, three filters (rule it helps verify; what it establishes; where it acts), one card per mechanism.
@@ -69,7 +69,7 @@
 8. **The contents list shows subsections**, indented under their section, without numbers.
 9. **Defined terms** have a dotted underline in the link colour, two pixels thick. No sentence tells the reader to hover or tap. The key words of the site (rule, objective, verification mechanism, verification package) are in the glossary.
 10. **Captions are renumbered in page order:** Table 1 is the rule-to-mechanism table, Table 2 the ranked mechanisms.
-11. **Filters are menus** ("Any", then the options), like "Start from a proposal" in the builder, in three columns above the list they filter. A proposal's box in the list shows its name only: no filter values, and no number in front of a ticked proposal's entry.
+11. **Filters are menus** ("Any", then the options), like "Start from a proposal" in the builder, in three columns above the list they filter. A proposal's box in the list shows its name only: no filter values, and no number in front of a ticked proposal's entry. Each option shows in brackets how many items it would leave, given the search and the other filters; an option that would leave none is greyed out and cannot be chosen (19 Dec 2026).
 12. **"Strategic considerations"** sits between the ranked table and the mechanism explorer: a few paragraphs in Antilia's style, general enough to survive new proposals and mechanisms, each claim followed by its source (author and year), and a last small line listing the sources.
 13. **The builder has two steps.** Step 1: the rules to verify (a menu "Start from a proposal", tick boxes with each rule's meaning under its name) and a menu "Who the rules would bind" (an agreement between states; one state's law), which a proposal sets when it is chosen. Step 2: "How much does each matter?", four sliders from 0 to 4 (assurance; low intrusiveness for AI labs; low cost for government; feasibility). No limits, conditions or priorities.
 14. **The package page built from weights** shows, after the mechanisms and the list for ticking by hand, a table "Packages that no other package beats": one row per package, most assurance first, with its four measures in words and the share of all weights for which it would come first; the package shown above is marked, the others link to their own page. No single package is called optimal.
@@ -101,6 +101,8 @@
     - "Compare your options" holds the table and the closed list of packages only, with no text on what is gained or given up.
     - "Implications for the agreement" keeps the prerequisites, the research priorities and the negotiation priorities only.
 12. **In section 03 of the main page**, the four dimensions (assurance, intrusiveness, cost, feasibility) are a bulleted list.
+
+13. **"How we score" is on each mechanism's page**, closed, before the sources (Antilia, 19 Dec 2026): the main page shows no scores. The main page's appendix holds the glossary only. Its source stays under section 4 of `Website text.md`.
 
 ## 7. Links back
 

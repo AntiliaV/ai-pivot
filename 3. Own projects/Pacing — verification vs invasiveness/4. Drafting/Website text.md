@@ -8,13 +8,13 @@ Verifying agreements to pace AI
 
 ## Introduction
 
-An agreement to pace frontier AI development asks its participants to accept limits while their competitors could benefit from pressing ahead. Before accepting those limits, a government or company needs grounds for believing that others will respect them too. Verification supplies those grounds: evidence that the agreed rules are being followed, and a way to investigate suspected violations. What can be verified therefore helps determine which agreements are possible in the first place.
+An agreement to pace frontier AI development asks its participants to accept limits while their competitors could benefit from pressing ahead. Before accepting those limits, a government or company needs grounds for believing that others will respect them too. Verification supplies those grounds: evidence that the agreed pacing rules are being followed, and a way to investigate suspected violations. What can be verified therefore helps determine which agreements are possible in the first place.
 
 The difficulty is that the information needed to demonstrate compliance can itself be sensitive. A government may want evidence about a rival’s computing capacity without giving that rival access to its own facilities. A company may accept independent scrutiny while seeking to protect its research and security arrangements. An agreement must provide enough visibility to make restraint credible on terms that participants have reason to accept and maintain.
 
-We examine this problem by connecting pacing proposals to the practical requirements of checking them. Each proposal imposes rules. Each rule requires particular things to be established, i.e. verification objectives. Verification mechanisms can establish some objectives, provide supporting evidence for others, and leave others open. Bringing mechanisms together into a verification package makes it possible to examine these contributions alongside the access and government effort they require.
+We examine this problem by connecting pacing proposals to the practical requirements of checking them. Each proposal imposes pacing rules. Each rule requires particular things to be established, i.e. verification objectives. Verification mechanisms can establish some objectives, provide supporting evidence for others, and leave others open. Bringing mechanisms together into a verification package makes it possible to examine these contributions alongside the access and government effort they require.
 
-This site's central question is therefore practical: for the rules under consideration, what could a verification package establish, what would remain unverified, and what would gaining more assurance ask of the parties? The proposals provide starting points; the mechanism assessments and package builder allow those questions to be explored rule by rule.
+This site's central question is therefore practical: for the pacing rules under consideration, what could a verification package establish, what would remain unverified, and what would gaining more assurance ask of the parties? The proposals provide starting points; the mechanism assessments and package builder allow those questions to be explored rule by rule.
 
 This site develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how verification requirements and the responses they induce affect the prospects for coordinated restraint.
 
@@ -30,7 +30,7 @@ The site addresses three practical policy questions:
 
 ## 1. Pacing proposals and how to verify them
 
-Verification begins with the obligation being agreed. A proposal is a bundle of rules, and confidence that one rule is being followed need not establish compliance with another. We therefore begin by separating the proposals into their rules and identifying the verification task each creates. This provides a common basis for comparing proposals whose ambitions and institutional arrangements differ.
+Verification begins with the obligation being agreed. A proposal is a bundle of pacing rules, and confidence that one rule is being followed need not establish compliance with another. We therefore begin by separating the proposals into their rules and identifying the verification task each creates. This provides a common basis for comparing proposals whose ambitions and institutional arrangements differ.
 
 ### Explore proposals
 
@@ -72,9 +72,9 @@ The second essay turns these steps into five principles for legislation aimed at
 
 ### What kind of verification does each proposal entail?
 
-A proposal’s commitment to verification can be more or less specific than the rule it seeks to enforce. We record the two together: each rule is paired with the verification the proposal itself names. “Checks?” marks an obligation for which no check is specified.
+A proposal’s commitment to verification can be more or less specific than the pacing rule it seeks to enforce. We record the two together: each rule is paired with the verification the proposal itself names. “Checks?” marks an obligation for which no check is specified.
 
-This is the starting point for the subsequent assessment of verification mechanisms. It keeps the proposal’s stated arrangements distinct from the mechanisms we assess as capable of contributing evidence.
+This is the starting point for the subsequent assessment of verification mechanisms. It keeps the proposal’s stated arrangements distinct from the verification mechanisms we assess as capable of contributing evidence.
 
 | Proposal | Rules it would impose → verification it names |
 |-----------|-----------|
@@ -92,7 +92,7 @@ The next question is how the required evidence could be obtained. We examine ver
 
 We classify a verification mechanism as core where a proposal makes it central or required. Its recurrence across proposals identifies verification work on which different approaches to pacing depend. This helps locate shared requirements: improvements to the same mechanism could strengthen the verification arrangements available to several proposals.
 
-The ranking measures reliance within the selected proposals. A mechanism’s contribution to a particular agreement still depends on the rules that agreement imposes and the objectives that must be established.
+The ranking measures reliance within the selected proposals. A mechanism’s contribution to a particular agreement still depends on the pacing rules that agreement imposes and the verification objectives that must be established.
 
 | Mechanism | MIRI agreement | AI 2040: Plan A | Building the Pause Button | Hardwired Pause | We Must Pace the Frontier |
 |-----------|-----------|-----------|-----------|-----------|-----------|
@@ -106,21 +106,21 @@ The ranking measures reliance within the selected proposals. A mechanism’s con
 
 ### Strategic considerations
 
-Verification must give participants reason to keep accepting restraint. Its design therefore turns on both the evidence a mechanism can produce and the incentives created by collecting and sharing that evidence. Parties in different positions may value the same arrangement differently: [those ahead may favour rules that preserve their position, while those behind may favour rules that allow them to catch up](https://pacing.tech/#23-actors-and-their-incentives-around-pacing). These interests shape willingness to accept verification and efforts to work around it.
+Verification must give participants reason to keep accepting restraint. Its design therefore turns on both the evidence a verification mechanism can produce and the incentives created by collecting and sharing that evidence. Parties in different positions may value the same arrangement differently: [those ahead may favour rules that preserve their position, while those behind may favour rules that allow them to catch up](https://pacing.tech/#23-actors-and-their-incentives-around-pacing). These interests shape willingness to accept verification and efforts to work around it.
 
 A central difficulty is deciding how much access is enough. Evidence that reassures one party may expose information another considers commercially or strategically valuable. Access for outside assessors can also create opportunities for leaks and espionage. The question is consequently more specific than whether to demand greater transparency: what information is necessary to establish compliance, who needs to receive it, and how can unrelated sensitive information be protected? The answers affect both the strength of the checks and the willingness to participate.
 
-A second difficulty is distinguishing accurate declarations from complete ones. A party may provide convincing evidence about the facilities and activities it declares while leaving relevant activity undeclared. Scrutinising the declared activity more closely does not, by itself, resolve that uncertainty. A verification package must therefore be assessed against all the objectives needed to check the rule, including those concerning hidden capacity. Finding that capacity becomes harder as the computing power needed for a violation falls.
+A second difficulty is distinguishing accurate declarations from complete ones. A party may provide convincing evidence about the facilities and activities it declares while leaving relevant activity undeclared. Scrutinising the declared activity more closely does not, by itself, resolve that uncertainty. A verification package must therefore be assessed against all the verification objectives needed to check the rule, including those concerning hidden capacity. Finding that capacity becomes harder as the computing power needed for a violation falls.
 
-Where a rule acts also matters. Physical inputs are comparatively easy to count and describe consistently across participants. Rules on those inputs can consequently be easier to coordinate, but they constrain beneficial activity as well as activity of concern. Evidence about capabilities becomes available later and is harder to standardise. Meanwhile, developers can redirect effort towards routes that a rule leaves available, weakening its effect even while complying with its terms.
+Where a pacing rule acts also matters. Physical inputs are comparatively easy to count and describe consistently across participants. Rules on those inputs can consequently be easier to coordinate, but they constrain beneficial activity as well as activity of concern. Evidence about capabilities becomes available later and is harder to standardise. Meanwhile, developers can redirect effort towards routes that a rule leaves available, weakening its effect even while complying with its terms.
 
-Finally, verification must fit the setting. Arrangements available under one state’s law do not automatically provide credible verification between states. Some mechanisms suited to strong treaty verification still require substantial development; access, authority to judge compliance and credible responses to violations also require political agreement. We therefore assess verification packages through their evidential contributions, their demands on the parties and the responses those demands encourage.
+Finally, verification must fit the setting. Arrangements available under one state’s law do not automatically provide credible verification between states. Some verification mechanisms suited to strong treaty verification still require substantial development; access, authority to judge compliance and credible responses to violations also require political agreement. We therefore assess verification packages through their evidential contributions, their demands on the parties and the responses those demands encourage.
 
 Sources: Douglas et al. (2026), [*Pacing the Frontier*](https://pacing.tech/); Harack et al. (2025), [*Verification for International AI Governance*](https://www.oxfordmartin.ox.ac.uk/publications/verification-for-international-ai-governance); Baker et al. (2025), [*Verifying International Agreements on AI*](https://arxiv.org/abs/2507.15916); Koopmanschap and Barten (2026), [*How to Catch a GPU*](https://arxiv.org/abs/2607.22619); Ansari (2026), [*Hardware-Level Governance of AI Compute*](https://arxiv.org/abs/2604.04712); Hatz and Lundgren (2026), [*The Politics of Verification in Frontier AI Governance*](https://arxiv.org/abs/2612.24531).
 
 ### Explore verification mechanisms
 
-The filters connect the rule being checked to the evidence needed to check it. They distinguish which rule a verification mechanism helps verify, which kind of objective it establishes, and where in AI development or use it acts.
+The filters connect the pacing rule being checked to the evidence needed to check it. They distinguish which rule a verification mechanism helps verify, which kind of verification objective it establishes, and where in AI development or use it acts.
 
 **Chip production ledger.** A register of every advanced AI chip, recording who made it, who holds it and where it is. It makes the world's AI computing power countable, so that limits on it can be checked.
 
@@ -134,10 +134,10 @@ The filters connect the rule being checked to the evidence needed to check it. T
 
 ## 3. Verification package builder
 
-The verification package builder brings these assessments together. First, choose the rules to verify, directly or by starting from a proposal, and the setting in which they would apply. Then choose how much weight to give each dimension of the comparison.
+The verification package builder brings these assessments together. First, choose the pacing rules to verify, directly or by starting from a proposal, and the setting in which they would apply. Then choose how much weight to give each dimension of the comparison.
 
-- **Assurance:** the share of the chosen rules' objectives that a package establishes, an objective it only supports counting for half.
-- **Intrusiveness:** the deepest access any mechanism in the package needs from AI labs.
+- **Assurance:** the share of the chosen rules' verification objectives that a package establishes, an objective it only supports counting for half.
+- **Intrusiveness:** the deepest access any verification mechanism in the package needs from AI labs.
 - **Cost:** the heaviest burden any of them places on government.
 - **Feasibility:** how soon the slowest mechanism is available, and how well each fits the setting (one state's law, or an agreement between states).
 
@@ -184,7 +184,7 @@ Three facts about each mechanism can be set as conditions in the package builder
 
 ### What must be established to verify each rule
 
-Verifying a rule means establishing several separate things, called objectives here: what falls under the rule, whether what is declared is accurate, whether it meets the rule, and whether anything is left undeclared, at known sites or elsewhere. The split is adapted from Baker et al. (2025) and Koopmanschap and Barten (2026). A mechanism establishes one of these when it can do so on its own, within the actors and sites it reaches and on the condition given in brackets; it supports one when it supplies evidence but cannot establish it alone.
+Verifying a pacing rule means establishing several separate things, called verification objectives here: what falls under the rule, whether what is declared is accurate, whether it meets the rule, and whether anything is left undeclared, at known sites or elsewhere. The split is adapted from Baker et al. (2025) and Koopmanschap and Barten (2026). A verification mechanism establishes one of these when it can do so on its own, within the actors and sites it reaches and on the condition given in brackets; it supports one when it supplies evidence but cannot establish it alone.
 
 #### Compute cap
 
@@ -435,7 +435,7 @@ Thresholds and counting rules are easy to update, and metering can be lifted wit
 
 ### How we score
 
-We score each mechanism on six criteria, shown on five-point meters (dots for what a mechanism achieves, squares for what it costs). A verification mechanism does not itself slow AI development; what matters is whether the rule it lets us check would slow it if fully respected. "Relevance to pacing" therefore asks how many routes to more capable AI the verified rule would close. We distinguish four routes: more computing power for training, better algorithms, more training after the main run, and better ways of drawing out what a model can already do.
+We score each verification mechanism on six criteria, shown on five-point meters (dots for what a mechanism achieves, squares for what it costs). A verification mechanism does not itself slow AI development; what matters is whether the pacing rule it lets us check would slow it if fully respected. "Relevance to pacing" therefore asks how many routes to more capable AI the verified rule would close. We distinguish four routes: more computing power for training, better algorithms, more training after the main run, and better ways of drawing out what a model can already do.
 
 | Shown as | What 1 means | What 5 means |
 |------------------------|------------------------|------------------------|
@@ -448,7 +448,7 @@ We score each mechanism on six criteria, shown on five-point meters (dots for wh
 
 **Expected behaviours.** For four actors (AI labs, chip and cloud firms, a leading state, a trailing state), we state whether we expect them to *cooperate*, *circumvent* (comply on paper while evading in practice) or *undermine* (work to weaken the rule).
 
-**Our classifications.** In the summary of the mechanisms most core across proposals, mechanisms are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the mechanism with more Core entries, and the most core are shown. In the summary of the most popular pacing rules, rules are ordered by how many proposals impose them, and the most popular are shown. The scores, the strategic differences table, the rules table, each proposal's position on the chart, the routes to more capable AI that each mechanism reaches, what each mechanism requires and what each mechanism establishes for each rule are our reading of the proposals and of the sources listed on each mechanism's page.
+**Our classifications.** In the table of the verification mechanisms most core to the proposals, mechanisms are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the mechanism with more Core entries. The scores, the values each proposal is given in the filters, the routes to more capable AI that each mechanism reaches, what each mechanism requires, what each mechanism asks of each party and what each mechanism establishes for each pacing rule are our reading of the proposals and of the sources listed on each mechanism's page.
 
 ### Glossary
 
@@ -479,10 +479,10 @@ We score each mechanism on six criteria, shown on five-point meters (dots for wh
 - **Building the Pause Button:** A proposal to build, in advance, the infrastructure for an enforceable global pause, triggered by a computing-power threshold.
 - **Hardwired Pause:** A proposal to make a pause enforceable by the hardware itself: chips able to train frontier models are counted and licensed, and approved models run on chips that cannot train.
 - **We Must Pace the Frontier:** Dario Amodei's two 2026 essays on pacing AI development: a three-step plan, then five principles for legislation.
-- **Rule:** One obligation that a pacing proposal imposes, such as a cap on computing power or a test before release. A proposal is a bundle of rules.
-- **Objective:** One thing that must be established to verify a rule, such as how much computing power each actor holds.
-- **Verification mechanism:** A way of checking that a rule is followed, such as a register of chips, an inspection or a test of a model.
-- **Verification package:** A set of verification mechanisms used together to verify one or several rules.
+- **Pacing rule:** One obligation that a pacing proposal imposes, such as a cap on computing power or a test before release. A proposal is a bundle of rules.
+- **Verification objective:** One thing that must be established to verify a pacing rule, such as how much computing power each actor holds.
+- **Verification mechanism:** A way of checking that a pacing rule is followed, such as a register of chips, an inspection or a test of a model.
+- **Verification package:** A set of verification mechanisms used together to verify one or several pacing rules.
 
 ## Kept for the filters and the builder, not shown on the main page
 
@@ -504,7 +504,7 @@ The proposals were chosen for being the most discussed and the most specific abo
 
 ### Package builder: how it works, and supporting measures
 
-The package builder combines verification mechanisms into packages and compares them on four dimensions. Assurance is the share of the chosen rules' objectives that a package establishes, an objective it only supports counting for half. Intrusiveness is the deepest access any of its mechanisms needs from AI labs. Cost is the heaviest burden any of them places on government. Feasibility is how soon its slowest mechanism is available, and how well each fits the chosen setting. One or several rules are ticked, or the rules of a proposal, and the setting is chosen: one state's law, or an agreement between states. Four weights then say how much each dimension matters. The builder lists every package that no other package beats on all four dimensions and shows the one that scores highest for the chosen weights. For each rule, the package page shows what the package establishes, what it only supports and what stays open. Mechanisms can then be added or removed by hand. It also lists what the package asks of AI labs and of government, and its blind spots: the routes to more capable AI that no mechanism in it reaches, and the actors expected to work around it.
+The package builder combines verification mechanisms into packages and compares them on four dimensions. Assurance is the share of the chosen rules' verification objectives that a package establishes, an objective it only supports counting for half. Intrusiveness is the deepest access any of its mechanisms needs from AI labs. Cost is the heaviest burden any of them places on government. Feasibility is how soon its slowest mechanism is available, and how well each fits the chosen setting. One or several rules are ticked, or the rules of a proposal, and the setting is chosen: one state's law, or an agreement between states. Four weights then say how much each dimension matters. The builder lists every package that no other package beats on all four dimensions and shows the one that scores highest for the chosen weights. For each rule, the package page shows what the package establishes, what it only supports and what stays open. Mechanisms can then be added or removed by hand. It also lists what the package asks of AI labs and of government, and its blind spots: the routes to more capable AI that no mechanism in it reaches, and the actors expected to work around it.
 
 A package does not estimate the combined probability of detecting violations, the total cost of a regime or the likelihood that states would accept it.
 

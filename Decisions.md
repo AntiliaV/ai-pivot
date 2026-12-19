@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-19 — Full names by default; "How we score" moves to the mechanism pages
+
+Antilia set the default wording to "pacing rule", "verification mechanism" and "verification objective", the short forms being kept only where the context makes them obvious. Applied to headings, labels, the first mention in each block of text and the glossary's entries; her executive summary is untouched. "How we score" left the main page, which shows no scores, for each mechanism's page; its references to tables no longer on the main page were cut. The filters now show how many items each option would leave and grey out those that would leave none. Touched: site code and data; `Website text.md`; guide 5.1, 5.11 and 6.13.
+
 ### 2026-12-19 — Package page trimmed after Antilia's review
 
 Removed at her request: the list for changing the mechanisms by hand; the section on sensitivity to priorities; and, under implications, what no package establishes, what adding a mechanism would close, and how far the mechanisms verify each rule. Also: no outer white box, the status badges explained inside "How to read this", an icon per party and no mechanism name per item, "Compare your options" with "Current verification package". On the main page the introduction's first paragraph takes the body font and the four dimensions in section 03 are bullets. Touched: site code and data; `Website text.md`; guide 3.13 and section 6.
