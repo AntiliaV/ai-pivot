@@ -45,15 +45,15 @@ Scores are shown as 5-dot meters with a word, not as raw numbers: Low / Medium /
 
 ## Proposed revision (draft, not in force)
 
-*Draft by Claude, 17 December 2026, for Antilia, then Ernest and Charles. Nothing above this line has changed, and the scores on the site still follow it. The reasons for each change are in `Scoring criteria in other projects (review).md`. In the scales below, levels 1, 3 and 5 keep the agreed wording (for targeting, the half of it about spillover); levels 2 and 4, and the invasiveness and readiness scales, are new.*
+*Draft by Claude, 17 December 2026, for Antilia, then Ernest and Charles. Section 4 was rewritten on 19 December 2026. Nothing above this line has changed, and the scores on the site still follow it. The reasons for each change are in `Scoring criteria in other projects (review).md`. In the scales below, levels 1, 3 and 5 keep the agreed wording (for targeting, the half of it about spillover); levels 2 and 4, and the invasiveness and readiness scales, are new.*
 
 ### 1. The setting, fixed before any score
 
 Every score answers one question:
 
-> How does this tool perform as part of verifying an agreement between states to pace frontier AI development, where each state applies the tool on its own territory and the other parties must be able to rely on the result?
+> How does this mechanism perform as part of verifying an agreement between states to pace frontier AI development, where each state applies the mechanism on its own territory and the other parties must be able to rely on the result?
 
-A tool that also works under one state's law alone gets a tag saying so (below). It is not scored a second time.
+A mechanism that also works under one state's law alone gets a tag saying so (below). It is not scored a second time.
 
 ### 2. Tags (facts, not scores)
 
@@ -62,7 +62,7 @@ A tool that also works under one state's law alone gets a tag saying so (below).
 | Where the evidence comes from | Reported by the party being verified; observed by a third party; read from hardware or the physical world | Koopmanschap & Barten (2026) |
 | What deployment requires | One state can do it alone; needs the verified state's cooperation; needs firms' cooperation | Koopmanschap & Barten's "deployment requirement" |
 | Works under national law alone | Yes; partly; no | Ansari's mapping of mechanisms to governance scenarios |
-| Readiness | Currently deployable; near-term; requires R&D; speculative. Where sources disagree, the more conservative level; where variants of a tool differ, both | Ansari (2026), tied to technology readiness levels 7–9, 4–6, 2–3 and 1. Replaces "available now; in 1–3 years; in 3+ years" |
+| Readiness | Currently deployable; near-term; requires R&D; speculative. Where sources disagree, the more conservative level; where variants of a mechanism differ, both | Ansari (2026), tied to technology readiness levels 7–9, 4–6, 2–3 and 1. Replaces "available now; in 1–3 years; in 3+ years" |
 | Who bears the compliance cost | Governments; firms; both | Hatz & Lundgren's "distribution of burden". Takes over "compliance effort" from the definition of invasiveness (see section 6) |
 | Lifecycle stage | Unchanged | — |
 
@@ -70,7 +70,7 @@ Incentive compatibility (expected behaviours of the four actors) is unchanged.
 
 ### 3. Five scored criteria, each with five defined levels
 
-"Pacing effectiveness (relevance to pacing)" is no longer scored. The objectives mapping (`Verification objectives by rule (draft for review).md`) says which objectives of which rules a tool establishes.
+"Pacing effectiveness (relevance to pacing)" is no longer scored. The objectives mapping (`Verification objectives by rule (draft for review).md`) says which objectives of which rules a mechanism establishes.
 
 5 = best, except regulatory burden and invasiveness, where 5 = heaviest.
 
@@ -89,24 +89,33 @@ Two rules of use:
 
 ### 4. Who scores, and confidence
 
-1. Antilia, Ernest and Charles each score every tool alone, against the scales, with a one-sentence justification.
-2. They reconcile in writing. The reconciliation note becomes the published justification.
-3. Confidence is read off the first round: high if all three gave the same level, medium if they were within one level, low otherwise. Where a difference survives reconciliation, the site shows the range, not one score.
-4. Invasiveness is also scored by someone with experience inside an AI developer, if one can be found, and shown separately if it differs. (In the Arms Control Evaluation Criteria, protection of sensitive information is the one criterion examined from the inspected side only.)
-5. Claude prepares the evidence for each criterion (what the sources and tool pages say) and proposes no scores. (In Hatz & Lundgren, human checking changed 72 of 180 values coded by a language model.)
+*Rewritten on 19 December 2026 at Antilia's request. One AI model, fixed in advance, does the scoring, and one person checks it. This replaces the version of 17 December, in which three people scored alone and Claude proposed no scores. The reason is Ernest's message of 11 December: the method must be documentable "for Claude or whatever AI has to do the scoring".*
+
+**Fixed before any run, and written into the record:** the setting (section 1); the scales and the rules of use (section 3); the scoring prompt; the model, Claude Opus 5.5, with its exact version name; the number of runs, five.
+
+1. **Evidence sheet.** For each mechanism, one sheet lists the passages that bear on each criterion, word for word, each with its source file and its page or section. An Opus 5.5 run that gives no scores prepares it, from the mechanism's page and the sources that page cites. A script confirms that every passage appears in its source file. The person checking may add passages. The sheet is then frozen.
+2. **Blind runs.** Five separate Opus 5.5 runs score each mechanism. A run sees the setting, the scales, the rules of use and that mechanism's evidence sheet. It does not see the scores on the site, the other runs, or the scores of any other mechanism. For each criterion it returns a level from 1 to 5, or "cannot score from this evidence"; the passages it relied on; and one sentence of justification. For verifiability it names the failure scenario.
+3. **Combining the runs.** The score is the median of the five levels. Confidence is high if all five runs gave the same level, medium if they were within one level of each other, low otherwise. A criterion is flagged if confidence is low or if any run could not score it. The published justification is that of the first run, in run order, that gave the median level.
+4. **One human check.** One person (Antilia) checks every combined score against the evidence sheet, flagged ones first. She may change a score. Each change is recorded with its reason, and the record keeps both values. (In Hatz & Lundgren, human checking changed 72 of 180 values coded by a language model, and two runs of the model agreed on 74% of values.) If there come to be too many scores to check each one, she checks every flagged score and a random sample of the rest, and the record says which.
+5. **Invasiveness from the lab's side.** Invasiveness is also scored by someone with experience inside an AI developer, if one can be found, and shown separately if it differs. (In the Arms Control Evaluation Criteria, protection of sensitive information is the one criterion examined from the inspected side only.)
+6. **The record.** Kept for every scoring round: the setting, scales and prompt as used; the model's version name and the date; the evidence sheets; the full output of every run; the combined table; the human changes.
+7. **When something changes.** A change to the setting, the scales, the prompt or the model means every mechanism is scored again, and the earlier record is kept. A new source for one mechanism means a new evidence sheet and new runs for that mechanism only.
+
+**What "reproducible" means here.** Two rounds with the same inputs will not always give the same level. What is fixed is the procedure; every output is kept; and the spread between runs is published as confidence. Agreement between runs shows that the model is stable, not that it is right: runs of one model share its blind spots. The human check and the pilot (section 5) are the guards against that.
 
 ### 5. First use
 
-The next tool added to the site is scored this way first, before the existing tools are rescored.
+The next mechanism added to the site is scored this way first, before the existing mechanisms are rescored. For that pilot, Antilia also scores the mechanism herself before seeing the runs, and the record reports how often her level matches the combined one.
 
 ### 6. What this changes in what the group agreed
 
 Each change applies one principle: a criterion measures one thing, and nothing is measured twice. Ernest and Charles have not seen them.
 
-1. **Scores apply to one stated setting**, an agreement between states. Before, each tool was scored "in the configuration the pacing proposals use it".
-2. **Relevance to pacing is no longer scored.** It rated the rule, not the tool; the objectives mapping now says what a tool establishes.
-3. **"Coverage and targeting" becomes "Targeting".** Which actors a tool reaches, declared or not, is what the completeness objectives record. Scoring it as well would count it twice. What is left is spillover onto work the rule does not aim at.
+1. **Scores apply to one stated setting**, an agreement between states. Before, each mechanism was scored "in the configuration the pacing proposals use it".
+2. **Relevance to pacing is no longer scored.** It rated the rule, not the mechanism; the objectives mapping now says what a mechanism establishes.
+3. **"Coverage and targeting" becomes "Targeting".** Which actors a mechanism reaches, declared or not, is what the completeness objectives record. Scoring it as well would count it twice. What is left is spillover onto work the rule does not aim at.
 4. **Invasiveness no longer includes compliance effort.** It keeps how far others reach into a lab: access, what is disclosed, and loss of control. Effort is a cost, and is recorded in the tag "Who bears the compliance cost". This changes the project's definition of invasiveness, so it needs the group's agreement more than any other point.
 5. **Readiness uses four published levels** in place of three time bands.
+6. **An AI model scores and one person checks** (section 4). The agreed process has two team members score independently and reconcile. Here five blind runs of one model, fixed in advance, give the score and its confidence, and one person checks every score against the evidence.
 
 The display is unchanged: five dots and a word.

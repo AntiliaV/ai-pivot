@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-19 — Scoring becomes AI-led: five blind runs of one model, one human check
+
+Antilia decided that one model fixed in advance (Claude Opus 5.5) scores each mechanism in blind runs from a frozen evidence sheet, the runs are combined, and one person checks the result. *Why:* Ernest's message of 11 Dec asks for a method documentable "for Claude or whatever AI has to do the scoring", and a reproducible procedure needs fixed inputs and a kept record. She ruled out mixing two models and three independent human scorers. This replaces "three people score alone; Claude proposes no scores" (17 Dec). Claude's choices inside it: five runs, the median, confidence from their spread, every score checked. Touched: `Scoring method.md` (draft revision, section 4; not in force until Ernest and Charles agree).
+
 ### 2026-12-19 — Main-page prose by a ChatGPT agent kept; its redesign of the package page reversed
 
 Antilia had a ChatGPT agent write the main page's prose from her prompt, then edited it: a five-paragraph introduction, an opening for sections 01 to 03, a short text above each table and each set of filters, and a rewritten "Strategic considerations" without author and year in the text (the line of sources stays). She kept it; Claude restored the link to *Pacing the Frontier* in the introduction. The same agent's redesign of the suggested-package page she did not like and had reversed; Claude checked that every file that draws or computes that page is identical to the last commit. *Why logged:* it replaces the minimum-prose rule of 18 Dec (guide 5.15), and the package page is still to be simplified. Touched: `Website text.md`, the site's data, validator and `js/app.js`.
