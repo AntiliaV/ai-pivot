@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-19 — Main-page prose by a ChatGPT agent kept; its redesign of the package page reversed
+
+Antilia had a ChatGPT agent write the main page's prose from her prompt, then edited it: a five-paragraph introduction, an opening for sections 01 to 03, a short text above each table and each set of filters, and a rewritten "Strategic considerations" without author and year in the text (the line of sources stays). She kept it; Claude restored the link to *Pacing the Frontier* in the introduction. The same agent's redesign of the suggested-package page she did not like and had reversed; Claude checked that every file that draws or computes that page is identical to the last commit. *Why logged:* it replaces the minimum-prose rule of 18 Dec (guide 5.15), and the package page is still to be simplified. Touched: `Website text.md`, the site's data, validator and `js/app.js`.
+
 ### 2026-12-18 — Builder step 2: four weights, and the packages no other package beats
 
 Built as agreed: every package is measured on assurance, intrusiveness, cost and feasibility; packages beaten on all four are dropped; the one with the highest weighted total is shown, with the share of all weights for which each would come first. *Why this form:* nothing is added up across mechanisms, so the 1-to-5 scores are only compared, and the page shows the alternatives instead of one "optimal" answer (in the Y-12 study equal weights gave a winner its authors rejected). The form's limits, conditions and priorities are gone; the setting is asked in step 1. "Strategic considerations" approved by Antilia and added to section 02. Not done, on purpose: removing "reaches the right actors" as a score, which waits for the rescoring.
