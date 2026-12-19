@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-19 — Scoring procedure sized for one person: no second scorer, no blind pilot
+
+Antilia is the only person working on the project for now, so the scoring procedure cannot require two people. Dropped from the draft: a second independent scorer, a blind pilot in which she would score a mechanism before seeing the model's runs, and a separate lab-side score for invasiveness. Kept: five blind runs of one model and one human check of every score. *Cost, stated in the draft:* nothing measures how far the model and a person agree, since she sees the model's score before judging. To revisit when the team has more capacity. Touched: `Scoring method.md` (draft revision, sections 4 to 6).
+
 ### 2026-12-19 — Scoring becomes AI-led: five blind runs of one model, one human check
 
 Antilia decided that one model fixed in advance (Claude Opus 5.5) scores each mechanism in blind runs from a frozen evidence sheet, the runs are combined, and one person checks the result. *Why:* Ernest's message of 11 Dec asks for a method documentable "for Claude or whatever AI has to do the scoring", and a reproducible procedure needs fixed inputs and a kept record. She ruled out mixing two models and three independent human scorers. This replaces "three people score alone; Claude proposes no scores" (17 Dec). Claude's choices inside it: five runs, the median, confidence from their spread, every score checked. Touched: `Scoring method.md` (draft revision, section 4; not in force until Ernest and Charles agree).
