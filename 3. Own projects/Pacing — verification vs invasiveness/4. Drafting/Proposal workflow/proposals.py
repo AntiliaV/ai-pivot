@@ -225,7 +225,7 @@ def combine(folder):
 
     out = {"proposal": meta["proposal"], "model": meta["model"], "runs": n,
            "passages": [{"run": files[i].name, "found": c[0], "total": c[1]} for i, c in enumerate(checks)],
-           "rules": {name: found[name] for name in rule_names}, "main": main, "main_any_phase": main_any_phase, "option": option_in, "proposed": proposed, "classifications": classes,
+           "rules": {name: found[name] for name in rule_names}, "main": main, "main_any_phase": main_any_phase, "option": option_in, "proposed": proposed, "text_kind": [r.get("text_kind") for r in runs], "classifications": classes,
            "on_site": on_site, "site_rules": site_rules if on_site else None, "site_also": site_also if on_site else None,
            "site_classifications": s["filters"].get(meta["proposal"]), "flags": flags}
     (folder / "combined.json").write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -239,6 +239,8 @@ def combine(folder):
           "*Made by `proposals.py combine` from %d runs of %s. Nothing here is on the site until a person has checked it.*" % (n, meta["model"]), "",
           "## Passages", ""]
     md += ["- %s: %d of %d passages found word for word in the source." % (files[i].name, c[0], c[1]) for i, c in enumerate(checks)]
+    if any(r.get("text_kind") for r in runs):
+        md += ["", "Kind of text, as each run gave it: " + "; ".join(str(r.get("text_kind")) for r in runs) + "."]
     md += ["", "## To look at first", ""] + (["- " + f for f in flags] if flags else ["Nothing is flagged: every passage was found, and the runs agree on the pacing rules and the three classifications."])
     md += ["", "## The site's pacing rules", "", "| Pacing rule | Found by | Main limit in | " + ("On the site for this proposal |" if on_site else ""), "|----|----|----|" + ("----|" if on_site else "")]
     for name in rule_names:

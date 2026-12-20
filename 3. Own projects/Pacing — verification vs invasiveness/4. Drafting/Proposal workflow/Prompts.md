@@ -1,6 +1,6 @@
-# Proposal reading prompt, version 4 (20 December 2026)
+# Proposal reading prompt, version 5 (20 December 2026)
 
-*The prompt the model is given to read a pacing proposal and record what the site needs from it. The steps around it are in `proposals.py`, in this folder. A run uses the prompt unchanged; `proposals.py new-run` fills in the words in {curly brackets} and keeps the filled prompt in the run's folder as the record. Changing the prompt makes a new version. Model: Claude Opus 5.5 (`claude-opus-5-5`), three separate runs per proposal, followed by one human check. The pacing rules and their meanings are copied from `Website text.md`. The one-line meanings of the values in step 4 were written for this prompt; they are not on the site. Version 2 adds one rule to step 3, for a ban on training above a threshold of computing power: in the first run (version 1, MIRI agreement) the three runs filed that ban under Training pause where the site had Compute cap, and the meanings of the two pacing rules were reworded on the site the same day. Version 3 follows the rerun on the five proposals: each obligation filed under a pacing rule is marked as a main limit or a secondary one (step 3), what an author or their organisation already does on its own account is left out (step 1), and each run is given a working folder of its own. Version 4 replaces the judgement of main or secondary with three questions of fact (status, phase, coverage), from which `proposals.py` works out the weight, and records an option the text raises instead of leaving it out. How the site uses the runs: a pacing rule is listed for a proposal when all three runs find it as adopted or conditional, and as a main limit when all three find an obligation under it that is adopted, applies from the start and applies to all; an option is not listed. **Version 4 has only been tested, on two proposals (20 December 2026); it is not in force. The site's mapping comes from version 3, whose prompt is kept in each version 3 run folder (`Prompts as used.md`).***
+*The prompt the model is given to read a pacing proposal and record what the site needs from it. The steps around it are in `proposals.py`, in this folder. A run uses the prompt unchanged; `proposals.py new-run` fills in the words in {curly brackets} and keeps the filled prompt in the run's folder as the record. Changing the prompt makes a new version. Model: Claude Opus 5.5 (`claude-opus-5-5`), three separate runs per proposal, followed by one human check. The pacing rules and their meanings are copied from `Website text.md`. The one-line meanings of the values in step 4 were written for this prompt; they are not on the site. Version 2 adds one rule to step 3, for a ban on training above a threshold of computing power: in the first run (version 1, MIRI agreement) the three runs filed that ban under Training pause where the site had Compute cap, and the meanings of the two pacing rules were reworded on the site the same day. Version 3 follows the rerun on the five proposals: each obligation filed under a pacing rule is marked as a main limit or a secondary one (step 3), what an author or their organisation already does on its own account is left out (step 1), and each run is given a working folder of its own. Version 4 replaces the judgement of main or secondary with three questions of fact (status, phase, coverage), from which `proposals.py` works out the weight, and records an option the text raises instead of leaving it out. How the site uses the runs: a pacing rule is listed for a proposal when all three runs find it as adopted or conditional, and as a main limit when all three find an obligation under it that is adopted, applies from the start and applies to all; an option is not listed. Version 5 follows the test of version 4: the status of a limit is tied to what the text recommends, not to the mood of its verbs; the kind of text is recorded; and the values of "physical_compute" are about the chips of the actors the proposal binds. **Versions 4 and 5 have only been tested, on two proposals (20 December 2026); neither is in force. The site's mapping comes from version 3, whose prompt is kept in each version 3 run folder (`Prompts as used.md`).***
 
 ## Reading run (three separate runs per proposal)
 
@@ -38,7 +38,10 @@ A ban on training runs above a threshold of computing power is a Compute cap whe
 
 For each obligation filed under a pacing rule, answer three questions:
 
-- "status": "adopted" when the proposal says this is to be done; "conditional" when it applies only if a stated condition is met or a named body decides to impose it; "option" when the text presents it as one possibility, or as something that could or might be done, without committing to it.
+- "status":
+  - "adopted" when the limit is among the things the text recommends, proposes or requires. The mood of the verb does not decide: a recommendation worded with "should", "would" or "could" is adopted when the text puts it forward as part of what it proposes. A text that puts forward several measures to be used together adopts each of them.
+  - "conditional" when the text proposes the limit, but it takes effect only if a stated condition is met or a named body decides to impose it. A rule that tests or reviews every case and acts only on those that fail is adopted, not conditional: the condition to record is one on whether the rule applies at all.
+  - "option" when the text sets the limit beside alternatives without choosing it, names it as a possible later step, or mentions it without recommending it.
 - "phase": "start" when it applies from the moment the proposal's regime begins; "later" when it begins only in a later phase.
 - "coverage": "all" when it applies to every actor or chip the proposal covers; "part" when it applies only to one part of the regime, such as a named class of sites or uses.
 
@@ -46,9 +49,9 @@ Give the reason for the three answers in one line in "why_weight". Where the sta
 
 **Step 4. Three classifications.** For each, choose exactly one value and give one word-for-word passage that supports it.
 
-- "physical_compute", how the proposal handles the chips able to train frontier models:
-  - "Kept unconditionally": the chips stay in use, and the proposal puts no register, monitoring or limit on them.
-  - "Kept with restrictions": the chips stay in use, but the proposal registers, tracks, gathers, monitors or limits how they are used or connected.
+- "physical_compute", how the proposal handles the chips able to train frontier models that are held by the actors it binds:
+  - "Kept unconditionally": the actors the proposal binds keep their chips in use, and the proposal puts no register, monitoring or limit on those chips. A control on what may be sold or shipped to others does not count.
+  - "Kept with restrictions": those actors keep their chips in use, but the proposal registers, tracks, gathers, monitors or limits how the chips are used or connected.
   - "Removed": in the proposal's end state the chips are destroyed, or replaced by chips that cannot train.
 - "software_progress", how the proposal handles progress in algorithms and research:
   - "Restricted": the proposal places a rule directly on research or on software progress, such as a limit on training techniques or on using AI models to improve AI.
@@ -60,10 +63,13 @@ Give the reason for the three answers in one line in "why_weight". Where the sta
 
 If the source files do not settle a classification, choose the closest value and say so in "why".
 
+Last, give "text_kind": what kind of text the proposal is. Choose one of "agreement or treaty text", "plan in phases", "report or study", "essay", and say why in one line in "text_kind_why".
+
 Return only this, as JSON:
 
 ```json
 {"proposal": "{proposal name}",
+ "text_kind": "...", "text_kind_why": "",
  "obligations": [
   {"id": "O1", "text": "...",
    "quotes": [{"quote": "...", "file": "...", "page": 12}],
