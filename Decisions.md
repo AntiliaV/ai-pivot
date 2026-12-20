@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-20 — Everything AI-based for now; human checks start once the architecture is settled
+
+Antilia's decision. Why: the project's architecture (site, scoring, proposal workflow) is still moving, and her time is the scarce resource. What it touches: the one human check of a scoring round and of the first proposal run are postponed (`Backlog.md`); differences between model runs and the site are settled by kind (a fact by the passage in the source, a definition by rewording and rerunning, a gap by a running list). First use: the site's "?" for the MIRI agreement's limit on training techniques was replaced from the passage on page 23.
+
 ### 2026-12-20 — Proposal workflow, version 1, built and tried on the MIRI agreement
 
 Why: Ernest's point of 11 Dec that scope is best handled by an AI workflow able to read a new proposal. What: `4. Drafting/Proposal workflow/` in the pacing project (prompt, `proposals.py`, first run), agreed with Antilia. Three separate Opus runs list a proposal's obligations, the verification it names, the site's pacing rules it imposes and three filter values; the script confirms every passage in the source and sets the runs side by side for one human check. First run: every passage found; the filters match the site; the pacing rules differ on one (Training pause, not Compute cap). The site is unchanged.
