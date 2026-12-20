@@ -97,7 +97,9 @@
     - Each party in "What implementation requires" has a small line icon, in one colour, to the left of its name. The items do not name their mechanism.
     - The comparison section is called "Compare your options" and the package's column "Current verification package" (her wording; an exception to item 5).
     - There is no section on sensitivity to priorities, and the share of weightings for which a package comes first is shown nowhere.
-    - The page opens with a section "Introduction and key terms", on the page background with nothing folded away and kept lean: one short paragraph that says what the page is and defines the key terms (in bold), then the three badges with a line each. There is no line above the page's title. In the card, "objectives" is a defined term.
+    - Order at the top of the page (Antilia, 20 Dec 2026): the choices; the white card of the suggested package; "Introduction and key terms"; "Rules split into verification objectives"; then "What can and cannot be verified". There is no line above the page's title.
+    - "Introduction and key terms" sits on the page background with nothing folded away and is kept lean: one short paragraph that says what the page is and defines the key terms (in bold), then the three badges with a line each. In the card, which now comes before it, "objectives" is a defined term with its dotted underline.
+    - "Rules split into verification objectives" draws each chosen pacing rule as a box on the left joined to its objectives on the right. It shows the split only; the statuses come in the next section.
     - In "What can and cannot be verified", each pacing rule is a white box that opens, with an arrow at the left of its name. The objectives inside are plain rows; a row still opens on a click.
     - Section titles use the same serif style and size as on the main page and the mechanism pages.
     - "Compare your options" holds the table and the closed list of packages only, with no text on what is gained or given up.

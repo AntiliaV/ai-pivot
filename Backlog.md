@@ -36,7 +36,7 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 
 **Pacing explorer (Ernest's ask, DM 11 Dec; MVP built and reviewed in four rounds on 17 Dec, logged in `Decisions.md`; live).**
 
-- **Reply to Ernest's 11 Dec message** with what changed. Ernest has not written since, in the DM or in #q12 (checked 20 Dec); Antilia sent a holding line on 17 Dec. Drafting started on 20 Dec.
+- **Reply to Ernest's 11 Dec message** with what changed. Ernest has not written since, in the DM or in #q12 (checked 20 Dec); Antilia sent a holding line on 17 Dec. A draft in her style was prepared on 20 Dec for her to send.
 - **To ask Ernest** (one list, so nothing is asked twice):
   1. Does the group know Koopmanschap & Barten (June 2026), "How to Catch a GPU"? It maps eight proposals onto about thirty verification policies in tables close to the site's Tables 2 and 4, so the novelty of those tables is not established.
   2. Claude's classifications on the site, all filled from the proposal texts and tool pages: the strategic-differences table (Table 1); the chart positions (Figure 1); the rule-to-mechanism table (Table 2); the "Proposals that impose it" column of the rules summary (Table 3); the `routes` field per tool; the tables of what must be established for each rule, with their conditions (package page); the table of what each tool requires ("works under one state's law alone" follows Ansari's ratings for four tools and is Claude's reading for capability evaluation; "needs the cooperation of the state being verified" is Claude's reading for all five).
