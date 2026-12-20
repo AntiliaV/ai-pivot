@@ -1,6 +1,6 @@
-# Proposal reading prompt, version 2 (20 December 2026)
+# Proposal reading prompt, version 3 (20 December 2026)
 
-*The prompt the model is given to read a pacing proposal and record what the site needs from it. The steps around it are in `proposals.py`, in this folder. A run uses the prompt unchanged; `proposals.py new-run` fills in the words in {curly brackets} and keeps the filled prompt in the run's folder as the record. Changing the prompt makes a new version. Model: Claude Opus 5.5 (`claude-opus-5-5`), three separate runs per proposal, followed by one human check. The pacing rules and their meanings are copied from `Website text.md`. The one-line meanings of the values in step 4 were written for this prompt; they are not on the site. Version 2 adds one rule to step 3, for a ban on training above a threshold of computing power: in the first run (version 1, MIRI agreement) the three runs filed that ban under Training pause where the site had Compute cap, and the meanings of the two pacing rules were reworded on the site the same day.*
+*The prompt the model is given to read a pacing proposal and record what the site needs from it. The steps around it are in `proposals.py`, in this folder. A run uses the prompt unchanged; `proposals.py new-run` fills in the words in {curly brackets} and keeps the filled prompt in the run's folder as the record. Changing the prompt makes a new version. Model: Claude Opus 5.5 (`claude-opus-5-5`), three separate runs per proposal, followed by one human check. The pacing rules and their meanings are copied from `Website text.md`. The one-line meanings of the values in step 4 were written for this prompt; they are not on the site. Version 2 adds one rule to step 3, for a ban on training above a threshold of computing power: in the first run (version 1, MIRI agreement) the three runs filed that ban under Training pause where the site had Compute cap, and the meanings of the two pacing rules were reworded on the site the same day. Version 3 follows the rerun on the five proposals: each obligation filed under a pacing rule is marked as a main limit or a secondary one (step 3), what an author or their organisation already does on its own account is left out (step 1), and each run is given a working folder of its own. How the site uses the runs: a pacing rule is listed for a proposal when all three runs find it, and as a main limit when all three mark it as main.*
 
 ## Reading run (three separate runs per proposal)
 
@@ -19,7 +19,7 @@ Read every page of every file. Then do four steps.
 - "text": the obligation in one plain sentence, keeping the proposal's own numbers and thresholds.
 - "quotes": one to three passages that state it. Copy each word for word, one to three sentences. Do not paraphrase, shorten with "..." or join two passages. Give the file name exactly as above and the page number from the marker.
 
-Leave out background and motivation, how an institution is governed (voting, funding, withdrawal, amendment), and options the proposal mentions without adopting.
+Leave out background and motivation, how an institution is governed (voting, funding, withdrawal, amendment), and options the proposal mentions without adopting. Leave out too what an author or their organisation already does on its own account, unless the proposal is itself that organisation's commitment.
 
 **Step 2. The verification the proposal names.** For each obligation, record how the proposal itself says compliance would be checked: "verification_named", in one plain phrase, with one or two word-for-word passages in "verification_quotes". Record only what the proposal states for that obligation. If it names no check, write "none named" and give no passage. Do not supply a check that would be sensible.
 
@@ -35,6 +35,8 @@ For each obligation, give "site_rule": the name of the pacing rule it is an inst
 Where an obligation fits two pacing rules, give the closer one in "site_rule" and the other in "also_fits".
 
 A ban on training runs above a threshold of computing power is a Compute cap when training below the threshold continues on the same chips, and a Training pause when the chips covered may not train at all.
+
+For each obligation filed under a pacing rule, give "weight": "main" or "secondary". An obligation is main when the proposal presents it as a central restraint: one of the limits the proposal is built around, without which its stated aim would not be met. It is secondary when it applies only in a later phase, only to one part of the regime, or only if a body chooses to impose it. For an obligation with "site_rule": "none", leave "weight" empty.
 
 **Step 4. Three classifications.** For each, choose exactly one value and give one word-for-word passage that supports it.
 
@@ -61,7 +63,7 @@ Return only this, as JSON:
    "quotes": [{"quote": "...", "file": "...", "page": 12}],
    "verification_named": "...",
    "verification_quotes": [{"quote": "...", "file": "...", "page": 14}],
-   "site_rule": "...", "also_fits": "", "why": "", "suggested_rule": ""}
+   "site_rule": "...", "weight": "main", "also_fits": "", "why": "", "suggested_rule": ""}
  ],
  "classifications": {
   "physical_compute": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""},

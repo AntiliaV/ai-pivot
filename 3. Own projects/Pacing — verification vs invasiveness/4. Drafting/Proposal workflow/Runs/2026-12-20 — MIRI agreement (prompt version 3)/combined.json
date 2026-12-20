@@ -1,0 +1,82 @@
+{
+  "proposal": "MIRI agreement",
+  "model": "claude-opus-5-5",
+  "runs": 3,
+  "passages": [
+    {
+      "run": "run-1.json",
+      "found": 89,
+      "total": 89
+    },
+    {
+      "run": "run-2.json",
+      "found": 75,
+      "total": 75
+    },
+    {
+      "run": "run-3.json",
+      "found": 76,
+      "total": 76
+    }
+  ],
+  "rules": {
+    "Compute cap": 3,
+    "Training pause": 2,
+    "Approved training": 3,
+    "Release gating": 0,
+    "Limits on AI improving AI": 0,
+    "Chip production cap": 3,
+    "Price-based measures": 0
+  },
+  "main": {
+    "Compute cap": 3,
+    "Training pause": 0,
+    "Approved training": 3,
+    "Release gating": 0,
+    "Limits on AI improving AI": 0,
+    "Chip production cap": 0,
+    "Price-based measures": 0
+  },
+  "proposed": {
+    "main": [
+      "Compute cap",
+      "Approved training"
+    ],
+    "also": [
+      "Chip production cap"
+    ]
+  },
+  "classifications": {
+    "physical_compute": [
+      "Kept with restrictions",
+      "Kept with restrictions",
+      "Kept with restrictions"
+    ],
+    "software_progress": [
+      "Restricted",
+      "Restricted",
+      "Restricted"
+    ],
+    "who_it_binds": [
+      "Agreement between states",
+      "Agreement between states",
+      "Agreement between states"
+    ]
+  },
+  "on_site": true,
+  "site_rules": [
+    "Compute cap",
+    "Approved training"
+  ],
+  "site_also": [],
+  "site_classifications": {
+    "physical_compute": "Kept with restrictions",
+    "software_progress": "Restricted",
+    "who_it_binds": "Agreement between states"
+  },
+  "flags": [
+    "Training pause: found by 2 of 3 runs",
+    "Training pause: found by 2 of 3 runs, not on the site for this proposal",
+    "Chip production cap: found by 3 of 3 runs, not on the site for this proposal"
+  ]
+}

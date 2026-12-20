@@ -47,7 +47,11 @@ def site():
     rules = table_after(text, "| Rule | What it means | Proposals that impose it |")
     filters = table_after(text, "| Proposal | How it handles physical compute |")
     named = table_after(text, "| Proposal | Rules it would impose")
-    return {"rules": [{"name": r[0], "meaning": r[1], "proposals": [p.strip() for p in r[2].split(";") if p.strip() not in ("", "\u2014")]} for r in rules],
+    try:
+        also = {r[0]: [p.strip() for p in r[1].split(";") if p.strip() not in ("", "\u2014")] for r in table_after(text, "| Rule | Proposals that also contain it |")}
+    except StopIteration:
+        also = {}
+    return {"rules": [{"name": r[0], "meaning": r[1], "proposals": [p.strip() for p in r[2].split(";") if p.strip() not in ("", "\u2014")], "also": also.get(r[0], [])} for r in rules],
             "filters": {r[0]: dict(zip([c[0] for c in CLASSES], r[1:4])) for r in filters},
             "named": {r[0]: [x.strip() for x in r[1].split(";") if x.strip()] for r in named}}
 
@@ -126,10 +130,19 @@ def check_quotes(run, quiet=False):
         text = squash(q.get("quote", ""))
         page = q.get("page")
         on_page = isinstance(page, int) and 1 <= page <= len(cache[name]) and text in cache[name][page - 1]
-        anywhere = text and text in "".join(cache[name])
+        whole = "".join(cache[name])
+        anywhere = text and text in whole
+        if text and not anywhere:
+            # A passage that runs across a page break: its two parts are both there, close together.
+            for k in range(30, len(text) - 30):
+                at = whole.find(text[:k])
+                if at != -1 and text[k:] in whole[at + k:at + k + 4000]:
+                    anywhere = True
+                    q["page_note"] = "found in two parts, on either side of a page break"
+                    break
         if not anywhere:
             missing.append("%s: not in %s: %s..." % (label, name, q.get("quote", "")[:70]))
-        elif not on_page:
+        elif not on_page and "page_note" not in q:
             q["page_note"] = "found in the file, across a page break or on another page than given"
     if not quiet:
         for m in missing:
@@ -164,41 +177,47 @@ def combine(folder):
             if o.get("also_fits") in also:
                 also[o["also_fits"]][i].append(o)
     found = {name: sum(1 for per_run in by_rule[name] if per_run) for name in rule_names}
+    main = {name: sum(1 for per_run in by_rule[name] if any(o.get("weight") == "main" for o in per_run)) for name in rule_names}
+    # What the site would list: a pacing rule every run found; a main limit when every run marks it so.
+    proposed = {"main": [x for x in rule_names if found[x] == n and main[x] == n],
+                "also": [x for x in rule_names if found[x] == n and main[x] < n]}
     classes = {key: [r["classifications"][key]["value"] for r in runs] for key, _ in CLASSES}
 
     on_site = meta["proposal"] in s["filters"]
     site_rules = [r["name"] for r in s["rules"] if meta["proposal"] in r["proposals"]]
+    site_also = [r["name"] for r in s["rules"] if meta["proposal"] in r["also"]]
     flags = []
     for i, (ok, total, missing) in enumerate(checks):
         flags += ["%s: passage not found. %s" % (files[i].name, m) for m in missing]
     flags += unknown
     flags += ["%s: found by %d of %d runs" % (name, found[name], n) for name in rule_names if 0 < found[name] < n]
+    flags += ["%s: found by every run, marked as a main limit by %d of %d" % (name, main[name], n) for name in rule_names if found[name] == n and 0 < main[name] < n]
     flags += ["%s: the runs differ (%s)" % (label, "; ".join(classes[key])) for key, label in CLASSES if len(set(classes[key])) > 1]
     if on_site:
-        flags += ["%s: found by %d of %d runs, not on the site for this proposal" % (name, found[name], n) for name in rule_names if found[name] and name not in site_rules]
-        flags += ["%s: on the site for this proposal, found by no run" % name for name in rule_names if not found[name] and name in site_rules]
+        flags += ["%s: found by %d of %d runs, not on the site for this proposal" % (name, found[name], n) for name in rule_names if found[name] and name not in site_rules + site_also]
+        flags += ["%s: on the site for this proposal, found by no run" % name for name in rule_names if not found[name] and name in site_rules + site_also]
         flags += ["%s: the site says \"%s\", %d of %d runs say otherwise" % (label, s["filters"][meta["proposal"]][key], sum(1 for v in classes[key] if v != s["filters"][meta["proposal"]][key]), n)
                   for key, label in CLASSES if any(v != s["filters"][meta["proposal"]][key] for v in classes[key])]
 
     out = {"proposal": meta["proposal"], "model": meta["model"], "runs": n,
            "passages": [{"run": files[i].name, "found": c[0], "total": c[1]} for i, c in enumerate(checks)],
-           "rules": {name: found[name] for name in rule_names}, "classifications": classes,
-           "on_site": on_site, "site_rules": site_rules if on_site else None,
+           "rules": {name: found[name] for name in rule_names}, "main": main, "proposed": proposed, "classifications": classes,
+           "on_site": on_site, "site_rules": site_rules if on_site else None, "site_also": site_also if on_site else None,
            "site_classifications": s["filters"].get(meta["proposal"]), "flags": flags}
     (folder / "combined.json").write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
 
     def line(o):
         q = o["quotes"][0] if o.get("quotes") else {}
-        return "%s. %s (p. %s)" % (o["id"], o["text"], q.get("page", "?"))
+        return "%s. %s%s (p. %s)" % (o["id"], ("[%s] " % o["weight"]) if o.get("weight") else "", o["text"], q.get("page", "?"))
 
     md = ["# %s: the runs side by side, for the one human check" % meta["proposal"], "",
           "*Made by `proposals.py combine` from %d runs of %s. Nothing here is on the site until a person has checked it.*" % (n, meta["model"]), "",
           "## Passages", ""]
     md += ["- %s: %d of %d passages found word for word in the source." % (files[i].name, c[0], c[1]) for i, c in enumerate(checks)]
     md += ["", "## To look at first", ""] + (["- " + f for f in flags] if flags else ["Nothing is flagged: every passage was found, and the runs agree on the pacing rules and the three classifications."])
-    md += ["", "## The site's pacing rules", "", "| Pacing rule | Found by | " + ("On the site for this proposal |" if on_site else ""), "|----|----|" + ("----|" if on_site else "")]
+    md += ["", "## The site's pacing rules", "", "| Pacing rule | Found by | Main limit in | " + ("On the site for this proposal |" if on_site else ""), "|----|----|----|" + ("----|" if on_site else "")]
     for name in rule_names:
-        md.append("| %s | %d of %d runs | %s" % (name, found[name], n, ("yes |" if name in site_rules else "no |") if on_site else ""))
+        md.append("| %s | %d of %d runs | %d of %d runs | %s" % (name, found[name], n, main[name], n, ("main limit |" if name in site_rules else "also contains |" if name in site_also else "no |") if on_site else ""))
     for name in rule_names:
         if not found[name] and not any(also[name]):
             continue

@@ -1,0 +1,531 @@
+{
+ "proposal": "AI 2040: Plan A",
+ "obligations": [
+  {
+   "id": "O1",
+   "text": "Major datacenter owners and chip supply-chain companies (initially those whose purchases exceed 10k H100e, about $100M) must publicly declare their chip purchases and sales and let auditors and inspectors from the other side verify the records and count the chips.",
+   "quotes": [
+    {
+     "quote": "Every major datacenter owner and companies with a major role in the supply chain publicly declare their records about purchases and sales, and allow auditors and inspectors into each other’s countries and companies to verify the records and count of final chips.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    },
+    {
+     "quote": "The initial chip declaration would only involve companies whose purchases exceed 10k H100e (which costs ~$100M).",
+     "file": "AI-2040.pdf",
+     "page": 8
+    }
+   ],
+   "verification_named": "supply-chain record audit, analysts challenging anomalies and on-site inspectors",
+   "verification_quotes": [
+    {
+     "quote": "Analysts from numerous countries and institutions may pore over the list, ask questions, and challenge anomalies.",
+     "file": "AI-2040.pdf",
+     "page": 8
+    },
+    {
+     "quote": "The rival powers also send inspectors to each other’s infrastructure, reassuring themselves that the stated numbers are accurate.",
+     "file": "AI-2040.pdf",
+     "page": 8
+    }
+   ],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "Not itself a limit on pace: a declaration and register that makes the pause and later limits checkable.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O2",
+   "text": "Before a deal, states (e.g. through intelligence agencies) must track how much AI-relevant compute exists in the world and which entities own it.",
+   "quotes": [
+    {
+     "quote": "Invest in compute accounting and tracking (e.g., carried out by intelligence agencies) to know how much AI relevant compute exists in the world, and which entities are in possession of it.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "Not itself a limit on pace: compute accounting that keeps chips from being hidden from a later declaration.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O3",
+   "text": "All new compute production must be closely tracked, and chips above certain AI-relevance performance metrics must be sent to known locations where they fall under the verification measures.",
+   "quotes": [
+    {
+     "quote": "The chip declaration also involves keeping extremely close tabs on all new compute production, and any chips above certain performance metrics of AIrelevance need to either be directed to known locations to be included under the verification measures.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    },
+    {
+     "quote": "From this point forward, existing compute and new compute production is closely tracked and guarded so that it can’t be redirected to a covert project without detection.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "Not itself a limit on pace: a control on chip flows that keeps all capable chips under verification.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O4",
+   "text": "AI companies must immediately stop AI R&D, including new training runs, in-process training runs and research experiments that involve training, for a temporary pause (the rest of 2029) while existing models keep running for inference.",
+   "quotes": [
+    {
+     "quote": "For the rest of 2029, they put a temporary halt to AI training, because that's relatively easy to verify.",
+     "file": "AI-2040.pdf",
+     "page": 7
+    },
+    {
+     "quote": "AI companies are supposed to stop doing R&D immediately for now, including pausing in-process training runs.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    }
+   ],
+   "verification_named": "inference-only verification: network taps and recomputation servers doing random partial recomputation in each datacenter",
+   "verification_quotes": [
+    {
+     "quote": "Roll out inference-only verification to existing compute to enforce the brief AI R&D pause while allowing AI services to remain online.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    },
+    {
+     "quote": "The inference-only verification solution we propose involves installing simple network taps and verification servers (that perform partial recomputation) in AI datacenters, but even better solutions may be possible and preferable.",
+     "file": "AI-2040.pdf",
+     "page": 44
+    }
+   ],
+   "site_rule": "Training pause",
+   "weight": "main",
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O5",
+   "text": "While inference-only verification is being installed, small clusters (under 10K H100e) must be 100% powered off and larger datacenters 80% powered off.",
+   "quotes": [
+    {
+     "quote": "While they roll out the inference-only verification solution to each other’s largest datacenters, they agree to a 100% power-off of small clusters (anything under 10K H100e, because it will take a while to get to retrofitting these) and a 80% power-off of all larger datacenters because only around 20% of the compute should be sufficient to keep all AI products and services running properly, simply at slightly reduced rates.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "Training pause",
+   "weight": "secondary",
+   "also_fits": "Compute cap",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O6",
+   "text": "Inference-only verification devices must be installed on existing compute (medium and large datacenters above 10K H100e, about 99% of world AI compute) and on any new compute coming online.",
+   "quotes": [
+    {
+     "quote": "Implement inference-only verification on existing compute and any new compute coming online.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    },
+    {
+     "quote": "This is what we think implementing the deal would look like in 2029 in our scenario, with an inferenceonly retrofit of all the medium and large AI datacenters (>10K H100e, or approx. >$100M), and this being enough to cover ~99% of world AI-relevant compute.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    }
+   ],
+   "verification_named": "network taps and verification servers performing random partial recomputation, installed by the other party",
+   "verification_quotes": [
+    {
+     "quote": "The inference-only verification solution we propose involves installing simple network taps and verification servers (that perform partial recomputation) in AI datacenters, but even better solutions may be possible and preferable.",
+     "file": "AI-2040.pdf",
+     "page": 44
+    }
+   ],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "Not itself a limit on pace: the monitoring regime that makes the training pause checkable.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O7",
+   "text": "Smaller datacenters below the retrofit threshold (about 1% of compute) must be kept under watch, with reporting requirements, so they cannot be used in a covert project.",
+   "quotes": [
+    {
+     "quote": "Then keeping tabs on the rest of the smaller clusters and taking measures to avoid them being possibly used in a covert project.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    }
+   ],
+   "verification_named": "random spot checks",
+   "verification_quotes": [
+    {
+     "quote": "Random spot checks.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    }
+   ],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "Not itself a limit on pace: reporting duties that keep small clusters out of covert projects.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O8",
+   "text": "When R&D resumes, AI R&D must run in purpose-built secure R&D clusters, where companies declare each workload with full transparency on code and algorithms and may run it only after auditors approve it.",
+   "quotes": [
+    {
+     "quote": "1. Declaration: AI companies declare the workload they want to run with full transparency on the code, algorithms, etc.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    },
+    {
+     "quote": "2. Approval: Auditors run checks per the Workload Approval implementation and if it passes they send back approval and provide necessary random seeds (removes a potential attack vector from AI companies gaming fake randomness).",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    },
+    {
+     "quote": "This involves setting up R&D datacenters with SL5 model weights security and SL5 verification integrity.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 1
+    }
+   ],
+   "verification_named": "auditors collect evidence through network taps and recompute random samples of workload packets",
+   "verification_quotes": [
+    {
+     "quote": "3. Evidence collection: Auditors collect evidence from the workload (e.g., complete logging flow through network taps).",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    },
+    {
+     "quote": "4. Verification: Auditors sample randomly and do partial recomputation and other checks to catch violations of workload correctness.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    }
+   ],
+   "site_rule": "Approved training",
+   "weight": "main",
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O9",
+   "text": "Consortium states must let each other (and largely the public) see all AI research: algorithms are mandated to be open source and access to frontier model weights is mandated to be open for evaluation, while weights themselves may not be published.",
+   "quotes": [
+    {
+     "quote": "The Consortium countries come up with a simple high-level framework: we’ll agree to let each other see all the AI research.",
+     "file": "AI-2040.pdf",
+     "page": 11
+    },
+    {
+     "quote": "Plan A is not that crazy, but it's close: the algorithms are mandated to be open source, and while the weights aren't (in fact the weights are banned from being OS), access to the weights is mandated to be open; members of the public can do evaluations (including fine-tuning!) on frontier models just like employees can (under conditions of total transparency, that is, so they can’t turn around and use the model for actual work).",
+     "file": "AI-2040.pdf",
+     "page": 51
+    }
+   ],
+   "verification_named": "scrutiny by rival companies, third-party auditors and the public",
+   "verification_quotes": [
+    {
+     "quote": "If a company starts doing something dangerous, rival companies, third-party auditors, etc., can notice and raise the alarm.",
+     "file": "AI-2040.pdf",
+     "page": 11
+    }
+   ],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "Not itself a limit on pace: a transparency duty that makes the research rules checkable.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O10",
+   "text": "AI R&D in the verified clusters must stay within harsh compute caps (supplemented by ad-hoc rules) set to control the speed of capability progress.",
+   "quotes": [
+    {
+     "quote": "Our best guess is that harsh compute caps, and then a mixture of quality ad-hoc rules will be sufficient, as explained in more detail in the below box.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    }
+   ],
+   "verification_named": "workload verification through network taps and partial recomputation, with workload approval by auditors in the R&D clusters",
+   "verification_quotes": [
+    {
+     "quote": "Our view is that workload verification is solvable in a similar way to what we discussed previously (evidence collection via network taps, and then partial recomputation of randomly selected reproducible packets), whereas workload approval will be closely tied to the form of AI R&D rules that are in place (e.g., are they just experiment compute caps? Are there specific banned techniques? Are there specific required techniques?) and our overall baseline proposal for approval is for this to just be manually carried out by teams of auditors in the R&D clusters.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    }
+   ],
+   "site_rule": "Compute cap",
+   "weight": "main",
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O11",
+   "text": "AI training practices that a majority of nations (weighted by bargaining clout) agree are unsafe, such as a new continual-learning paradigm, must be banned everywhere.",
+   "quotes": [
+    {
+     "quote": "The equilibrium is that AI training practices which are generally agreed to be unsafe by a majority of nations (weighted by bargaining clout) get banned everywhere.",
+     "file": "AI-2040.pdf",
+     "page": 15
+    },
+    {
+     "quote": "Ultimately Xi agrees to ban this type of thing if the US does too.",
+     "file": "AI-2040.pdf",
+     "page": 15
+    }
+   ],
+   "verification_named": "research transparency makes each country's research and regulatory decisions visible to the others",
+   "verification_quotes": [
+    {
+     "quote": "But because of the transparency, AI research happening anywhere in the Consortium is visible to everyone else, and the results of regulatory decisions are likewise immediately visible.",
+     "file": "AI-2040.pdf",
+     "page": 15
+    }
+   ],
+   "site_rule": "Approved training",
+   "weight": "secondary",
+   "also_fits": "",
+   "why": "A ban on techniques is a condition on training; it applies only to practices states choose to ban.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O12",
+   "text": "Regulation must limit algorithmic progress, steering companies so that most capability improvement comes from more training compute rather than from new algorithms that diffuse easily.",
+   "quotes": [
+    {
+     "quote": "Reversibility Limit algorithmic progress; maintain Mutually Assured Compute Destruction.",
+     "file": "AI-2040.pdf",
+     "page": 10
+    },
+    {
+     "quote": "Now, the Consortium tries to steer things so that the majority of improvement comes from increasing training compute.",
+     "file": "AI-2040.pdf",
+     "page": 12
+    },
+    {
+     "quote": "Regulations that the US and China agree to should steer companies towards making the latter type of algorithm progress when possible.",
+     "file": "AI-2040.pdf",
+     "page": 12
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "A limit on pace that fits none of the rules: it targets the rate of algorithmic progress, not compute, training approval or release.",
+   "suggested_rule": "Algorithmic progress limit"
+  },
+  {
+   "id": "O13",
+   "text": "Companies must submit safety cases (arguments that a new AI will not cause an irreversible catastrophe) and obtain approval, after verified evaluations, before a model is released.",
+   "quotes": [
+    {
+     "quote": "Governments require companies to write up detailed arguments for why their new AIs won’t cause an irreversible catastrophe.",
+     "file": "AI-2040.pdf",
+     "page": 14
+    }
+   ],
+   "verification_named": "verified evaluations before final model approval for release",
+   "verification_quotes": [
+    {
+     "quote": "5. Evaluations and release: For workloads that consist of final training runs there can be an extra step that involves running evaluations that also get verified for correctness, and then final model approval for release leads to the model weights being downloaded from the opaque internal database and transported to the inference-only clusters.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    }
+   ],
+   "site_rule": "Release gating",
+   "weight": "main",
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O14",
+   "text": "The most capable models may be used in the highest-risk domains, especially AI R&D, only after long delays and clearance under safety cases.",
+   "quotes": [
+    {
+     "quote": "There are long delays before the smartest models are cleared for use in the highest-risk domains (especially AI R&D).",
+     "file": "AI-2040.pdf",
+     "page": 14
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "Limits on AI improving AI",
+   "weight": "main",
+   "also_fits": "Release gating",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O15",
+   "text": "From 2035, AI capabilities must be held (paused) at the highest level for which control-based safety cases are solid, top-human-expert level, until alignment-based safety cases justify scaling further (around 2040).",
+   "quotes": [
+    {
+     "quote": "So the Consortium pauses AI capabilities at the maximum level they think they can control, which turns out to be top-human-expert level.",
+     "file": "AI-2040.pdf",
+     "page": 23
+    },
+    {
+     "quote": "So governments and militaries are still human-run, and AI capabilities are capped at the maximum level at which the control-based safety cases are still solid.",
+     "file": "AI-2040.pdf",
+     "page": 24
+    },
+    {
+     "quote": "The high level capability schedule we recommend is to scale to the maximum capability you can reliably make control-based safety-cases for, ideally mostly with hardware scaling, and then pause until your marginal progress on alignment-based safety-cases (handoff risk) is lower than the risk being incurred by the deal.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "A limit on pace that fits none of the rules: a ceiling defined by capability level rather than compute, training approval or release tests.",
+   "suggested_rule": "Capability ceiling"
+  },
+  {
+   "id": "O16",
+   "text": "From 2032, total AI chip (compute) production must be capped, allowing global compute to grow about 4x per year until 2035 and more slowly afterwards, with the cap allocated through tradeable production permits (e.g. a US cap of 5 billion H100-equivalents in 2032).",
+   "quotes": [
+    {
+     "quote": "Cap total AI chip production to a fixed target. From 2032 to 2035, allow global compute to grow 4x per year (similar to the pace of growth in the 2022-2026 era) after that, slow it further.",
+     "file": "AI-2040.pdf",
+     "page": 65
+    },
+    {
+     "quote": "In 2032, the US has a cap of 80M robots and 5 billion H100-equivalent GPUs.",
+     "file": "AI-2040.pdf",
+     "page": 17
+    }
+   ],
+   "verification_named": "production centralised in monitored special economic zones and new fabs built with mutual monitoring",
+   "verification_quotes": [
+    {
+     "quote": "Actually enforcing the cap & trade permit rules might be very difficult if robot and/or AI compute production happens all over the world, so we propose centralizing new built up industrial capacity and robots in special economic zones (SEZs) to make for easier enforcement of the cap & trade rules.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    },
+    {
+     "quote": "New compute production facilities (fabs) built from scratch with mutual monitoring measures and being colocated with supply chain and potentially even with final centralized datacenters they will fill to minimize attack surface.",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    }
+   ],
+   "site_rule": "Chip production cap",
+   "weight": "secondary",
+   "also_fits": "",
+   "why": "Applies only from 2032, in a later phase of the deal.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O17",
+   "text": "AI-enabled industry, including compute production, must be confined to special economic zones subject to transparency and monitoring like the datacenters.",
+   "quotes": [
+    {
+     "quote": "To solve these problems, the Consortium countries agree to restrict AI-enabled industry to special economic zones (SEZs) subject to similar transparency and monitoring schemes as the datacenters, and to cap their total robot and compute production at ‘only’ 4x annual growth.",
+     "file": "AI-2040.pdf",
+     "page": 17
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "Not itself a limit on pace: a location and monitoring requirement that makes the production cap enforceable.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O18",
+   "text": "Hardware manufacturing and hardware R&D must stay under human oversight and mutually verified titration rules, so that chip design improves only at about the historical (Moore's law) pace.",
+   "quotes": [
+    {
+     "quote": "Maintain human oversight over hardware manufacturing.",
+     "file": "AI-2040.pdf",
+     "page": 64
+    },
+    {
+     "quote": "Our default proposal for this is to rely on inference refusals and monitoring on the majority of public deployment, and then potentially set up dedicated locations that allow high-stakes hardware and other scientific research to be carried out in mutually verified research labs, where we make some (not necessarily identical) security-transparency tradeoff choices, and mutually verify that the companies follow the titration rules on hardware R&D, which can also be some combination of safety cases, ad-hoc rules, human interpretability requirements and resource caps (similar to software research).",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    }
+   ],
+   "verification_named": "mutual verification in dedicated research labs",
+   "verification_quotes": [
+    {
+     "quote": "Our default proposal for this is to rely on inference refusals and monitoring on the majority of public deployment, and then potentially set up dedicated locations that allow high-stakes hardware and other scientific research to be carried out in mutually verified research labs, where we make some (not necessarily identical) security-transparency tradeoff choices, and mutually verify that the companies follow the titration rules on hardware R&D, which can also be some combination of safety cases, ad-hoc rules, human interpretability requirements and resource caps (similar to software research).",
+     "file": "Verification Plan - AI 2040 Plan A.pdf",
+     "page": 2
+    }
+   ],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "A limit on pace that fits none of the rules: it slows chip design progress rather than chip quantity or training.",
+   "suggested_rule": "Hardware progress limit"
+  },
+  {
+   "id": "O19",
+   "text": "New datacenters must be built in third-party countries least defensible by their owner (US in Mongolia, China in Canada), with chips that need regular 'continue' messages from each great power, so that compute is destroyed if the deal dissolves.",
+   "quotes": [
+    {
+     "quote": "To accomplish this, they agree to build the datacenters in the third-party countries least secure against their rival’s military intervention: China’s new datacenters will be in Canada, and America’s in Mongolia, with both hosts compensated via monetary payments, jobs, and a share in the new AI economy.",
+     "file": "AI-2040.pdf",
+     "page": 13
+    },
+    {
+     "quote": "The chips in the new transparent training datacenters were designed to require regular messages of “continue” from each of the great powers in the Consortium.",
+     "file": "AI-2040.pdf",
+     "page": 66
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "weight": "",
+   "also_fits": "",
+   "why": "Not itself a limit on pace: a deterrence mechanism (mutually assured compute destruction) that makes the limits enforceable.",
+   "suggested_rule": ""
+  }
+ ],
+ "classifications": {
+  "physical_compute": {
+   "value": "Kept with restrictions",
+   "quote": "From this point forward, existing compute and new compute production is closely tracked and guarded so that it can’t be redirected to a covert project without detection.",
+   "file": "Verification Plan - AI 2040 Plan A.pdf",
+   "page": 1,
+   "why": "Chips stay in use for inference and verified R&D, but are declared, tracked and monitored; pre-deal chips are replaced over time by new secure chips that can still train."
+  },
+  "software_progress": {
+   "value": "Restricted",
+   "quote": "The equilibrium is that AI training practices which are generally agreed to be unsafe by a majority of nations (weighted by bargaining clout) get banned everywhere.",
+   "file": "AI-2040.pdf",
+   "page": 15,
+   "why": ""
+  },
+  "who_it_binds": {
+   "value": "Agreement between states",
+   "quote": "We recommend an international deal to avoid a dangerous race to superintelligence.",
+   "file": "AI-2040.pdf",
+   "page": 2,
+   "why": ""
+  }
+ }
+}

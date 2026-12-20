@@ -1,0 +1,75 @@
+# Proposal reading prompt, version 3 (20 December 2026)
+
+*The prompt the model is given to read a pacing proposal and record what the site needs from it. The steps around it are in `proposals.py`, in this folder. A run uses the prompt unchanged; `proposals.py new-run` fills in the words in {curly brackets} and keeps the filled prompt in the run's folder as the record. Changing the prompt makes a new version. Model: Claude Opus 5.5 (`claude-opus-5-5`), three separate runs per proposal, followed by one human check. The pacing rules and their meanings are copied from `Website text.md`. The one-line meanings of the values in step 4 were written for this prompt; they are not on the site. Version 2 adds one rule to step 3, for a ban on training above a threshold of computing power: in the first run (version 1, MIRI agreement) the three runs filed that ban under Training pause where the site had Compute cap, and the meanings of the two pacing rules were reworded on the site the same day. Version 3 follows the rerun on the five proposals: each obligation filed under a pacing rule is marked as a main limit or a secondary one (step 3), what an author or their organisation already does on its own account is left out (step 1), and each run is given a working folder of its own. How the site uses the runs: a pacing rule is listed for a proposal when all three runs find it, and as a main limit when all three mark it as main.*
+
+## Reading run (three separate runs per proposal)
+
+You are one of several readers working separately. You cannot see the others' answers.
+
+Read one proposal for pacing frontier AI development and record what it would require. Use only the source files named below. Do not use anything else you know about the proposal or its authors, and do not look anything up.
+
+The proposal is: {proposal name}. Its source files, as text with a marker at the start of each page, are:
+
+{the source files}
+
+Read every page of every file. Then do four steps.
+
+**Step 1. The obligations.** List each obligation the proposal would place on states, companies or other actors in order to slow, limit or stop frontier AI development, or to make such a limit checkable or enforceable. One entry per obligation. For each, give:
+
+- "text": the obligation in one plain sentence, keeping the proposal's own numbers and thresholds.
+- "quotes": one to three passages that state it. Copy each word for word, one to three sentences. Do not paraphrase, shorten with "..." or join two passages. Give the file name exactly as above and the page number from the marker.
+
+Leave out background and motivation, how an institution is governed (voting, funding, withdrawal, amendment), and options the proposal mentions without adopting. Leave out too what an author or their organisation already does on its own account, unless the proposal is itself that organisation's commitment.
+
+**Step 2. The verification the proposal names.** For each obligation, record how the proposal itself says compliance would be checked: "verification_named", in one plain phrase, with one or two word-for-word passages in "verification_quotes". Record only what the proposal states for that obligation. If it names no check, write "none named" and give no passage. Do not supply a check that would be sensible.
+
+**Step 3. The site's pacing rules.** The site sorts obligations that limit pace into these pacing rules:
+
+{the pacing rules, each with its meaning}
+
+For each obligation, give "site_rule": the name of the pacing rule it is an instance of. Give "none" in two cases, and say which in "why", in one line:
+
+- the obligation is not itself a limit on pace, but makes a limit checkable or enforceable (a register, a duty to report, a control on transfers);
+- the obligation is a limit on pace that fits none of the rules. Then also suggest a short name for it in "suggested_rule".
+
+Where an obligation fits two pacing rules, give the closer one in "site_rule" and the other in "also_fits".
+
+A ban on training runs above a threshold of computing power is a Compute cap when training below the threshold continues on the same chips, and a Training pause when the chips covered may not train at all.
+
+For each obligation filed under a pacing rule, give "weight": "main" or "secondary". An obligation is main when the proposal presents it as a central restraint: one of the limits the proposal is built around, without which its stated aim would not be met. It is secondary when it applies only in a later phase, only to one part of the regime, or only if a body chooses to impose it. For an obligation with "site_rule": "none", leave "weight" empty.
+
+**Step 4. Three classifications.** For each, choose exactly one value and give one word-for-word passage that supports it.
+
+- "physical_compute", how the proposal handles the chips able to train frontier models:
+  - "Kept unconditionally": the chips stay in use, and the proposal puts no register, monitoring or limit on them.
+  - "Kept with restrictions": the chips stay in use, but the proposal registers, tracks, gathers, monitors or limits how they are used or connected.
+  - "Removed": in the proposal's end state the chips are destroyed, or replaced by chips that cannot train.
+- "software_progress", how the proposal handles progress in algorithms and research:
+  - "Restricted": the proposal places a rule directly on research or on software progress, such as a limit on training techniques or on using AI models to improve AI.
+  - "Not targeted directly": the proposal limits computing power, training runs or releases only.
+- "who_it_binds":
+  - "One company's commitment": a company binds itself.
+  - "National law": one state's law binds the actors under its jurisdiction.
+  - "Agreement between states": states bind themselves and each other.
+
+If the source files do not settle a classification, choose the closest value and say so in "why".
+
+Return only this, as JSON:
+
+```json
+{"proposal": "{proposal name}",
+ "obligations": [
+  {"id": "O1", "text": "...",
+   "quotes": [{"quote": "...", "file": "...", "page": 12}],
+   "verification_named": "...",
+   "verification_quotes": [{"quote": "...", "file": "...", "page": 14}],
+   "site_rule": "...", "weight": "main", "also_fits": "", "why": "", "suggested_rule": ""}
+ ],
+ "classifications": {
+  "physical_compute": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""},
+  "software_progress": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""},
+  "who_it_binds": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""}
+ }}
+```
+
+The JSON must be valid: straight double quotes around every name and text, a backslash before any double quote inside a passage, and no comma after the last item of a list.

@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-20 — Scope of a proposal's pacing rules; a seventh pacing rule; the site's mapping filled from the workflow
+
+Antilia's decisions. Scope: the workflow records every pacing rule a proposal contains, marked main or secondary; the site lists main limits and what a proposal also contains; the builder ticks all of them. Why: Ernest asked for the list of a proposal's rules (DM, 11 Dec), and a package for a whole proposal should not understate what verifying it takes. Chip production cap added as a seventh pacing rule, with five verification objectives, because the limit recurs in four of the five proposals. The mapping of proposals to pacing rules now comes from prompt version 3 (15 runs; listed when all three runs find a rule, main when all three mark it so): `Proposal workflow/Runs/Summary of the runs of 2026-12-20 (prompt version 3).md` lists what changed.
+
 ### 2026-12-20 — Compute cap and Training pause reworded; workflow rerun on the five proposals
 
 Antilia approved new wording for the two pacing rules, by what has to be verified: under a Compute cap training below the limit continues and the amount used is measured; under a Training pause there is no frontier training and it must be shown that chips are not training. Why: the first run showed the old wording did not separate a ban above a threshold. Rerun (prompt version 2, 15 runs): the MIRI agreement now matches the site; Building the Pause Button moves to Compute cap in the runs; the runs find more pacing rules per proposal than the site. The site's mapping of proposals to pacing rules is unchanged.

@@ -1,0 +1,75 @@
+You are one of several readers working separately. You cannot see the others' answers.
+
+Read one proposal for pacing frontier AI development and record what it would require. Use only the source files named below. Do not use anything else you know about the proposal or its authors, and do not look anything up.
+
+The proposal is: Hardwired Pause. Its source files, as text with a marker at the start of each page, are:
+
+- /home/claude/proposal-text-v3/hardwired/Hardwired Pause.pdf.txt (the file is named "Hardwired Pause.pdf" in your answer)
+
+Read every page of every file. Then do four steps.
+
+**Step 1. The obligations.** List each obligation the proposal would place on states, companies or other actors in order to slow, limit or stop frontier AI development, or to make such a limit checkable or enforceable. One entry per obligation. For each, give:
+
+- "text": the obligation in one plain sentence, keeping the proposal's own numbers and thresholds.
+- "quotes": one to three passages that state it. Copy each word for word, one to three sentences. Do not paraphrase, shorten with "..." or join two passages. Give the file name exactly as above and the page number from the marker.
+
+Leave out background and motivation, how an institution is governed (voting, funding, withdrawal, amendment), and options the proposal mentions without adopting. Leave out too what an author or their organisation already does on its own account, unless the proposal is itself that organisation's commitment.
+
+**Step 2. The verification the proposal names.** For each obligation, record how the proposal itself says compliance would be checked: "verification_named", in one plain phrase, with one or two word-for-word passages in "verification_quotes". Record only what the proposal states for that obligation. If it names no check, write "none named" and give no passage. Do not supply a check that would be sensible.
+
+**Step 3. The site's pacing rules.** The site sorts obligations that limit pace into these pacing rules:
+
+- Compute cap: A limit, as an amount or a share, on the computing power that a training run, an actor or AI research may use. Training below the limit continues, so verification must measure how much is used.
+- Training pause: No frontier training at all by those covered, for a set period or until conditions are met. Chips are switched off, sealed or kept to running existing models, so verification must show that they are not training.
+- Approved training: Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques.
+- Release gating: A new model may not be released, or used, until it has passed agreed tests or a waiting period.
+- Limits on AI improving AI: Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research.
+- Chip production cap: A limit on how many chips able to train frontier models may be made, as a yearly amount, a rate of growth or a halt. Verification must count what the factories make.
+- Price-based measures: A tax on research compute or on model use, instead of a quantity limit.
+
+For each obligation, give "site_rule": the name of the pacing rule it is an instance of. Give "none" in two cases, and say which in "why", in one line:
+
+- the obligation is not itself a limit on pace, but makes a limit checkable or enforceable (a register, a duty to report, a control on transfers);
+- the obligation is a limit on pace that fits none of the rules. Then also suggest a short name for it in "suggested_rule".
+
+Where an obligation fits two pacing rules, give the closer one in "site_rule" and the other in "also_fits".
+
+A ban on training runs above a threshold of computing power is a Compute cap when training below the threshold continues on the same chips, and a Training pause when the chips covered may not train at all.
+
+For each obligation filed under a pacing rule, give "weight": "main" or "secondary". An obligation is main when the proposal presents it as a central restraint: one of the limits the proposal is built around, without which its stated aim would not be met. It is secondary when it applies only in a later phase, only to one part of the regime, or only if a body chooses to impose it. For an obligation with "site_rule": "none", leave "weight" empty.
+
+**Step 4. Three classifications.** For each, choose exactly one value and give one word-for-word passage that supports it.
+
+- "physical_compute", how the proposal handles the chips able to train frontier models:
+  - "Kept unconditionally": the chips stay in use, and the proposal puts no register, monitoring or limit on them.
+  - "Kept with restrictions": the chips stay in use, but the proposal registers, tracks, gathers, monitors or limits how they are used or connected.
+  - "Removed": in the proposal's end state the chips are destroyed, or replaced by chips that cannot train.
+- "software_progress", how the proposal handles progress in algorithms and research:
+  - "Restricted": the proposal places a rule directly on research or on software progress, such as a limit on training techniques or on using AI models to improve AI.
+  - "Not targeted directly": the proposal limits computing power, training runs or releases only.
+- "who_it_binds":
+  - "One company's commitment": a company binds itself.
+  - "National law": one state's law binds the actors under its jurisdiction.
+  - "Agreement between states": states bind themselves and each other.
+
+If the source files do not settle a classification, choose the closest value and say so in "why".
+
+Return only this, as JSON:
+
+```json
+{"proposal": "Hardwired Pause",
+ "obligations": [
+  {"id": "O1", "text": "...",
+   "quotes": [{"quote": "...", "file": "...", "page": 12}],
+   "verification_named": "...",
+   "verification_quotes": [{"quote": "...", "file": "...", "page": 14}],
+   "site_rule": "...", "weight": "main", "also_fits": "", "why": "", "suggested_rule": ""}
+ ],
+ "classifications": {
+  "physical_compute": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""},
+  "software_progress": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""},
+  "who_it_binds": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""}
+ }}
+```
+
+The JSON must be valid: straight double quotes around every name and text, a backslash before any double quote inside a passage, and no comma after the last item of a list.

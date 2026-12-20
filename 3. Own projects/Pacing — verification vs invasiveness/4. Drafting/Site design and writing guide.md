@@ -115,3 +115,10 @@
 
 1. **Citations are hyperlinks** (Antilia, 19 Dec 2026), in preference to author and year in brackets: link the words that carry the claim, or the title in a line of sources. A link goes to the source's own page, to the section where the source has one.
 
+## 9. Proposals and pacing rules (20 December 2026)
+
+1. **Seven pacing rules.** Chip production cap was added on 20 Dec 2026 after the proposal workflow found a cap or halt on chip production in four of the five proposals. A pacing rule is added when a limit outside the list recurs across proposals; it then needs its own verification objectives.
+2. **A pacing rule's meaning says what has to be verified.** Compute cap: training below the limit continues, so the amount used is measured. Training pause: no frontier training, so it must be shown that chips are not training.
+3. **Main limits and "also contains"** (Antilia, 20 Dec 2026). The proposal workflow records every pacing rule a proposal contains and marks each as a main limit or a secondary one. The rules table's third column lists the proposals that impose a rule as a main limit; a second table, "Pacing rules a proposal also contains", lists the rest. A proposal's own entry shows both, main limits first. Started from a proposal, the builder ticks every pacing rule the proposal contains, so that its answer does not understate what verifying the proposal takes.
+4. **How the two tables are filled.** From the proposal workflow, by its stated rule: a pacing rule is listed for a proposal when all three runs find it, and as a main limit when all three mark it as main. Human checks are postponed (`Decisions.md`).
+
