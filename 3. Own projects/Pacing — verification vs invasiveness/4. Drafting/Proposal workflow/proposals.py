@@ -108,6 +108,18 @@ def new_run(proposal, text_dir, files):
     print("Made %s (%s words of source).\nNext: give \"Prompt as given.md\" to %d separate runs of %s, save each answer as runs/run-N.json, then run combine." % (folder, words, RUNS, MODEL))
 
 
+MODAL = re.compile(r"\b(could|might|may|possibly|perhaps|one possible|for example)\b", re.I)
+
+
+def weight(o):
+    """Main, secondary or option, worked out from the three answers (or read as given by an earlier prompt version)."""
+    if o.get("weight"):
+        return o["weight"]
+    if o.get("status") == "option":
+        return "option"
+    return "main" if (o.get("status"), o.get("phase"), o.get("coverage")) == ("adopted", "start", "all") else "secondary"
+
+
 def passages(run):
     """Every passage of a run, with a label saying where it sits."""
     for o in run.get("obligations", []):
@@ -115,6 +127,8 @@ def passages(run):
             yield o["id"], q
         for q in o.get("verification_quotes", []):
             yield o["id"] + " (verification)", q
+        if (o.get("status_quote") or {}).get("quote"):
+            yield o["id"] + " (status)", o["status_quote"]
     for key, c in run.get("classifications", {}).items():
         yield key, c
 
@@ -165,19 +179,28 @@ def combine(folder):
 
     # Which pacing rules each run found, and through which obligations.
     by_rule = {name: [[] for _ in runs] for name in rule_names}
+    options = {name: [[] for _ in runs] for name in rule_names}
+    modal = []
     also = {name: [[] for _ in runs] for name in rule_names}
     unknown = []
     for i, r in enumerate(runs):
         for o in r["obligations"]:
             rule = o.get("site_rule", "none")
-            if rule in by_rule:
+            if rule in by_rule and weight(o) == "option":
+                options[rule][i].append(o)
+            elif rule in by_rule:
                 by_rule[rule][i].append(o)
+                if o.get("status") == "adopted" and any(MODAL.search(q.get("quote", "")) for q in o.get("quotes", [])):
+                    modal.append("%s, %s (%s): marked as adopted, and a passage has a word such as \"could\" or \"may\"" % (files[i].name, o["id"], rule))
             elif rule.lower() != "none":
                 unknown.append("%s, %s: \"%s\" is not one of the site's pacing rules" % (files[i].name, o["id"], rule))
             if o.get("also_fits") in also:
                 also[o["also_fits"]][i].append(o)
     found = {name: sum(1 for per_run in by_rule[name] if per_run) for name in rule_names}
-    main = {name: sum(1 for per_run in by_rule[name] if any(o.get("weight") == "main" for o in per_run)) for name in rule_names}
+    main = {name: sum(1 for per_run in by_rule[name] if any(weight(o) == "main" for o in per_run)) for name in rule_names}
+    # The same count if the phase were not asked: adopted and applying to all, from the start or later.
+    main_any_phase = {name: sum(1 for per_run in by_rule[name] if any(o.get("weight") == "main" or (o.get("status"), o.get("coverage")) == ("adopted", "all") for o in per_run)) for name in rule_names}
+    option_in = {name: sum(1 for per_run in options[name] if per_run) for name in rule_names}
     # What the site would list: a pacing rule every run found; a main limit when every run marks it so.
     proposed = {"main": [x for x in rule_names if found[x] == n and main[x] == n],
                 "also": [x for x in rule_names if found[x] == n and main[x] < n]}
@@ -189,7 +212,8 @@ def combine(folder):
     flags = []
     for i, (ok, total, missing) in enumerate(checks):
         flags += ["%s: passage not found. %s" % (files[i].name, m) for m in missing]
-    flags += unknown
+    flags += unknown + modal
+    flags += ["%s: raised as an option in %d of %d runs, and found as a rule in %d" % (name, option_in[name], n, found[name]) for name in rule_names if option_in[name]]
     flags += ["%s: found by %d of %d runs" % (name, found[name], n) for name in rule_names if 0 < found[name] < n]
     flags += ["%s: found by every run, marked as a main limit by %d of %d" % (name, main[name], n) for name in rule_names if found[name] == n and 0 < main[name] < n]
     flags += ["%s: the runs differ (%s)" % (label, "; ".join(classes[key])) for key, label in CLASSES if len(set(classes[key])) > 1]
@@ -201,14 +225,15 @@ def combine(folder):
 
     out = {"proposal": meta["proposal"], "model": meta["model"], "runs": n,
            "passages": [{"run": files[i].name, "found": c[0], "total": c[1]} for i, c in enumerate(checks)],
-           "rules": {name: found[name] for name in rule_names}, "main": main, "proposed": proposed, "classifications": classes,
+           "rules": {name: found[name] for name in rule_names}, "main": main, "main_any_phase": main_any_phase, "option": option_in, "proposed": proposed, "classifications": classes,
            "on_site": on_site, "site_rules": site_rules if on_site else None, "site_also": site_also if on_site else None,
            "site_classifications": s["filters"].get(meta["proposal"]), "flags": flags}
     (folder / "combined.json").write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
 
     def line(o):
         q = o["quotes"][0] if o.get("quotes") else {}
-        return "%s. %s%s (p. %s)" % (o["id"], ("[%s] " % o["weight"]) if o.get("weight") else "", o["text"], q.get("page", "?"))
+        answers = ", ".join(x for x in (o.get("status"), o.get("phase"), o.get("coverage")) if x)
+        return "%s. [%s%s] %s (p. %s)" % (o["id"], weight(o), (": " + answers) if answers else "", o["text"], q.get("page", "?"))
 
     md = ["# %s: the runs side by side, for the one human check" % meta["proposal"], "",
           "*Made by `proposals.py combine` from %d runs of %s. Nothing here is on the site until a person has checked it.*" % (n, meta["model"]), "",
@@ -219,12 +244,14 @@ def combine(folder):
     for name in rule_names:
         md.append("| %s | %d of %d runs | %d of %d runs | %s" % (name, found[name], n, main[name], n, ("main limit |" if name in site_rules else "also contains |" if name in site_also else "no |") if on_site else ""))
     for name in rule_names:
-        if not found[name] and not any(also[name]):
+        if not found[name] and not any(also[name]) and not option_in[name]:
             continue
         md += ["", "### " + name, ""]
         for i in range(n):
             for o in by_rule[name][i]:
                 md.append("- %s: %s%s" % (files[i].stem, line(o), (" Also fits: %s." % o["also_fits"]) if o.get("also_fits") else ""))
+            for o in options[name][i]:
+                md.append("- %s: %s Raised as an option, so not counted." % (files[i].stem, line(o)))
             for o in also[name][i]:
                 md.append("- %s: %s Filed under %s, with this rule as the second fit." % (files[i].stem, line(o), o.get("site_rule")))
     md += ["", "## Obligations filed under no pacing rule", ""]
