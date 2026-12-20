@@ -1,0 +1,176 @@
+{"proposal": "Building the Pause Button",
+ "text_kind": "report or study",
+ "text_kind_why": "A white paper that reviews existing mechanisms, organises them in a Governance-Enforcement-Verification framework and draws on policy analogues; it is neither treaty text nor a phased plan.",
+ "obligations": [
+  {"id": "O1",
+   "text": "No AI training run may exceed a critical compute threshold (measured in FLOP), with regulators empowered to revise the threshold quickly as algorithmic efficiency improves; the proposal fixes no number of its own.",
+   "quotes": [
+    {"quote": "Our focus is on developing a technical and regulatory framework and infrastructure that would prevent AI training runs beyond a critical compute threshold; in effect, constructing a metaphorical, yet implementable, “Compute Pause Button.”", "file": "Building the Pause button.pdf", "page": 3},
+    {"quote": "The Compute Pause Button is our proposed strategy to temporarily halt the training of AI models beyond a certain computational threshold, in an effort to prevent the development of uncontrollably powerful AI.", "file": "Building the Pause button.pdf", "page": 4},
+    {"quote": "Given the speed of innovation in AI, regulators should be empowered to revise thresholds quickly.", "file": "Building the Pause button.pdf", "page": 4}
+   ],
+   "verification_named": "chip-level telemetry and secure compute receipts audited periodically or in real time, cloud usage logs linked to KYC identities, on-site audits of major data centres and challenge inspections",
+   "verification_quotes": [
+    {"quote": "Thus we propose a similar multilayered verification system for compute: chip-level telemetry, secure compute receipts, cloud-provider usage logs linked to KYC identities, on-site audits of major data centers, and the ability to request challenge inspections in facilities suspected of exceeding compute thresholds.", "file": "Building the Pause button.pdf", "page": 26},
+    {"quote": "These receipts can be audited periodically or in real-time to confirm that no system has exceeded its limit.", "file": "Building the Pause button.pdf", "page": 11}
+   ],
+   "site_rule": "Compute cap", "status": "adopted", "phase": "start", "coverage": "all",
+   "why_weight": "The threshold ban is the core of what the paper proposes; training below the threshold continues on the covered chips; the paper sets no phases and the threshold applies to every actor.",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "Training pause", "why": "", "suggested_rule": ""},
+  {"id": "O2",
+   "text": "AI chips must carry tamper-proof FLOP caps (built in at manufacture or retrofitted) that automatically halt or shut down operations once a predefined compute threshold is reached, with a governance body defining the allowable thresholds, certifying the hardware designs and authorising firmware updates.",
+   "quotes": [
+    {"quote": "The core idea is simple: monitor and restrict how much computational power (measured in FLOPs) an AI chip can use, and automatically shut down or block operations once a predefined threshold is reached.", "file": "Building the Pause button.pdf", "page": 9},
+    {"quote": "For FLOP caps to work at scale, a governance body (either international or composed of trusted multilateral actors) would need to define allowable FLOP thresholds and certify hardware designs that enforce them. This body would also oversee the authorization of firmware updates, ensuring that updates don’t weaken enforcement or introduce vulnerabilities.", "file": "Building the Pause button.pdf", "page": 11}
+   ],
+   "verification_named": "secure hardware receipts of computation audited periodically or in real time, plus physical audits or on-site inspections of high-risk actors",
+   "verification_quotes": [
+    {"quote": "Hardware components — from simple counters to sophisticated setups like FlexHEG — can produce secure digital “receipts” that record and summarize exactly what calculations they’ve carried out.", "file": "Building the Pause button.pdf", "page": 11},
+    {"quote": "Verification may also include physical audits or on-site inspections for high-risk actors, particularly those operating large compute clusters.", "file": "Building the Pause button.pdf", "page": 11}
+   ],
+   "site_rule": "none", "status": "", "phase": "", "coverage": "", "why_weight": "",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "Not itself a limit on pace: a hardware mechanism that enforces the compute threshold of O1.", "suggested_rule": ""},
+  {"id": "O3",
+   "text": "Chips are given a finite FLOP budget under offline licensing, so that once it is exhausted their operators must obtain a renewed licence from a central authority (national regulator or treaty body), which may deny renewal in high-risk contexts; training runs above a certain scale are possible only with such renewed, externally validated access.",
+   "quotes": [
+    {"quote": "By assigning chips a finite compute budget (measured in FLOPs, and as discussed in the preceding section) this licensing approach ensures that training runs above a certain scale are only possible with renewed, externally validated access.", "file": "Building the Pause button.pdf", "page": 11},
+    {"quote": "Governance of such a mechanism would require that a central authority (e.g. national regulator or treaty body) would define FLOP quotas and issue usage or time-limited licenses to hardware operators. Once a chip exhausts its budget, its users must request a new license to continue.", "file": "Building the Pause button.pdf", "page": 11}
+   ],
+   "verification_named": "chips periodically check in with a trusted authority to request licence extensions, which can be denied",
+   "verification_quotes": [
+    {"quote": "Verification hinges on whether the license renewal process is controlled by a trusted authority. Chips would periodically “check in” — digitally or through human-mediated workflows — to request license extensions.", "file": "Building the Pause button.pdf", "page": 12}
+   ],
+   "site_rule": "Approved training", "status": "adopted", "phase": "start", "coverage": "all",
+   "why_weight": "Put forward as a mechanism worth pursuing in parallel and deployable within a year by firmware; no later phase is set; it applies to all licensed chips.",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "Compute cap", "why": "", "suggested_rule": ""},
+  {"id": "O4",
+   "text": "Regulators mandate limits on interconnect bandwidth or maximum cluster sizes for frontier-relevant hardware, chip manufacturers must produce hardware that enforces them, and data centres are brought into compliance through certification and oversight.",
+   "quotes": [
+    {"quote": "To implement this from a governance perspective, international or national regulators would need to mandate limits on interconnect bandwidth or maximum cluster sizes for frontier-relevant hardware. Chip manufacturers would then be required to produce hardware that enforces these limits, either intrinsically (through chip design) or extrinsically (through facility-level infrastructure constraints). Data centers would need to be brought into compliance through certification and oversight schemes.", "file": "Building the Pause button.pdf", "page": 12}
+   ],
+   "verification_named": "in-person audits, surveillance cameras, cable inspections, tamper-resistant enclosures and telemetry showing interconnect topology",
+   "verification_quotes": [
+    {"quote": "Verification would require ensuring that physical and logical interconnect limits are actually enforced. This could involve active monitoring, such as in-person audits, surveillance cameras, and cable inspections, tamper-resistant enclosures, to prevent reconfiguration of chip clusters after inspection, and intrinsic telemetry or receipts, showing interconnect topology and chip communication logs.", "file": "Building the Pause button.pdf", "page": 13}
+   ],
+   "site_rule": "Compute cap", "status": "adopted", "phase": "start", "coverage": "all",
+   "why_weight": "Recommended for pursuit in combination with other mechanisms (doubts about long-term utility do not withdraw it); it caps the compute concentrated in one run while smaller runs continue; covers all frontier-relevant hardware.",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "", "suggested_rule": ""},
+  {"id": "O5",
+   "text": "Large-scale or high-risk training must use chips that encrypt model weights (model locking), so that a model cannot be deployed or transferred until an oversight body has assessed its risks and issued a decryption key.",
+   "quotes": [
+    {"quote": "It allows researchers to conduct training and evaluation, but ensures that deployment or transfer of the model requires explicit approval from a third party (Petrie et al., 2024).", "file": "Building the Pause button.pdf", "page": 13},
+    {"quote": "This oversight body could be a national regulator, treaty organization, or consortium of safety evaluators who assess the risks of a model before approving its release.", "file": "Building the Pause button.pdf", "page": 13},
+    {"quote": "Enforcement would require policy mandates that restrict large-scale or high-risk training to chips equipped with this locking mechanism.", "file": "Building the Pause button.pdf", "page": 13}
+   ],
+   "verification_named": "audits of training facilities to confirm locking hardware is used, and monitoring of public model releases by known labs",
+   "verification_quotes": [
+    {"quote": "Verification could include audits of training facilities to confirm that model-locking hardware is in use for high-risk projects. Additionally, if a model trained under a locking regime is released without authorization, it would constitute a clear breach.", "file": "Building the Pause button.pdf", "page": 14},
+    {"quote": "Monitoring public model releases by known labs could help detect circumvention.", "file": "Building the Pause button.pdf", "page": 14}
+   ],
+   "site_rule": "Release gating", "status": "adopted", "phase": "start", "coverage": "all",
+   "why_weight": "Presented as a mechanism that should be paired with FLOP caps or licensing; no phase is set; applies to all training above the large-scale/high-risk threshold.",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "", "suggested_rule": ""},
+  {"id": "O6",
+   "text": "Firms making chip tools, components and advanced fabs must declare and record transfers of items on a regularly updated register of regulated components critical for frontier chip production, under an international oversight body.",
+   "quotes": [
+    {"quote": "Governance would begin with the creation of a register of regulated components considered critical for frontier chip production. This list must be updated regularly to reflect technological advances.", "file": "Building the Pause button.pdf", "page": 15},
+    {"quote": "Enforcement would rely on mandatory declarations, tamper-resistant transfer records, and coordination with customs and border authorities to prevent diversion.", "file": "Building the Pause button.pdf", "page": 16}
+   ],
+   "verification_named": "chain-of-custody tags on parts, supply chain audits, on-site inspections of suppliers and fabs, and downstream due diligence",
+   "verification_quotes": [
+    {"quote": "Verification would be implemented through a mix of chain-of-custody tracking (e.g., barcodes, QR codes, or RFID tags for physical parts), supply chain audits and documentation, on-site inspections of suppliers and fabs, and due diligence obligations for downstream firms.", "file": "Building the Pause button.pdf", "page": 16}
+   ],
+   "site_rule": "none", "status": "", "phase": "", "coverage": "", "why_weight": "",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "Not itself a limit on pace: a register and declaration duty that makes the limits checkable and prevents illicit chip production.", "suggested_rule": ""},
+  {"id": "O7",
+   "text": "All manufacturers of qualifying high-performance AI chips must register their facilities with a global compute supply registry and report production volumes, technical specifications, sales records and destinations.",
+   "quotes": [
+    {"quote": "To prevent the unchecked spread of high-performance AI chips, a global compute supply registry would require chip manufacturers, fabs, and semiconductor suppliers to report production volumes, technical specifications, and sales records to an internationally coordinated body.", "file": "Building the Pause button.pdf", "page": 16},
+    {"quote": "All manufacturers of qualifying chips would be required to register their facilities and report production volumes and destinations.", "file": "Building the Pause button.pdf", "page": 17}
+   ],
+   "verification_named": "regular and surprise audits cross-checking registry entries against fab output logs, customs and shipping documents and cloud purchase data",
+   "verification_quotes": [
+    {"quote": "Verification would involve regular and surprise audits of chip production and distribution records. Inspectors, who would be appointed by an international oversight body or national regulators, would cross-check registry entries with fab output logs and facility-level records, customs and shipping documents, and purchase and deployment data from major cloud or compute users.", "file": "Building the Pause button.pdf", "page": 17}
+   ],
+   "site_rule": "none", "status": "", "phase": "", "coverage": "", "why_weight": "",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "Not itself a limit on pace: a registry and reporting duty that makes production and export limits checkable.", "suggested_rule": ""},
+  {"id": "O8",
+   "text": "Large-scale compute providers must apply KYC to users exceeding defined compute thresholds, log all access and usage tied to user identities, deny compute above regulatory thresholds to unverified users and report suspicious activity to regulators.",
+   "quotes": [
+    {"quote": "Governance would require governments or an international regulatory body to mandate that largescale compute providers (e.g. AWS, Microsoft Azure, Google Cloud) implement KYC protocols for users exceeding defined compute thresholds.", "file": "Building the Pause button.pdf", "page": 18},
+    {"quote": "Cloud providers would log all access and usage patterns, tied to unique user identities and then be required to deny compute access above regulatory thresholds to unverified users. They would also report suspicious activity or unauthorized requests to regulators.", "file": "Building the Pause button.pdf", "page": 18}
+   ],
+   "verification_named": "regulators inspect providers' KYC records, usage logs and configurations, with watchlist cross-checks",
+   "verification_quotes": [
+    {"quote": "Regulators would inspect cloud providers’ KYC records, usage logs, and system configurations to ensure proper implementation. Identity checks would be cross-referenced with global watchlists to flag unauthorized users.", "file": "Building the Pause button.pdf", "page": 18}
+   ],
+   "site_rule": "none", "status": "", "phase": "", "coverage": "", "why_weight": "",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "Not itself a limit on pace: an identity, logging and reporting duty that makes the compute limit enforceable for cloud access.", "suggested_rule": ""},
+  {"id": "O9",
+   "text": "All high-performance AI chips above a compute threshold must be registered at manufacture with a cryptographic identifier, and a central tamper-proof registry must record their ownership, transfers, usage location and declared purposes.",
+   "quotes": [
+    {"quote": "Governance for a global chain-of-custody regime would require all high-performance AI chips (e.g., GPUs, TPUs, ASICs above a compute threshold) to be registered at the point of manufacture. Each chip would receive a cryptographic identifier — either embedded in hardware or linked to firmware — that allows it to be tracked through its lifecycle. A centralized, tamper-proof registry would store data on chip ownership, transfers, usage location, and declared purposes.", "file": "Building the Pause button.pdf", "page": 19}
+   ],
+   "verification_named": "routine third-party audits of facilities hosting high-risk chips, automated anomaly detection and surprise inspections",
+   "verification_quotes": [
+    {"quote": "Facilities hosting high-risk chips (such as AI labs or large datacenters) would undergo routine audits by certified third parties.", "file": "Building the Pause button.pdf", "page": 19},
+    {"quote": "Facilities might also be subject to surprise inspections to check for hidden or diverted chips.", "file": "Building the Pause button.pdf", "page": 19}
+   ],
+   "site_rule": "none", "status": "", "phase": "", "coverage": "", "why_weight": "",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "Not itself a limit on pace: a chip register and tracking duty that lets regulators detect hidden clusters and violations.", "suggested_rule": ""},
+  {"id": "O10",
+   "text": "Countries or blocs allocate production quotas for high-performance AI chips to domestic manufacturers, coordinated internationally, so that chip output is capped and chipmakers need a licence to manufacture above defined thresholds.",
+   "quotes": [
+    {"quote": "This mechanism would introduce ceilings on chip output, tied to safety, security, and strategic objectives.", "file": "Building the Pause button.pdf", "page": 20},
+    {"quote": "Countries or blocs (e.g., the U.S., EU, Taiwan, South Korea, Japan) would allocate production quotas to domestic manufacturers, coordinated through an international agreement or Chip Producers Alliance.", "file": "Building the Pause button.pdf", "page": 20},
+    {"quote": "Enforcement of production limits would be implemented through a licensing system, requiring chipmakers to obtain approval to manufacture above defined thresholds.", "file": "Building the Pause button.pdf", "page": 20}
+   ],
+   "verification_named": "wafer batches logged on a tamper-proof ledger and checked by regulators and international inspectors against factory output and shipping data",
+   "verification_quotes": [
+    {"quote": "Chipmakers would log each wafer batch onto a tamper-proof digital ledger (potentially blockchainbased) with unique identifiers and metadata. National regulators, supported by international inspection teams, would verify these records against factory output and shipping data.", "file": "Building the Pause button.pdf", "page": 21}
+   ],
+   "site_rule": "Chip production cap", "status": "adopted", "phase": "start", "coverage": "all",
+   "why_weight": "Production caps are one of the regulatory mechanisms the paper proposes; no later phase is set; quotas apply to all manufacturers of qualifying chips.",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "", "suggested_rule": ""},
+  {"id": "O11",
+   "text": "A global export control regime restricts sales and transfers of high-performance AI chips to approved actors and destinations through control lists, pre-approval and buyer-specific quotas, with national agencies issuing or denying export licences.",
+   "quotes": [
+    {"quote": "Rather than banning chip sales entirely, this system would function through targeted control lists, pre-approval requirements, and buyer-specific quotas, thereby ensuring that only trusted actors can purchase powerful chips, and only in regulated quantities.", "file": "Building the Pause button.pdf", "page": 21},
+    {"quote": "Enforcement would take place through national export control agencies, which would issue (or deny) export licenses based on the technical specifications of the chips, the identity and classification of the buyer, the intended end-use, and the volume of chips requested.", "file": "Building the Pause button.pdf", "page": 21}
+   ],
+   "verification_named": "end-use and end-user reporting, on-site inspections of major buyers, chip-level identifiers and information sharing between states",
+   "verification_quotes": [
+    {"quote": "These would include end-use and end-user reporting requirements, on-site inspections of major buyers or facilities of concern, secure chip-level identifiers to track whether exported chips end up at their declared destinations, and information sharing between participating states (as practiced under Wassenaar), especially regarding denied licenses or suspicious requests.", "file": "Building the Pause button.pdf", "page": 22}
+   ],
+   "site_rule": "none", "status": "", "phase": "", "coverage": "", "why_weight": "",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "Not itself a limit on pace: a control on transfers that keeps frontier compute from unregulated actors.", "suggested_rule": ""},
+  {"id": "O12",
+   "text": "States make mandatory declarations of their data centre infrastructure to a dedicated AI oversight body and accept challenge inspections of facilities suspected of exceeding compute thresholds.",
+   "quotes": [
+    {"quote": "In a compute governance framework, similar commitments could be operationalized through a global compute supply registry, chip production quotas, and mandatory declarations of data center infrastructure, administered by a dedicated AI oversight body analogous to the OPCW.", "file": "Building the Pause button.pdf", "page": 25},
+    {"quote": "Thus we propose a similar multilayered verification system for compute: chip-level telemetry, secure compute receipts, cloud-provider usage logs linked to KYC identities, on-site audits of major data centers, and the ability to request challenge inspections in facilities suspected of exceeding compute thresholds.", "file": "Building the Pause button.pdf", "page": 26}
+   ],
+   "verification_named": "on-site audits of major data centres and challenge inspections",
+   "verification_quotes": [
+    {"quote": "Thus we propose a similar multilayered verification system for compute: chip-level telemetry, secure compute receipts, cloud-provider usage logs linked to KYC identities, on-site audits of major data centers, and the ability to request challenge inspections in facilities suspected of exceeding compute thresholds.", "file": "Building the Pause button.pdf", "page": 26}
+   ],
+   "site_rule": "none", "status": "", "phase": "", "coverage": "", "why_weight": "",
+   "status_quote": {"quote": "", "file": "", "page": 0},
+   "also_fits": "", "why": "Not itself a limit on pace: a declaration and inspection duty that makes the compute threshold checkable.", "suggested_rule": ""}
+ ],
+ "classifications": {
+  "physical_compute": {"value": "Kept with restrictions", "quote": "Governance for a global chain-of-custody regime would require all high-performance AI chips (e.g., GPUs, TPUs, ASICs above a compute threshold) to be registered at the point of manufacture.", "file": "Building the Pause button.pdf", "page": 19, "why": "Chips stay in use but are registered, tracked, FLOP-capped and licensed; nothing is destroyed."},
+  "software_progress": {"value": "Not targeted directly", "quote": "This white paper advocates for compute thresholds as a pragmatic, albeit indirect, proxy for AI risk.", "file": "Building the Pause button.pdf", "page": 3, "why": "The rules act on compute, chips, training runs and releases; algorithmic progress is handled only by revising the compute threshold, not by a rule on research."},
+  "who_it_binds": {"value": "Agreement between states", "quote": "Analogously, our proposal would involve a global oversight body to implement and coordinate mechanisms like production quotas, export controls, and a global compute supply registry, defining limits on chip manufacturing and circulation.", "file": "Building the Pause button.pdf", "page": 23, "why": "The paper calls for a globally enforceable regime under a treaty or multilateral body, implemented through national law."}
+ }}

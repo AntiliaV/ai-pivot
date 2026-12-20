@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-20 — Prompt version 6 in force and frozen; the site's mapping refilled from it
+
+Antilia's decisions. Version 6 clarifies the coverage question (which actors a limit covers, not which training runs fall above a threshold) and when a ban above a threshold is a Compute cap. Why: under version 5 two entries turned on one run of three. Tested on the MIRI agreement and Hardwired Pause, then run on all five (15 runs); the three runs agree on 34 of 35 pairs. The prompt is now frozen: an entry found by one or two runs is reported, not chased with a new prompt. She also chose to keep "from the start" in the rule for a main limit, so AI 2040: Plan A shows one main limit (the pause). What changed on the site: `Proposal workflow/Runs/Summary of the runs of 2026-12-20 (prompt version 6).md`.
+
 ### 2026-12-20 — Prompt version 5 in force; the site's mapping refilled from it; one filter value changed
 
 Antilia's decisions. Why version 5: under version 3 "main or secondary" was a judgement the runs did not make alike, and an option a text only raises was listed (Training pause for We Must Pace the Frontier). Version 5 asks three questions of fact per obligation (status, phase, coverage) and ties status to what the text recommends; tested on two proposals, then run on all five (15 runs). The mapping of proposals to pacing rules on the site now comes from it; what changed is in `Proposal workflow/Runs/Summary of the runs of 2026-12-20 (prompt version 5).md`. Also: AI 2040: Plan A is "Restricted" on software progress (the plan bans training practices agreed unsafe and limits algorithmic progress); We Must Pace the Frontier stays "Kept unconditionally" on physical compute.
