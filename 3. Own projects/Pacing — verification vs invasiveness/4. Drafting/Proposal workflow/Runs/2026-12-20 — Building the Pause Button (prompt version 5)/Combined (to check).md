@@ -16,21 +16,19 @@ Kind of text, as each run gave it: report or study; report or study; report or s
 - run-2.json, O6 (Release gating): marked as adopted, and a passage has a word such as "could" or "may"
 - run-3.json, O5 (Release gating): marked as adopted, and a passage has a word such as "could" or "may"
 - Training pause: found by 1 of 3 runs
-- Compute cap: found by 3 of 3 runs, not on the site for this proposal
+- Training pause: found by 1 of 3 runs, not on the site for this proposal
 - Approved training: found by 3 of 3 runs, not on the site for this proposal
-- Release gating: found by 3 of 3 runs, not on the site for this proposal
-- Chip production cap: found by 3 of 3 runs, not on the site for this proposal
 
 ## The site's pacing rules
 
 | Pacing rule | Found by | Main limit in | On the site for this proposal |
 |----|----|----|----|
-| Compute cap | 3 of 3 runs | 3 of 3 runs | no |
-| Training pause | 1 of 3 runs | 0 of 3 runs | main limit |
+| Compute cap | 3 of 3 runs | 3 of 3 runs | main limit |
+| Training pause | 1 of 3 runs | 0 of 3 runs | no |
 | Approved training | 3 of 3 runs | 3 of 3 runs | no |
-| Release gating | 3 of 3 runs | 0 of 3 runs | no |
+| Release gating | 3 of 3 runs | 0 of 3 runs | also contains |
 | Limits on AI improving AI | 0 of 3 runs | 0 of 3 runs | no |
-| Chip production cap | 3 of 3 runs | 3 of 3 runs | no |
+| Chip production cap | 3 of 3 runs | 3 of 3 runs | main limit |
 | Price-based measures | 0 of 3 runs | 0 of 3 runs | no |
 
 ### Compute cap

@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-20 — Prompt version 5 in force; the site's mapping refilled from it; one filter value changed
+
+Antilia's decisions. Why version 5: under version 3 "main or secondary" was a judgement the runs did not make alike, and an option a text only raises was listed (Training pause for We Must Pace the Frontier). Version 5 asks three questions of fact per obligation (status, phase, coverage) and ties status to what the text recommends; tested on two proposals, then run on all five (15 runs). The mapping of proposals to pacing rules on the site now comes from it; what changed is in `Proposal workflow/Runs/Summary of the runs of 2026-12-20 (prompt version 5).md`. Also: AI 2040: Plan A is "Restricted" on software progress (the plan bans training practices agreed unsafe and limits algorithmic progress); We Must Pace the Frontier stays "Kept unconditionally" on physical compute.
+
 ### 2026-12-20 — Scope of a proposal's pacing rules; a seventh pacing rule; the site's mapping filled from the workflow
 
 Antilia's decisions. Scope: the workflow records every pacing rule a proposal contains, marked main or secondary; the site lists main limits and what a proposal also contains; the builder ticks all of them. Why: Ernest asked for the list of a proposal's rules (DM, 11 Dec), and a package for a whole proposal should not understate what verifying it takes. Chip production cap added as a seventh pacing rule, with five verification objectives, because the limit recurs in four of the five proposals. The mapping of proposals to pacing rules now comes from prompt version 3 (15 runs; listed when all three runs find a rule, main when all three mark it so): `Proposal workflow/Runs/Summary of the runs of 2026-12-20 (prompt version 3).md` lists what changed.

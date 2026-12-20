@@ -27,17 +27,16 @@ Kind of text, as each run gave it: essay; essay; essay.
 - Release gating: raised as an option in 3 of 3 runs, and found as a rule in 3
 - Limits on AI improving AI: raised as an option in 3 of 3 runs, and found as a rule in 3
 - How it handles physical compute: the runs differ (Kept unconditionally; Kept unconditionally; Kept with restrictions)
-- Approved training: found by 3 of 3 runs, not on the site for this proposal
-- Compute cap: on the site for this proposal, found by no run
+- Training pause: on the site for this proposal, found by no run
 - How it handles physical compute: the site says "Kept unconditionally", 1 of 3 runs say otherwise
 
 ## The site's pacing rules
 
 | Pacing rule | Found by | Main limit in | On the site for this proposal |
 |----|----|----|----|
-| Compute cap | 0 of 3 runs | 0 of 3 runs | main limit |
-| Training pause | 0 of 3 runs | 0 of 3 runs | no |
-| Approved training | 3 of 3 runs | 3 of 3 runs | no |
+| Compute cap | 0 of 3 runs | 0 of 3 runs | no |
+| Training pause | 0 of 3 runs | 0 of 3 runs | also contains |
+| Approved training | 3 of 3 runs | 3 of 3 runs | main limit |
 | Release gating | 3 of 3 runs | 3 of 3 runs | main limit |
 | Limits on AI improving AI | 3 of 3 runs | 3 of 3 runs | main limit |
 | Chip production cap | 0 of 3 runs | 0 of 3 runs | no |

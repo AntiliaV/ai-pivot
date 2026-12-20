@@ -1,0 +1,954 @@
+{
+ "proposal": "MIRI agreement",
+ "text_kind": "agreement or treaty text",
+ "text_kind_why": "A report whose core is a full annotated draft treaty (Articles I to XV) among states, with a staged pathway in an appendix.",
+ "obligations": [
+  {
+   "id": "O1",
+   "text": "Each Party bans, does not conduct and does not permit within its jurisdiction any training run above the Strict Threshold of 10^24 FLOP; training below it continues.",
+   "quotes": [
+    {
+     "quote": "Each Party agrees to ban and prohibit AI training above the following thresholds: Any training run exceeding the Strict Threshold or any post-training run exceeding the Strict Posttraining Threshold.",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    },
+    {
+     "quote": "Strict Threshold is the amount of training computation (measured in FLOP) above which training runs are prohibited. It is set at 1024 FLOP.",
+     "file": "MIRI agreement.pdf",
+     "page": 19
+    }
+   ],
+   "verification_named": "tracking of AI chips and continuous verification of chip use at declared clusters",
+   "verification_quotes": [
+    {
+     "quote": "Limits on the scale of AI training are operationalized by FLOP thresholds and verified through the tracking of AI chips and verification of chip use.",
+     "file": "MIRI agreement.pdf",
+     "page": 1
+    },
+    {
+     "quote": "The aim of this verification is to ensure chips are not being used for prohibited activities, such as large-scale AI training described in Article IV.",
+     "file": "MIRI agreement.pdf",
+     "page": 31
+    }
+   ],
+   "site_rule": "Compute cap",
+   "status": "adopted",
+   "phase": "start",
+   "coverage": "all",
+   "why_weight": "Core prohibition of the draft agreement, in force from entry into force, for all Parties and entities in their jurisdiction.",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O2",
+   "text": "Each Party bans post-training runs above the Strict Post-training Threshold of 10^23 FLOP, including post-training of models trained before the agreement.",
+   "quotes": [
+    {
+     "quote": "Strict Post-training Threshold is the amount of training computation (measured in FLOP) above which post-training runs (e.g., of models trained before the agreement) are prohibited. It is set at 1023 FLOP.",
+     "file": "MIRI agreement.pdf",
+     "page": 20
+    }
+   ],
+   "verification_named": "continuous verification of chip use at declared clusters",
+   "verification_quotes": [
+    {
+     "quote": "The aim of this verification is to ensure chips are not being used for prohibited activities, such as large-scale AI training described in Article IV.",
+     "file": "MIRI agreement.pdf",
+     "page": 31
+    }
+   ],
+   "site_rule": "Compute cap",
+   "status": "adopted",
+   "phase": "start",
+   "coverage": "all",
+   "why_weight": "Part of Article IV's ban, applying to all Parties from entry into force.",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O3",
+   "text": "Each Party reports to the Coalition Technical Body (CTB), before it starts, any training run above the Monitored Threshold of 10^22 FLOP, including all training code, all training data and an estimate of total FLOP, and gives CTB staff supervised access to the data.",
+   "quotes": [
+    {
+     "quote": "Each Party shall report any training run above the Monitored Threshold to the CTB, prior to initiation.",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    },
+    {
+     "quote": "This report must include, but is not limited to, all training code, all training data, and an estimate of the total FLOP to be used.",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "verification_named": "CTB review of code and data on-site or through secure mechanisms",
+   "verification_quotes": [
+    {
+     "quote": "Data and code may be reviewed on-site at the training facility or through secure mechanisms approved by the CTB.",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A duty to report that makes the approval and cap on medium-scale training checkable.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O4",
+   "text": "Training runs between 10^22 and 10^24 FLOP need prior written approval from U.S. and PRC inspectors physically present at the training facility, who may withhold approval or require modifications, and the CTB may monitor them and request model checkpoints.",
+   "quotes": [
+    {
+     "quote": "Training runs above the Monitored Threshold require explicit approval from inspectors representing the U.S. and the PRC, physically present at the training facility. Inspectors must provide written approval before training may commence. Either may withhold approval or require modifications.",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "verification_named": "inspectors present at the facility; CTB monitoring and checkpoints on request",
+   "verification_quotes": [
+    {
+     "quote": "The CTB may monitor such training runs, and the Party will provide checkpoints of the model to the CTB upon request, including the final trained model [initial details for such monitoring would need to be described in an Annex].",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "site_rule": "Approved training",
+   "status": "adopted",
+   "phase": "start",
+   "coverage": "all",
+   "why_weight": "Stated as a requirement of Article IV from entry into force, for every run above the Monitored Threshold by any Party.",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O5",
+   "text": "Training runs above the Monitored Threshold (10^22 FLOP) may use only AI methods and techniques on the CTB's AI Technique Whitelist.",
+   "quotes": [
+    {
+     "quote": "The CTB creates and maintains an AI Technique Whitelist specifying allowed AI methods and techniques. The CTB may modify this Whitelist in accordance with Article III. Training runs above the Monitored Threshold may only employ techniques on this Whitelist.",
+     "file": "MIRI agreement.pdf",
+     "page": 24
+    }
+   ],
+   "verification_named": "inspectors check the training code against the Whitelist",
+   "verification_quotes": [
+    {
+     "quote": "Inspectors shall verify that the training code uses only AI techniques approved on the AI Technique Whitelist maintained by the CTB.",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "site_rule": "Approved training",
+   "status": "adopted",
+   "phase": "start",
+   "coverage": "all",
+   "why_weight": "A condition attached to every approved medium-scale run from entry into force.",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "Limits on AI improving AI",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O6",
+   "text": "The CTB can order a pause of a training run or class of training runs when monitoring indicates worrisome AI capabilities or behaviours, until it deems it safe to proceed.",
+   "quotes": [
+    {
+     "quote": "In the event that monitoring indicates worrisome AI capabilities or behaviors, the CTB can issue an order to pause a training run or class of training runs until it deems it safe for the training run to proceed.",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "verification_named": "CTB monitoring of the training run",
+   "verification_quotes": [
+    {
+     "quote": "The CTB may monitor such training runs, and the Party will provide checkpoints of the model to the CTB upon request, including the final trained model [initial details for such monitoring would need to be described in an Annex].",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "site_rule": "Approved training",
+   "status": "conditional",
+   "phase": "start",
+   "coverage": "part",
+   "why_weight": "Takes effect only when monitoring shows worrisome capabilities and the CTB orders it; applies only to monitored medium-scale runs.",
+   "status_quote": {
+    "quote": "In the event that monitoring indicates worrisome AI capabilities or behaviors, the CTB can issue an order to pause a training run or class of training runs until it deems it safe for the training run to proceed.",
+    "file": "MIRI agreement.pdf",
+    "page": 23
+   },
+   "also_fits": "Training pause",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O7",
+   "text": "A Party that discovers a training run above the thresholds must report it to the CTB and halt it; it may resume only with CTB approval.",
+   "quotes": [
+    {
+     "quote": "In the event that a Party discovers a training run above the designated thresholds, whether through the Party’s own verification efforts or otherwise, the Party must report this training run to the CTB and halt this training run (if it is ongoing). Such a training run may only resume with approval from the CTB.",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "verification_named": "the Party’s own verification efforts",
+   "verification_quotes": [
+    {
+     "quote": "In the event that a Party discovers a training run above the designated thresholds, whether through the Party’s own verification efforts or otherwise, the Party must report this training run to the CTB and halt this training run (if it is ongoing).",
+     "file": "MIRI agreement.pdf",
+     "page": 23
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A duty to report and stop violations, which makes the training caps enforceable.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O8",
+   "text": "Each Party locates, inventories and consolidates within 120 days all covered chip clusters (more than 16 H100-equivalents) into facilities declared to the CTB and subject to monitoring, and does not disaggregate or conceal chips to evade this.",
+   "quotes": [
+    {
+     "quote": "Each Party ensures that within their jurisdiction, all covered chip clusters (CCCs), as defined in Article II (i.e., a set of chips with capacity greater than 16 H100-equivalents) [note that 16 H100s collectively cost around $500,000 in 2025 and these are rarely owned by individuals], are located in facilities declared to the CTB, and that these AI chips are subject to monitoring by the Parties, coordinated by the CTB.",
+     "file": "MIRI agreement.pdf",
+     "page": 25
+    },
+    {
+     "quote": "Within 120 days of the Agreement entering into force, each Party locates, inventories, and consolidates all CCCs into facilities declared to the CTB.",
+     "file": "MIRI agreement.pdf",
+     "page": 25
+    }
+   ],
+   "verification_named": "on-site inspections, document and inventory checks, accompanied transfers, challenge inspections and whistleblowers",
+   "verification_quotes": [
+    {
+     "quote": "Parties to the Agreement monitor the domestic consolidation process, coordinated by the CTB, including through on-site inspections, document and inventory verification, accompaniment of domestic authorities during transfers and inspection, and information sharing with Parties under Article X.",
+     "file": "MIRI agreement.pdf",
+     "page": 25
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "Consolidation into declared, monitored facilities makes the training caps checkable; it does not itself limit pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O9",
+   "text": "Chips outside covered clusters (under 16 H100-equivalents) may stay unmonitored only if not aggregated, rotated or used for prohibited training, and Parties make reasonable efforts to monitor chip sales and aggregation.",
+   "quotes": [
+    {
+     "quote": "Parties will make reasonable efforts to monitor the sale and aggregation of AI chips to ensure that any newly created CCCs are detected and monitored and are not used for prohibited training.",
+     "file": "MIRI agreement.pdf",
+     "page": 25
+    }
+   ],
+   "verification_named": "monitoring of chip sales and aggregation",
+   "verification_quotes": [
+    {
+     "quote": "Parties will make reasonable efforts to monitor the sale and aggregation of AI chips to ensure that any newly created CCCs are detected and monitored and are not used for prohibited training.",
+     "file": "MIRI agreement.pdf",
+     "page": 25
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A monitoring duty that keeps the cluster register complete; not itself a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O10",
+   "text": "Each Party submits within 120 days a register of its covered chip clusters (location, type, quantity, serial numbers, interconnects) and updates it at least every 90 days.",
+   "quotes": [
+    {
+     "quote": "Within 120 days of the Agreement entering into force, Parties submit to the CTB a register of their CCCs. The register must include the location, type, quantity, serial or other unique identifiers where available, and associated interconnects of all AI chips in the CCCs. Each Party provides the CTB with an updated and accurate register no later than every 90 days.",
+     "file": "MIRI agreement.pdf",
+     "page": 26
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A register that makes chip use verifiable.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O11",
+   "text": "Parties give the CTB at least 14 days' notice of any planned AI chip transfer, which the CTB must approve and inspectors may observe; decommissioned chips count as functional until their destruction is certified under CTB oversight.",
+   "quotes": [
+    {
+     "quote": "Parties provide the CTB with advance notice of any planned transfer of AI chips, whether domestic or international, no less than 14 days before the planned transfer. The CTB must approve any transfer before it proceeds. Inspectors are afforded the opportunity to observe the transfer.",
+     "file": "MIRI agreement.pdf",
+     "page": 26
+    },
+    {
+     "quote": "Broken, defective, surplus, or otherwise decommissioned AI chips continue to be treated as functional chips, until the CTB coordinates certification of their destruction.",
+     "file": "MIRI agreement.pdf",
+     "page": 26
+    }
+   ],
+   "verification_named": "inspectors observe transfers; destruction certificates",
+   "verification_quotes": [
+    {
+     "quote": "Inspectors are afforded the opportunity to observe the transfer.",
+     "file": "MIRI agreement.pdf",
+     "page": 26
+    },
+    {
+     "quote": "Destruction or rendering permanently inoperable is conducted under oversight using CTB-approved methods and recorded in a destruction certificate submitted to the CTB [the details will need to be explained in an Annex].",
+     "file": "MIRI agreement.pdf",
+     "page": 26
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A control on transfers and disposal that keeps chips under monitoring.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O12",
+   "text": "The CTB coordinates monitoring of AI chip production facilities and key inputs so that all newly produced AI chips are tracked from fabrication until installed in declared clusters, and production halts at facilities where tracking is not feasible or implemented.",
+   "quotes": [
+    {
+     "quote": "The CTB will coordinate monitoring of AI chip production facilities and key inputs to chip production. This monitoring will ensure that all newly produced AI chips are immediately tracked and monitored until they are installed in declared CCCs and that unmonitored supply chains are not established.",
+     "file": "MIRI agreement.pdf",
+     "page": 29
+    },
+    {
+     "quote": "For facilities where tracking and monitoring is not feasible or implemented, production of AI chips will be halted.",
+     "file": "MIRI agreement.pdf",
+     "page": 29
+    }
+   ],
+   "verification_named": "monitoring of production, sale, transfer and installation, starting with fabrication",
+   "verification_quotes": [
+    {
+     "quote": "Monitoring of newly produced AI chips will include monitoring of production, sale, transfer, and installation. Monitoring of chip production will start with fabrication.",
+     "file": "MIRI agreement.pdf",
+     "page": 29
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "Production monitoring (and halting unmonitored production) keeps new chips inside the monitoring regime; it is not a limit on how many chips are made.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O13",
+   "text": "No Party sells or transfers AI chips or AI chip manufacturing equipment except as authorised and tracked by the CTB; transfers of manufacturing equipment need Executive Council consensus, and transfers to non-Parties are presumed denied.",
+   "quotes": [
+    {
+     "quote": "No Party sells or transfers AI chips or AI chip manufacturing equipment except as authorized and tracked by the CTB.",
+     "file": "MIRI agreement.pdf",
+     "page": 29
+    },
+    {
+     "quote": "Sale or transfer of AI chips and AI chip manufacturing equipment to non-Party States or entities outside a Party State has a presumption of denial.",
+     "file": "MIRI agreement.pdf",
+     "page": 29
+    }
+   ],
+   "verification_named": "CTB tracking of sales and transfers",
+   "verification_quotes": [
+    {
+     "quote": "Sale or transfer of AI chips within or between Parties to the Agreement has a presumption of approval and is tracked by the CTB.",
+     "file": "MIRI agreement.pdf",
+     "page": 29
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A control on transfers, not itself a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O14",
+   "text": "The Executive Council may impose limits on total annual production of AI chips, allowing replacement of ageing chips and modest expansion while preventing stockpiling.",
+   "quotes": [
+    {
+     "quote": "To prevent accumulation of excess chip production capacity that could enable rapid breakout from the Agreement, the Executive Council may impose limits on total annual production of AI chips.",
+     "file": "MIRI agreement.pdf",
+     "page": 30
+    },
+    {
+     "quote": "Such limits aim to allow replacement of aging chips and modest expansion for approved applications while preventing stockpiling that would reduce the time required for a Party to develop ASI after withdrawal.",
+     "file": "MIRI agreement.pdf",
+     "page": 30
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "Chip production cap",
+   "status": "conditional",
+   "phase": "start",
+   "coverage": "all",
+   "why_weight": "Proposed in the treaty text but takes effect only if the Executive Council decides to impose it; would cover all AI chip production.",
+   "status_quote": {
+    "quote": "To prevent accumulation of excess chip production capacity that could enable rapid breakout from the Agreement, the Executive Council may impose limits on total annual production of AI chips.",
+    "file": "MIRI agreement.pdf",
+    "page": 30
+   },
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O15",
+   "text": "Parties accept continuous on-site verification of total chip usage at declared covered chip clusters, by methods the CTB sets, and the CTB may restrict chip bandwidth, FLOP/s or numerical precision to tell inference from training.",
+   "quotes": [
+    {
+     "quote": "Parties accept continuous on-site verification of total chip usage at declared CCCs.",
+     "file": "MIRI agreement.pdf",
+     "page": 31
+    },
+    {
+     "quote": "Restrictions on the bandwidth and latency between different chips, or between chips and their data center network, in order to distinguish permitted inference from prohibited training.",
+     "file": "MIRI agreement.pdf",
+     "page": 32
+    }
+   ],
+   "verification_named": "in-person inspectors, tamper-proof cameras, power/thermal/network measurement, on-chip mechanisms, workload declarations and reruns",
+   "verification_quotes": [
+    {
+     "quote": "These methods may include, but are not limited to: (a) In-person inspectors (b) Tamper-proof cameras (c) Measurements of power, thermal, and networking characteristics (i.e., off-chip monitoring mechanisms)",
+     "file": "MIRI agreement.pdf",
+     "page": 31
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "Chip-use verification makes the training caps checkable; it is not itself a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O16",
+   "text": "Where the CTB judges that verification cannot give sufficient assurance, AI hardware must be powered off and its non-operation continually verified.",
+   "quotes": [
+    {
+     "quote": "In cases where the CTB assesses that current verification methods cannot provide sufficient assurance that the AI hardware is not being used for prohibited activities, AI hardware must be powered off, and its non-operation continually verified by in-person inspectors or other CTB-approved verification mechanisms.",
+     "file": "MIRI agreement.pdf",
+     "page": 31
+    }
+   ],
+   "verification_named": "in-person inspectors or other CTB-approved mechanisms verify non-operation",
+   "verification_quotes": [
+    {
+     "quote": "In cases where the CTB assesses that current verification methods cannot provide sufficient assurance that the AI hardware is not being used for prohibited activities, AI hardware must be powered off, and its non-operation continually verified by in-person inspectors or other CTB-approved verification mechanisms.",
+     "file": "MIRI agreement.pdf",
+     "page": 31
+    }
+   ],
+   "site_rule": "Training pause",
+   "status": "conditional",
+   "phase": "start",
+   "coverage": "part",
+   "why_weight": "Applies only to hardware for which the CTB judges verification insufficient, and only once it so judges.",
+   "status_quote": {
+    "quote": "In cases where the CTB assesses that current verification methods cannot provide sufficient assurance that the AI hardware is not being used for prohibited activities, AI hardware must be powered off, and its non-operation continually verified by in-person inspectors or other CTB-approved verification mechanisms.",
+    "file": "MIRI agreement.pdf",
+    "page": 31
+   },
+   "also_fits": "",
+   "why": "",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O17",
+   "text": "Each Party does not conduct and prohibits within its jurisdiction research that would materially advance toward ASI, such as improvements to training methods that significantly increase capabilities or reduce the compute needed, and distributed training methods that evade monitoring or the thresholds.",
+   "quotes": [
+    {
+     "quote": "Improvements to methods for training general-purpose AI systems that would significantly increase model capabilities toward superintelligent performance or dramatically reduce the computational resources required to develop such systems",
+     "file": "MIRI agreement.pdf",
+     "page": 34
+    },
+    {
+     "quote": "Each Party does not conduct any prohibited research, and prohibits and prevents prohibited research by any entity within its jurisdiction.",
+     "file": "MIRI agreement.pdf",
+     "page": 34
+    }
+   ],
+   "verification_named": "researcher interviews, employment monitoring, embedded auditors, intelligence gathering and whistleblowers",
+   "verification_quotes": [
+    {
+     "quote": "Interviews of researchers who have previously worked in restricted research topics, or are presently working in adjacent areas, conducted by the U.S. and China and coordinated by the Research Controls division.",
+     "file": "MIRI agreement.pdf",
+     "page": 37
+    },
+    {
+     "quote": "Nations verify compliance by way of intelligence gathering, interviews with the researchers, whistleblower programs, and more.",
+     "file": "MIRI agreement.pdf",
+     "page": 6
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A limit on pace through a ban on human-led algorithmic research, which fits none of the rules (Limits on AI improving AI covers using models for research).",
+   "suggested_rule": "Ban on capabilities research"
+  },
+  {
+   "id": "O18",
+   "text": "Each Party prohibits research into advances in fabrication of AI-relevant chips or chip components and into the design of more performant or efficient AI chips.",
+   "quotes": [
+    {
+     "quote": "Advancements in the fabrication of AI-relevant chips or chip components",
+     "file": "MIRI agreement.pdf",
+     "page": 34
+    },
+    {
+     "quote": "Article VIII also bans research into the design of more performant or efficient AI chips, which otherwise become substantially more efficient year over year.",
+     "file": "MIRI agreement.pdf",
+     "page": 36
+    }
+   ],
+   "verification_named": "same research-verification mechanisms as other restricted research",
+   "verification_quotes": [
+    {
+     "quote": "To aid in the international verification of research bans, the Research Controls division will develop and implement verification mechanisms.",
+     "file": "MIRI agreement.pdf",
+     "page": 36
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A limit on pace through a ban on hardware research, which fits none of the rules.",
+   "suggested_rule": "Ban on AI hardware research"
+  },
+  {
+   "id": "O19",
+   "text": "Each Party monitors controlled research in its jurisdiction and makes it available to the CTB's Research Controls division, and Parties must not assist, fund, publish or share prohibited research.",
+   "quotes": [
+    {
+     "quote": "Each Party monitors any controlled research activities within its jurisdiction, and takes measures to ensure that all controlled research is monitored and made available to the Research Controls division for review and monitoring purposes.",
+     "file": "MIRI agreement.pdf",
+     "page": 34
+    },
+    {
+     "quote": "Parties to the Agreement must not assist, encourage, or share prohibited research, including by funding, procuring, hosting, supervising, teaching, publishing, providing controlled tools or chips, or facilitating collaboration.",
+     "file": "MIRI agreement.pdf",
+     "page": 34
+    }
+   ],
+   "verification_named": "review by the Research Controls division",
+   "verification_quotes": [
+    {
+     "quote": "Each Party monitors any controlled research activities within its jurisdiction, and takes measures to ensure that all controlled research is monitored and made available to the Research Controls division for review and monitoring purposes.",
+     "file": "MIRI agreement.pdf",
+     "page": 34
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "Monitoring and a control on sharing that make the research ban checkable and enforceable.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O20",
+   "text": "Each Party creates or empowers a domestic agency that keeps relationships with researchers near restricted areas, imposes deterrent penalties for restricted research (enacting laws as needed) and runs reporting channels for inadvertent discoveries.",
+   "quotes": [
+    {
+     "quote": "Impose penalties to deter domestic researchers and organizations from conducting restricted research. These penalties are proportionate to the severity of the violation and are designed to act as a sufficient deterrent. Each Party enacts or amends legal statutes as necessary to enable the imposition of these penalties.",
+     "file": "MIRI agreement.pdf",
+     "page": 36
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "Domestic enforcement machinery for the research ban.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O21",
+   "text": "Each Party uses national technical means for verification, does not interfere with other Parties' national technical means and does not use deliberate concealment that impedes them.",
+   "quotes": [
+    {
+     "quote": "Each Party undertakes not to interfere with the National Technical Means of verification of other Parties operating in accordance with the above.",
+     "file": "MIRI agreement.pdf",
+     "page": 39
+    },
+    {
+     "quote": "Each Party undertakes not to use deliberate concealment measures which impede verification by national technical means of compliance with the provisions of this Agreement.",
+     "file": "MIRI agreement.pdf",
+     "page": 39
+    }
+   ],
+   "verification_named": "national technical means",
+   "verification_quotes": [
+    {
+     "quote": "For the purpose of providing assurance of compliance with the provisions of this Agreement, each Party uses National Technical Means (NTM) of verification at its disposal in a manner consistent with generally recognized principles of international law.",
+     "file": "MIRI agreement.pdf",
+     "page": 39
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A verification duty, not a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O22",
+   "text": "Parties protect whistleblowers who report violations, prohibit retaliation, void contracts limiting protected disclosures, run reporting channels and offer asylum.",
+   "quotes": [
+    {
+     "quote": "Parties prohibit and prevent retaliation against Covered Whistleblowers and Associated Persons, including but not limited to dismissal, demotion, blacklisting, loss of benefits, harassment, intimidation, threats, civil or criminal actions, visa cancellation, physical violence, imprisonment, restriction of movement, or other adverse measures.",
+     "file": "MIRI agreement.pdf",
+     "page": 39
+    },
+    {
+     "quote": "Parties offer asylum or humanitarian protection to Covered Whistleblowers and their families, provide safe-conduct travel documents, and coordinate secure transit.",
+     "file": "MIRI agreement.pdf",
+     "page": 39
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "Makes violations detectable; not a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O23",
+   "text": "A Party must grant access to a suspected site within 24 hours of an Executive Council call for a challenge inspection (at most 20 per year per Party), with the site surveilled meanwhile.",
+   "quotes": [
+    {
+     "quote": "Access to a suspected site must be granted by the nation in which the site is present within 24 hours of the Executive Council calling for a challenge inspection. During this time, the site may be surveilled, and any people or vehicles leaving the site may be inspected by officials from a Party.",
+     "file": "MIRI agreement.pdf",
+     "page": 40
+    }
+   ],
+   "verification_named": "challenge inspections by jointly approved inspectors",
+   "verification_quotes": [
+    {
+     "quote": "The challenge inspection will be conducted by a team of inspectors who are approved by both the Party being inspected and the Party that requested the inspection.",
+     "file": "MIRI agreement.pdf",
+     "page": 40
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A verification mechanism, not a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O24",
+   "text": "The U.S. and PRC each run independent verification efforts, and the CTB passes them all information it receives or generates without filtering.",
+   "quotes": [
+    {
+     "quote": "The U.S. and PRC each operate an independent verification effort to assess compliance with this Agreement.",
+     "file": "MIRI agreement.pdf",
+     "page": 40
+    },
+    {
+     "quote": "The CTB does not filter or withhold information from the U.S. and PRC.",
+     "file": "MIRI agreement.pdf",
+     "page": 40
+    }
+   ],
+   "verification_named": "U.S. and PRC intelligence-based verification",
+   "verification_quotes": [
+    {
+     "quote": "These verification efforts build upon the pre-existing capabilities of each member’s intelligence community and supplement the work of the Coalition Technical Body.",
+     "file": "MIRI agreement.pdf",
+     "page": 40
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A verification arrangement, not a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O25",
+   "text": "Where there is credible evidence of activity aimed at ASI in violation of the agreement, Parties may take necessary and proportionate Protective Actions (from sanctions up to cyber operations, seizure of chip clusters or military disablement of facilities), and others do not treat them as provocations.",
+   "quotes": [
+    {
+     "quote": "Where there is credible evidence that a State or other actor (whether a Party or a non-Party) is conducting or imminently intends to conduct activities aimed at developing or deploying ASI in violation of Article I, Article IV, Article V, Article VI, Article VII, or Article VIII, a State Party may undertake Protective Actions that are necessary and proportionate to prevent such activities.",
+     "file": "MIRI agreement.pdf",
+     "page": 43
+    },
+    {
+     "quote": "Protective Actions may include measures such as cyber operations to sabotage AI development, interdiction or seizure of covered chip clusters, military actions to disable or destroy AI hardware, and physical disablement of specific facilities or assets directly enabling AI development.",
+     "file": "MIRI agreement.pdf",
+     "page": 43
+    }
+   ],
+   "verification_named": "Executive Council review of each Protective Action",
+   "verification_quotes": [
+    {
+     "quote": "The Executive Council reviews each Protective Action for compliance with this Article.",
+     "file": "MIRI agreement.pdf",
+     "page": 44
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "Enforcement of the limits, not a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O26",
+   "text": "For models created by declared training within the Article IV limits, the CTB may require evaluations and tests, conducted at CTB facilities or monitored clusters, to inform whether thresholds need revising.",
+   "quotes": [
+    {
+     "quote": "For AI models created via declared training or post-training within the limits of Article IV, the CTB may require evaluations and other tests. These tests will inform whether the thresholds set in Article IV, Article V, Article VII, and Article VIII need to be revised.",
+     "file": "MIRI agreement.pdf",
+     "page": 45
+    }
+   ],
+   "verification_named": "evaluations by CTB officials",
+   "verification_quotes": [
+    {
+     "quote": "Evaluations are conducted at CTB facilities or monitored CCCs, by CTB officials.",
+     "file": "MIRI agreement.pdf",
+     "page": 45
+    }
+   ],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "Tests inform threshold revisions rather than gating release; not itself a limit on pace.",
+   "suggested_rule": ""
+  },
+  {
+   "id": "O27",
+   "text": "Each Party does not develop ASI and does not engage in or permit activities that materially advance toward ASI, and only Parties may own or operate AI chips and manufacturing capabilities that could lead to ASI if unsupervised.",
+   "quotes": [
+    {
+     "quote": "Each Party prohibits and prevents all such development within their borders and jurisdictions, and, due to the uncertainty as to when further progress would produce ASI, does not engage in or permit activities that materially advance toward ASI as described in this Agreement.",
+     "file": "MIRI agreement.pdf",
+     "page": 18
+    }
+   ],
+   "verification_named": "none named",
+   "verification_quotes": [],
+   "site_rule": "none",
+   "status": "",
+   "phase": "",
+   "coverage": "",
+   "why_weight": "",
+   "status_quote": {
+    "quote": "",
+    "file": "",
+    "page": 0
+   },
+   "also_fits": "",
+   "why": "A general prohibition made concrete by Articles IV to IX; fits none of the rules on its own.",
+   "suggested_rule": "Ban on ASI development"
+  }
+ ],
+ "classifications": {
+  "physical_compute": {
+   "value": "Kept with restrictions",
+   "quote": "Individuals and organizations can retain ownership of their AI chips and may continue to use them for permitted activities (e.g., inference). But these chips must be housed in facilities that meet monitoring and security requirements.",
+   "file": "MIRI agreement.pdf",
+   "page": 51,
+   "why": "Chips stay in use for inference and small training but are consolidated, registered and monitored; destruction is discussed only as a rejected alternative."
+  },
+  "software_progress": {
+   "value": "Restricted",
+   "quote": "Therefore, the coalition adopts appropriate restrictions on research that contributes to frontier AI development or research that could endanger the verification methods in the agreement.",
+   "file": "MIRI agreement.pdf",
+   "page": 6,
+   "why": "Article VIII bans algorithmic and hardware research, and a technique whitelist limits methods in monitored runs."
+  },
+  "who_it_binds": {
+   "value": "Agreement between states",
+   "quote": "The States concluding this Agreement, hereinafter referred to as the Parties to the Agreement,",
+   "file": "MIRI agreement.pdf",
+   "page": 17,
+   "why": "A treaty led by the U.S. and PRC in which states bind themselves and entities in their jurisdiction."
+  }
+ }
+}

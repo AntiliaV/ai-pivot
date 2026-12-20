@@ -44,7 +44,7 @@ def table_after(text, header_start):
 def site():
     """What the site already says: the pacing rules, and each proposal's rows."""
     text = WEBSITE_TEXT.read_text(encoding="utf-8")
-    rules = table_after(text, "| Rule | What it means | Proposals that impose it |")
+    rules = table_after(text, "| Rule | What it means |")
     filters = table_after(text, "| Proposal | How it handles physical compute |")
     named = table_after(text, "| Proposal | Rules it would impose")
     try:

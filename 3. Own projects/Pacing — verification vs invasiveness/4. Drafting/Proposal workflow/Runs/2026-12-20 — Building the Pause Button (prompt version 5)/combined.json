@@ -89,9 +89,12 @@
   },
   "on_site": true,
   "site_rules": [
-    "Training pause"
+    "Compute cap",
+    "Chip production cap"
   ],
-  "site_also": [],
+  "site_also": [
+    "Release gating"
+  ],
   "site_classifications": {
     "physical_compute": "Kept with restrictions",
     "software_progress": "Not targeted directly",
@@ -102,9 +105,7 @@
     "run-2.json, O6 (Release gating): marked as adopted, and a passage has a word such as \"could\" or \"may\"",
     "run-3.json, O5 (Release gating): marked as adopted, and a passage has a word such as \"could\" or \"may\"",
     "Training pause: found by 1 of 3 runs",
-    "Compute cap: found by 3 of 3 runs, not on the site for this proposal",
-    "Approved training: found by 3 of 3 runs, not on the site for this proposal",
-    "Release gating: found by 3 of 3 runs, not on the site for this proposal",
-    "Chip production cap: found by 3 of 3 runs, not on the site for this proposal"
+    "Training pause: found by 1 of 3 runs, not on the site for this proposal",
+    "Approved training: found by 3 of 3 runs, not on the site for this proposal"
   ]
 }
