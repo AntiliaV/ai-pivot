@@ -1,6 +1,6 @@
-# Scoring prompts, version 1 (19 December 2026)
+# Scoring prompts, version 2 (20 December 2026)
 
-*The two prompts the model is given in a scoring round. The procedure is in `Scoring method.md`, draft revision, section 4. A round uses them unchanged; `scoring.py new-round` copies this file into the round's folder as the record. Changing either prompt makes a new version, and every mechanism is then scored again. Model: Claude Opus 5.5 (`claude-opus-5-5`). Words in {curly brackets} are filled in for each run.*
+*The two prompts the model is given in a scoring round. The procedure is in `Scoring method.md`, draft revision, section 4. A round uses them unchanged; `scoring.py new-round` copies this file into the round's folder as the record. Changing either prompt makes a new version, and every mechanism is then scored again. Model: Claude Opus 5.5 (`claude-opus-5-5`). Words in {curly brackets} are filled in for each run. Version 2 adds one rule to each prompt: the mechanism is assessed alone, without what the mechanisms it is paired with do or ask. In the first round the runs had counted the inspections that proposals pair with the ledger as part of the ledger.*
 
 ## A. Evidence sheet (one run per mechanism; it gives no scores)
 
@@ -18,13 +18,19 @@ For each criterion, find every passage in the mechanism's page and in its source
 2. Give the file name exactly as it is in the folder, and the page or section.
 3. Assign it to one criterion. If it bears on two, list it twice.
 
+Keep to this mechanism alone. Sources often describe it as one part of a wider regime. What belongs to it is what the introduction of its page describes. The other mechanisms assessed on the site are:
+
+{the other mechanisms, each with its one-line description}
+
+A passage about one of those, or about a treaty body or a regime as a whole, is not evidence for this mechanism, even where the source pairs the two. Where one passage is about this mechanism and also about another, keep it and add "also_about" with the other mechanism's name.
+
 If nothing in the sources bears on a criterion, leave that criterion without passages. Do not fill a gap from general knowledge.
 
 Return only this, as JSON:
 
 ```json
 {"mechanism": "{mechanism id}", "name": "{mechanism name}", "passages": [
-  {"id": "P1", "criterion": "{criterion id}", "quote": "...", "file": "...", "where": "p. 12"}
+  {"id": "P1", "criterion": "{criterion id}", "quote": "...", "file": "...", "where": "p. 12", "also_about": "{another mechanism's name, only where it applies}"}
 ]}
 ```
 
@@ -48,7 +54,7 @@ Rules of use:
 
 The mechanism: {mechanism name}.
 
-The passages (each has an identifier, the criterion it was filed under, and its source):
+The passages (each has an identifier, the criterion it was filed under, and its source; some are marked as also about another mechanism):
 
 {the passages of the frozen evidence sheet}
 
@@ -59,6 +65,7 @@ For each criterion:
 3. Give one sentence of justification that a reader can check against those passages.
 4. If the passages do not allow a choice between levels, do not guess: answer with no level, and say in a sentence what is missing.
 5. For "Verifiability and enforceability", name the failure scenario you scored.
+6. Score this mechanism alone. Where a passage is marked as also about another mechanism, do not count what that other mechanism does, asks of anyone or costs.
 
 Return only this, as JSON:
 
