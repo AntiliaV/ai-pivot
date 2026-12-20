@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-20 — Proposal workflow, version 1, built and tried on the MIRI agreement
+
+Why: Ernest's point of 11 Dec that scope is best handled by an AI workflow able to read a new proposal. What: `4. Drafting/Proposal workflow/` in the pacing project (prompt, `proposals.py`, first run), agreed with Antilia. Three separate Opus runs list a proposal's obligations, the verification it names, the site's pacing rules it imposes and three filter values; the script confirms every passage in the source and sets the runs side by side for one human check. First run: every passage found; the filters match the site; the pacing rules differ on one (Training pause, not Compute cap). The site is unchanged.
+
 ### 2026-12-19 — Full names by default; "How we score" moves to the mechanism pages
 
 Antilia set the default wording to "pacing rule", "verification mechanism" and "verification objective", the short forms being kept only where the context makes them obvious. Applied to headings, labels, the first mention in each block of text and the glossary's entries; her executive summary is untouched. "How we score" left the main page, which shows no scores, for each mechanism's page; its references to tables no longer on the main page were cut. The filters now show how many items each option would leave and grey out those that would leave none. Touched: site code and data; `Website text.md`; guide 5.1, 5.11 and 6.13.

@@ -1,0 +1,70 @@
+You are one of several readers working separately. You cannot see the others' answers.
+
+Read one proposal for pacing frontier AI development and record what it would require. Use only the source files named below. Do not use anything else you know about the proposal or its authors, and do not look anything up.
+
+The proposal is: MIRI agreement. Its source files, as text with a marker at the start of each page, are:
+
+- /home/claude/proposal-text/MIRI agreement.pdf.txt (the file is named "MIRI agreement.pdf" in your answer)
+
+Read every page of every file. Then do four steps.
+
+**Step 1. The obligations.** List each obligation the proposal would place on states, companies or other actors in order to slow, limit or stop frontier AI development, or to make such a limit checkable or enforceable. One entry per obligation. For each, give:
+
+- "text": the obligation in one plain sentence, keeping the proposal's own numbers and thresholds.
+- "quotes": one to three passages that state it. Copy each word for word, one to three sentences. Do not paraphrase, shorten with "..." or join two passages. Give the file name exactly as above and the page number from the marker.
+
+Leave out background and motivation, how an institution is governed (voting, funding, withdrawal, amendment), and options the proposal mentions without adopting.
+
+**Step 2. The verification the proposal names.** For each obligation, record how the proposal itself says compliance would be checked: "verification_named", in one plain phrase, with one or two word-for-word passages in "verification_quotes". Record only what the proposal states for that obligation. If it names no check, write "none named" and give no passage. Do not supply a check that would be sensible.
+
+**Step 3. The site's pacing rules.** The site sorts obligations that limit pace into these pacing rules:
+
+- Compute cap: A limit on the computing power that may be used for frontier training or AI research, as a share or as an amount.
+- Training pause: No frontier training runs above a threshold, for a set period or until conditions are met.
+- Approved training: Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques.
+- Release gating: A new model may not be released, or used, until it has passed agreed tests or a waiting period.
+- Limits on AI improving AI: Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research.
+- Price-based measures: A tax on research compute or on model use, instead of a quantity limit.
+
+For each obligation, give "site_rule": the name of the pacing rule it is an instance of. Give "none" in two cases, and say which in "why", in one line:
+
+- the obligation is not itself a limit on pace, but makes a limit checkable or enforceable (a register, a duty to report, a control on transfers);
+- the obligation is a limit on pace that fits none of the rules. Then also suggest a short name for it in "suggested_rule".
+
+Where an obligation fits two pacing rules, give the closer one in "site_rule" and the other in "also_fits".
+
+**Step 4. Three classifications.** For each, choose exactly one value and give one word-for-word passage that supports it.
+
+- "physical_compute", how the proposal handles the chips able to train frontier models:
+  - "Kept unconditionally": the chips stay in use, and the proposal puts no register, monitoring or limit on them.
+  - "Kept with restrictions": the chips stay in use, but the proposal registers, tracks, gathers, monitors or limits how they are used or connected.
+  - "Removed": in the proposal's end state the chips are destroyed, or replaced by chips that cannot train.
+- "software_progress", how the proposal handles progress in algorithms and research:
+  - "Restricted": the proposal places a rule directly on research or on software progress, such as a limit on training techniques or on using AI models to improve AI.
+  - "Not targeted directly": the proposal limits computing power, training runs or releases only.
+- "who_it_binds":
+  - "One company's commitment": a company binds itself.
+  - "National law": one state's law binds the actors under its jurisdiction.
+  - "Agreement between states": states bind themselves and each other.
+
+If the source files do not settle a classification, choose the closest value and say so in "why".
+
+Return only this, as JSON:
+
+```json
+{"proposal": "MIRI agreement",
+ "obligations": [
+  {"id": "O1", "text": "...",
+   "quotes": [{"quote": "...", "file": "...", "page": 12}],
+   "verification_named": "...",
+   "verification_quotes": [{"quote": "...", "file": "...", "page": 14}],
+   "site_rule": "...", "also_fits": "", "why": "", "suggested_rule": ""}
+ ],
+ "classifications": {
+  "physical_compute": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""},
+  "software_progress": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""},
+  "who_it_binds": {"value": "...", "quote": "...", "file": "...", "page": 3, "why": ""}
+ }}
+```
+
+The JSON must be valid: straight double quotes around every name and text, a backslash before any double quote inside a passage, and no comma after the last item of a list.

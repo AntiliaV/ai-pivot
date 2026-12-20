@@ -45,6 +45,7 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
   5. The objectives draft (`4. Drafting/Verification objectives by rule (draft for review).md`), in particular its lists for release gating and for limits on AI improving AI, which rest least on the tool pages, and the conditions in brackets.
   6. Whether to add one tool for hidden capacity next ("detecting undeclared sites": satellite and power monitoring, intelligence, whistleblowers), and score it first under the revised scoring method.
   7. With Charles too: the scoring package (see "Scoring" below), which needs a call.
+  8. The three differences the proposal workflow found on the MIRI agreement (see "Proposal workflow" below), the first of which is about how the site words Compute cap and Training pause.
 
 **New site architecture (Antilia, 18 Dec; `Decisions.md`; rules in section 5 of the design guide).** Stage 1 is built: vocabulary ("verification mechanism" everywhere), section 01 with search, filters and proposals to tick, section 02 with the ranked table and the mechanism explorer, contents list with subsections, stronger underline for defined terms.
 
@@ -79,7 +80,10 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 
 **Proposals to consider adding** (from Koopmanschap & Barten's list of eight, two of which the site covers): Miotti et al. (2025), *A Narrow Path*; Aguirre (2025), *Keep the Future Human*. `if-time`
 
-**Later (Ernest, 11 Dec): an AI workflow that ingests a proposal, lists its rules or strategies, and records whether it names verification mechanisms or leaves them unsaid.** For both the verification work and the megapaper. `core (provisional)`: Ernest asked for the MVP first.
+**Proposal workflow (asked for by Ernest on 11 Dec; version 1 built and tried on 20 Dec, `Decisions.md`).** An AI workflow that reads a proposal, lists its obligations and the verification it names, and files them under the site's pacing rules and three filter values, with every passage checked against the source. It lives in `3. Own projects/Pacing — verification vs invasiveness/4. Drafting/Proposal workflow/`. For both the verification work and the megapaper. `core (provisional)`. Open:
+- **The one human check of the first run** (MIRI agreement): read `Runs/2026-12-20 — MIRI agreement/Combined (to check).md`. The site is unchanged until then.
+- **Three differences between the runs and the site to settle** (same folder, `Notes on this run.md`): the ban on training above 10²⁴ FLOP (Training pause in all three runs, Compute cap on the site); the check on training techniques (inspectors, page 23; "?" on the site); limits on pace that fit none of the six pacing rules (ban on developing superintelligence, ban on capabilities research, possible cap on chip production).
+- **Next:** a rule for which obligations go in the site's table; a trial on a proposal not yet on the site; then the proposal's paragraph, its row of strategic differences and its place on the chart, which version 1 does not produce.
 
 - Research plan readings still open (section 3, verification, monitoring and enforcement): Wasil et al. (2024) in full (the executive summary is read), and optionally Ansari (2026), which is one of the sources in the scoring comparison. `if-time`
 
