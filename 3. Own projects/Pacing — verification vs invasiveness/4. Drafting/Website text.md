@@ -156,6 +156,7 @@ A proposal is a bundle of rules, and each rule sets its own verification task. F
 | Approved training | Training above a threshold needs prior approval and may be subject to conditions, such as inspectors present or limits on techniques. | MIRI agreement |
 | Release gating | A new model may not be released, or used, until it has passed agreed tests or a waiting period. | AI 2040: Plan A; Hardwired Pause; We Must Pace the Frontier |
 | Limits on AI improving AI | Restrictions on using frontier models for AI research, such as a waiting period before a new model may be used to build the next, or a cap on AI's share of research. | We Must Pace the Frontier |
+| Chip production cap | A limit on how many chips able to train frontier models may be made, as a yearly amount, a rate of growth or a halt. Verification must count what the factories make. | — |
 | Price-based measures | A tax on research compute or on model use, instead of a quantity limit. | — |
 
 Two rows stand out. Release gating rests on a single mechanism, so that mechanism's failure scenarios are the rule's. Limits on AI improving AI have no mechanism here that establishes any part of them: the proposals that impose them rely on evaluators' access inside companies.
@@ -233,6 +234,16 @@ Verifying a pacing rule means establishing several separate things, called verif
 | What the developer uses the model for during the period | Declared activity | — | — | Needs access inside the developer; the proposals rely on embedded evaluators, outside these mechanisms |
 | That AI's share of research compute stays under a cap (for that variant of the rule) | Compliance | — | Cloud workload metering | Labs' own data centres; telling research from other use |
 | That exceptions for safety and security work are not used as cover | Completeness at declared sites | — | — | Needs access inside the developer |
+
+#### Chip production cap
+
+| Objective | Kind | Established by | Supported by | What stays open |
+|----|----|----|----|----|
+| Which factories can make the chips covered | Inventory | — | Chip production ledger (the makers that register chips are known) | Factories that never report |
+| How many chips each declared factory makes | Declared activity | Chip production ledger (if every new chip is registered when it is made) | — | The ledger records what makers report |
+| That the chips made are of a kind the rule allows | Compliance | — | Physical chip inspection (tests samples at the sites it visits) | Whether a chip sold as unable to train can be made to train |
+| That a declared factory makes nothing beyond what it reports | Completeness at declared sites | — | — | Needs access to the factory; the proposals name wafer reconciliation and factory audits, outside these mechanisms |
+| That no chips are made at undeclared factories | Completeness elsewhere | — | Physical chip inspection (a chip found without a ledger entry shows production outside the count) | Undeclared factories; the proposals name a census of chipmaking machines and intelligence, outside these mechanisms |
 
 #### Price-based measures
 
