@@ -65,7 +65,7 @@ The second essay turns these steps into five principles for legislation aimed at
 | Proposal | How it handles physical compute | How it handles software progress | Who it binds |
 |----|----|----|----|
 | MIRI agreement | Kept with restrictions | Restricted | Agreement between states |
-| AI 2040: Plan A | Kept with restrictions | Not targeted directly | Agreement between states |
+| AI 2040: Plan A | Kept with restrictions | Restricted | Agreement between states |
 | Building the Pause Button | Kept with restrictions | Not targeted directly | Agreement between states |
 | Hardwired Pause | Removed | Not targeted directly | Agreement between states |
 | We Must Pace the Frontier | Kept unconditionally | Restricted | National law |
@@ -516,7 +516,7 @@ The proposals share the aim of buying time, and differ in four choices.
 | Proposal | What continues while society buys time | Trust in safety evidence | How to handle software progress | Keep or remove the physical capacity to accelerate |
 |-----------|-----------|-----------|-----------|-----------|
 | MIRI agreement | Existing models keep running; training above the thresholds stops | Low: development stops until it can be shown to be safe | Restricted directly: the treaty body limits which training techniques may be used | Kept, but locked down: chips registered, gathered in monitored sites, their links restricted |
-| AI 2040: Plan A | Existing models keep serving, from data centres converted to run them only | Relied on for releases: verified evaluations gate every new model | Not targeted directly | Kept, but converted: large data centres run existing models only; every chip tracked |
+| AI 2040: Plan A | Existing models keep serving, from data centres converted to run them only | Relied on for releases: verified evaluations gate every new model | Restricted: training practices agreed to be unsafe are banned everywhere, and algorithmic progress is limited | Kept, but converted: large data centres run existing models only; every chip tracked |
 | Building the Pause Button | Everything below the computing-power threshold | Low as a trigger: tests miss failures nobody anticipated, so they only adjust the threshold | Not targeted directly | Kept, but controlled: hardware limits on how chips connect, chips tracked, violators cut off |
 | Hardwired Pause | Approved models, run by licensed operators separate from AI companies | Relied on for what may run: only models that pass evaluation are served | Not targeted; treated as the clock on the pause, since hidden chips gain value as algorithms improve | Removed over time: training chips counted until verified destruction; operators move to chips that cannot train |
 | We Must Pace the Frontier | Most of it: development continues at a pace safety work can match | High: capability thresholds and testing decide what may proceed | Capability-based rules rather than input caps; a waiting period before a new model improves the next | Kept; export controls keep it out of rivals' hands |
