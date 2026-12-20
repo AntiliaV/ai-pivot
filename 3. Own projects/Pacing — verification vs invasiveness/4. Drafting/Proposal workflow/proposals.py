@@ -4,11 +4,11 @@
 The model's prompt is in "Prompts.md". This script does what needs no judgement:
 
   python3 proposals.py new-run "MIRI agreement" TEXTDIR "MIRI agreement.pdf"
-        make Runs/<today> — MIRI agreement/ with the prompt as given, and write the source
+        make Runs/<today> — MIRI agreement (prompt version N)/ with the prompt as given, and write the source
         files as text with page markers into TEXTDIR (any folder outside the project)
   python3 proposals.py check-quotes RUN.json
         confirm every passage of one run is in its source file, word for word
-  python3 proposals.py combine "Runs/<today> — MIRI agreement"
+  python3 proposals.py combine "Runs/<today> — MIRI agreement (prompt version N)"
         check every run's passages, put the runs side by side, and, for a proposal already on
         the site, set them against what the site says; writes combined.json and
         "Combined (to check).md" for the one human check
@@ -75,17 +75,21 @@ def squash(text):
 
 
 def new_run(proposal, text_dir, files):
-    folder = HERE / "Runs" / ("%s \u2014 %s" % (datetime.date.today().isoformat(), proposal))
+    full = (HERE / "Prompts.md").read_text(encoding="utf-8")
+    version = int(re.search(r"version (\d+)", full.splitlines()[0]).group(1))
+    # The folder's name: no colon, which Finder cannot show; the prompt version, so that a rerun gets its own folder.
+    folder = HERE / "Runs" / ("%s \u2014 %s (prompt version %d)" % (datetime.date.today().isoformat(), proposal.replace(":", ""), version))
     if folder.exists():
         sys.exit("%s already exists; a run is never overwritten." % folder)
     (folder / "runs").mkdir(parents=True)
     text_dir = Path(text_dir).resolve()
     text_dir.mkdir(parents=True, exist_ok=True)
-    listed = []
+    listed, words = [], 0
     for name in files:
         body = "\n".join((MARKER % (i + 1, name)) + "\n" + page for i, page in enumerate(pages(name)) if page.strip())
         target = text_dir / (name + ".txt")
         target.write_text(body, encoding="utf-8")
+        words += len(body.split())
         listed.append("- %s (the file is named \"%s\" in your answer)" % (target, name))
     prompt = (HERE / "Prompts.md").read_text(encoding="utf-8")
     prompt = prompt[prompt.index("You are one of several readers"):]
@@ -95,9 +99,9 @@ def new_run(proposal, text_dir, files):
         prompt = prompt.replace(key, value)
     (folder / "Prompt as given.md").write_text(prompt, encoding="utf-8")
     (folder / "Prompts as used.md").write_text((HERE / "Prompts.md").read_text(encoding="utf-8"), encoding="utf-8")
-    (folder / "run.json").write_text(json.dumps({"proposal": proposal, "files": files, "model": MODEL, "runs": RUNS,
+    (folder / "run.json").write_text(json.dumps({"proposal": proposal, "files": files, "model": MODEL, "runs": RUNS, "prompt_version": version,
                                                  "date": datetime.date.today().isoformat()}, indent=2, ensure_ascii=False), encoding="utf-8")
-    print("Made %s.\nNext: give \"Prompt as given.md\" to %d separate runs of %s, save each answer as runs/run-N.json, then run combine." % (folder, RUNS, MODEL))
+    print("Made %s (%s words of source).\nNext: give \"Prompt as given.md\" to %d separate runs of %s, save each answer as runs/run-N.json, then run combine." % (folder, words, RUNS, MODEL))
 
 
 def passages(run):

@@ -1,0 +1,66 @@
+{
+  "proposal": "We Must Pace the Frontier",
+  "model": "claude-opus-5-5",
+  "runs": 3,
+  "passages": [
+    {
+      "run": "run-1.json",
+      "found": 38,
+      "total": 39
+    },
+    {
+      "run": "run-2.json",
+      "found": 40,
+      "total": 40
+    },
+    {
+      "run": "run-3.json",
+      "found": 38,
+      "total": 39
+    }
+  ],
+  "rules": {
+    "Compute cap": 0,
+    "Training pause": 3,
+    "Approved training": 3,
+    "Release gating": 3,
+    "Limits on AI improving AI": 3,
+    "Price-based measures": 0
+  },
+  "classifications": {
+    "physical_compute": [
+      "Kept with restrictions",
+      "Kept with restrictions",
+      "Kept with restrictions"
+    ],
+    "software_progress": [
+      "Restricted",
+      "Restricted",
+      "Restricted"
+    ],
+    "who_it_binds": [
+      "National law",
+      "National law",
+      "National law"
+    ]
+  },
+  "on_site": true,
+  "site_rules": [
+    "Compute cap",
+    "Release gating",
+    "Limits on AI improving AI"
+  ],
+  "site_classifications": {
+    "physical_compute": "Kept unconditionally",
+    "software_progress": "Restricted",
+    "who_it_binds": "National law"
+  },
+  "flags": [
+    "run-1.json: passage not found. O5: not in Dario Amodei — We Must Pace the Frontier.pdf: For example, one possible scheme might be a series of “checkpoints”: i...",
+    "run-3.json: passage not found. O10 (verification): not in Dario Amodei — We Must Pace the Frontier.pdf: For example, one possible scheme might be a series of “checkpoints”: i...",
+    "Training pause: found by 3 of 3 runs, not on the site for this proposal",
+    "Approved training: found by 3 of 3 runs, not on the site for this proposal",
+    "Compute cap: on the site for this proposal, found by no run",
+    "How it handles physical compute: the site says \"Kept unconditionally\", 3 of 3 runs say otherwise"
+  ]
+}

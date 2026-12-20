@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-20 — Compute cap and Training pause reworded; workflow rerun on the five proposals
+
+Antilia approved new wording for the two pacing rules, by what has to be verified: under a Compute cap training below the limit continues and the amount used is measured; under a Training pause there is no frontier training and it must be shown that chips are not training. Why: the first run showed the old wording did not separate a ban above a threshold. Rerun (prompt version 2, 15 runs): the MIRI agreement now matches the site; Building the Pause Button moves to Compute cap in the runs; the runs find more pacing rules per proposal than the site. The site's mapping of proposals to pacing rules is unchanged.
+
 ### 2026-12-20 — Everything AI-based for now; human checks start once the architecture is settled
 
 Antilia's decision. Why: the project's architecture (site, scoring, proposal workflow) is still moving, and her time is the scarce resource. What it touches: the one human check of a scoring round and of the first proposal run are postponed (`Backlog.md`); differences between model runs and the site are settled by kind (a fact by the passage in the source, a definition by rewording and rerunning, a gap by a running list). First use: the site's "?" for the MIRI agreement's limit on training techniques was replaced from the passage on page 23.

@@ -84,9 +84,15 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 - **The one human check of the first run** (MIRI agreement): postponed until the project's architecture is settled (20 Dec, `Decisions.md`). File to read then: `Runs/2026-12-20 — MIRI agreement/Combined (to check).md`.
 - **The three differences found on the MIRI agreement** (same folder, `Notes on this run.md`), each handled by its kind:
   - A fact in the source: the check on training techniques. Corrected on the site on 20 Dec (the "?" became inspectors checking the training code against a list of approved techniques; page 23).
-  - A definition: the ban on training above 10²⁴ FLOP (Training pause in all three runs, Compute cap on the site). Claude drafted new wording for Compute cap and Training pause on 20 Dec; **waiting for Antilia's approval**, then the workflow is rerun on all five proposals.
+  - A definition: the ban on training above 10²⁴ FLOP. Compute cap and Training pause were reworded on the site on 20 Dec (approved by Antilia), and the workflow was rerun on all five proposals with prompt version 2. Under the new wording all three runs file the MIRI agreement's ban under Compute cap, as the site does.
   - A gap in the six pacing rules: ban on developing superintelligence, ban on capabilities research, possible cap on chip production. Kept as a running list across proposals; a pacing rule is added when one recurs.
-- **Next:** a rule for which obligations go in the site's table; a trial on a proposal not yet on the site; then the proposal's paragraph, its row of strategic differences and its place on the chart, which version 1 does not produce.
+- **Rerun on the five proposals (20 Dec, prompt version 2): results in `Runs/Summary of the runs of 2026-12-20 (prompt version 2).md`.** The site's mapping is unchanged. To decide, in this order:
+  - **Scope:** the runs find more pacing rules per proposal than the site shows (nine proposal–rule pairs found by all three runs are not on the site; two on the site were found by no run: Training pause for Building the Pause Button, Compute cap for We Must Pace the Frontier). Does the site show a proposal's main limits only, or every pacing rule it contains? Claude's suggestion: the prompt marks each obligation as main or secondary, and the site's tables use the main ones.
+  - **What counts as the proposal:** an author's own practice (We Must Pace the Frontier) and options a text only mentions.
+  - **A seventh pacing rule?** A cap or halt on chip production recurs in four of the five proposals.
+  - **Two filter values** differ from the site: AI 2040: Plan A on software progress, We Must Pace the Frontier on physical compute.
+  - **For prompt version 3:** a working folder per run (the runs shared one temporary folder, and two runs of Hardwired Pause were not fully separate); passages that run across a page break.
+- **Later:** a proposal as one data file that the workflow writes and the site reads; a challenge run; a trial on a proposal not yet on the site; the proposal's paragraph, its row of strategic differences and its place on the chart; matching the verification a proposal names to the site's mechanisms.
 
 - Research plan readings still open (section 3, verification, monitoring and enforcement): Wasil et al. (2024) in full (the executive summary is read), and optionally Ansari (2026), which is one of the sources in the scoring comparison. `if-time`
 

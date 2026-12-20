@@ -1,6 +1,6 @@
-# Proposal reading prompt, version 1 (20 December 2026)
+# Proposal reading prompt, version 2 (20 December 2026)
 
-*The prompt the model is given to read a pacing proposal and record what the site needs from it. The steps around it are in `proposals.py`, in this folder. A run uses the prompt unchanged; `proposals.py new-run` fills in the words in {curly brackets} and keeps the filled prompt in the run's folder as the record. Changing the prompt makes a new version. Model: Claude Opus 5.5 (`claude-opus-5-5`), three separate runs per proposal, followed by one human check. The pacing rules and their meanings are copied from `Website text.md`. The one-line meanings of the values in step 4 were written for this prompt; they are not on the site.*
+*The prompt the model is given to read a pacing proposal and record what the site needs from it. The steps around it are in `proposals.py`, in this folder. A run uses the prompt unchanged; `proposals.py new-run` fills in the words in {curly brackets} and keeps the filled prompt in the run's folder as the record. Changing the prompt makes a new version. Model: Claude Opus 5.5 (`claude-opus-5-5`), three separate runs per proposal, followed by one human check. The pacing rules and their meanings are copied from `Website text.md`. The one-line meanings of the values in step 4 were written for this prompt; they are not on the site. Version 2 adds one rule to step 3, for a ban on training above a threshold of computing power: in the first run (version 1, MIRI agreement) the three runs filed that ban under Training pause where the site had Compute cap, and the meanings of the two pacing rules were reworded on the site the same day.*
 
 ## Reading run (three separate runs per proposal)
 
@@ -33,6 +33,8 @@ For each obligation, give "site_rule": the name of the pacing rule it is an inst
 - the obligation is a limit on pace that fits none of the rules. Then also suggest a short name for it in "suggested_rule".
 
 Where an obligation fits two pacing rules, give the closer one in "site_rule" and the other in "also_fits".
+
+A ban on training runs above a threshold of computing power is a Compute cap when training below the threshold continues on the same chips, and a Training pause when the chips covered may not train at all.
 
 **Step 4. Three classifications.** For each, choose exactly one value and give one word-for-word passage that supports it.
 
