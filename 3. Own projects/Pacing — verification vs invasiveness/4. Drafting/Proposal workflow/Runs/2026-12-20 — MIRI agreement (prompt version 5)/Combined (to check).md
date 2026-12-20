@@ -19,14 +19,15 @@ Kind of text, as each run gave it: agreement or treaty text; agreement or treaty
 - run-3.json, O2 (Approved training): marked as adopted, and a passage has a word such as "could" or "may"
 - Chip production cap: raised as an option in 1 of 3 runs, and found as a rule in 3
 - Approved training: found by every run, marked as a main limit by 2 of 3
+- Training pause: found by 3 of 3 runs, not on the site for this proposal
 
 ## The site's pacing rules
 
 | Pacing rule | Found by | Main limit in | On the site for this proposal |
 |----|----|----|----|
 | Compute cap | 3 of 3 runs | 3 of 3 runs | main limit |
-| Training pause | 3 of 3 runs | 0 of 3 runs | also contains |
-| Approved training | 3 of 3 runs | 2 of 3 runs | also contains |
+| Training pause | 3 of 3 runs | 0 of 3 runs | no |
+| Approved training | 3 of 3 runs | 2 of 3 runs | main limit |
 | Release gating | 0 of 3 runs | 0 of 3 runs | no |
 | Limits on AI improving AI | 0 of 3 runs | 0 of 3 runs | no |
 | Chip production cap | 3 of 3 runs | 0 of 3 runs | also contains |

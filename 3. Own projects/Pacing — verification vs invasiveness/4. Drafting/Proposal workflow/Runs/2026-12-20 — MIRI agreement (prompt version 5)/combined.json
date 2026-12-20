@@ -89,11 +89,10 @@
   },
   "on_site": true,
   "site_rules": [
-    "Compute cap"
+    "Compute cap",
+    "Approved training"
   ],
   "site_also": [
-    "Training pause",
-    "Approved training",
     "Chip production cap"
   ],
   "site_classifications": {
@@ -108,6 +107,7 @@
     "run-2.json, O5 (Approved training): marked as adopted, and a passage has a word such as \"could\" or \"may\"",
     "run-3.json, O2 (Approved training): marked as adopted, and a passage has a word such as \"could\" or \"may\"",
     "Chip production cap: raised as an option in 1 of 3 runs, and found as a rule in 3",
-    "Approved training: found by every run, marked as a main limit by 2 of 3"
+    "Approved training: found by every run, marked as a main limit by 2 of 3",
+    "Training pause: found by 3 of 3 runs, not on the site for this proposal"
   ]
 }
