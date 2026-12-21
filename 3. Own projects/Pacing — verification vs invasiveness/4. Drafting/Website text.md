@@ -16,7 +16,7 @@ This site develops one part of the research agenda in [*Pacing the Frontier*](ht
 
 [Figure: From pacing proposal to verification package]
 
-[Chain: Pacing proposal → imposes → Pacing rules → each requires → Verification objectives → are checked by → Verification mechanisms → are combined into → Verification package]
+[Chain: Pacing proposal → imposes → Pacing rules → each requires → Verification objectives → are checked by → Verification mechanisms → are combined into → Verification package | Strategic considerations & tradeoffs: last 2]
 
 ## 2. Methodology
 
