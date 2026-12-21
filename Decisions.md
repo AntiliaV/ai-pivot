@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-21 — Main page: numbered "Introduction" and new "Methodology"; the package page loses its introduction
+
+Antilia's decision and her text. The introduction is split into 01 Introduction (three paragraphs) and 02 Methodology (four subsections following the chain proposal → rules → objectives → mechanisms → package); the other sections become 03 to 06. Why: the key terms were explained on the package page, after the reader needed them. Touched: `Website text.md`, the site's data, page and validator, guide section 5. Not yet in: the paragraphs on how the objectives are derived and two drawings (proposed in chat, awaiting her).
+
 ### 2026-12-20 — Prompt version 6 in force and frozen; the site's mapping refilled from it
 
 Antilia's decisions. Version 6 clarifies the coverage question (which actors a limit covers, not which training runs fall above a threshold) and when a ban above a threshold is a Compute cap. Why: under version 5 two entries turned on one run of three. Tested on the MIRI agreement and Hardwired Pause, then run on all five (15 runs); the three runs agree on 34 of 35 pairs. The prompt is now frozen: an entry found by one or two runs is reported, not chased with a new prompt. She also chose to keep "from the start" in the rule for a main limit, so AI 2040: Plan A shows one main limit (the pause). What changed on the site: `Proposal workflow/Runs/Summary of the runs of 2026-12-20 (prompt version 6).md`.

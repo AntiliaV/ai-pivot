@@ -6,17 +6,49 @@
 
 Verifying agreements to pace AI
 
-## Introduction
+## 1. Introduction
 
 An agreement to pace frontier AI development asks its participants to accept limits while their competitors could benefit from pressing ahead. Before accepting those limits, a government or company needs grounds for believing that others will respect them too. Verification supplies those grounds: evidence that the agreed pacing rules are being followed, and a way to investigate suspected violations. What can be verified therefore helps determine which agreements are possible in the first place.
 
 The difficulty is that the information needed to demonstrate compliance can itself be sensitive. A government may want evidence about a rival’s computing capacity without giving that rival access to its own facilities. A company may accept independent scrutiny while seeking to protect its research and security arrangements. An agreement must provide enough visibility to make restraint credible on terms that participants have reason to accept and maintain.
 
-We examine this problem by connecting pacing proposals to the practical requirements of checking them. Each proposal imposes pacing rules. Each rule requires particular things to be established, i.e. verification objectives. Verification mechanisms can establish some objectives, provide supporting evidence for others, and leave others open. Bringing mechanisms together into a verification package makes it possible to examine these contributions alongside the access and government effort they require.
+This site develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how tradeoffs between verification and invasiveness affect the prospects for pacing AI development. This site's central question is practical: for the pacing proposals (and rules) under consideration, what could a verification package establish, what would remain unverified, and what would gaining more assurance ask of relevant parties? Pacing proposals provide starting points for the discussion; the mechanism assessments and package builder allow these questions to be explored more in depth.
 
-This site's central question is therefore practical: for the pacing rules under consideration, what could a verification package establish, what would remain unverified, and what would gaining more assurance ask of the parties? The proposals provide starting points; the mechanism assessments and package builder allow those questions to be explored rule by rule.
+## 2. Methodology
 
-This site develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how verification requirements and the responses they induce affect the prospects for coordinated restraint.
+We examine this problem by connecting pacing proposals to the practical requirements of checking them.
+
+### Pacing proposal → pacing rules
+
+The goal of a **pacing proposal** is to impose multiple **pacing rules**:
+
+[Diagram: Pacing proposal → Pacing rule 1; Pacing rule 2; etc.]
+
+An example of a pacing rule would be a cap on computing power.
+
+### Pacing rules → verification objectives
+
+Verifying that a pacing rule is adequately followed requires particular things to be established, which we call “**verification objectives**”, following the literature on nuclear arms verification ([Bonin et al. 2020](https://www.osti.gov/servlets/purl/1798426)).
+
+[Diagram: Pacing rule → Verification objective 1; Verification objective 2; etc.]
+
+For example, verification objectives for a cap on computing power would include verifying how much computing power each actor holds and verifying that no chips are used outside the count.
+
+### Verification objectives → verification mechanisms
+
+A **verification mechanism** is a way of checking that a verification objective is being achieved (which helps establishing that a pacing rule is being followed).
+
+For example, verifying how much computing power each actor holds can be done using a register of chips. A verification mechanism might fail to fully achieve a verification objective on its own, but can help support the objective nonetheless.
+
+### Verification mechanisms → verification package
+
+Within this project, a pacing rule counts as verified only as far as its objectives are established, which a single verification mechanism will often fail to do. For this reason, authors in the verification literature often recommend adopting by bringing multiple mechanisms together into a layered verification package ([Baker at al., 2025](https://arxiv.org/abs/2507.15916)).
+
+Each verification mechanism adopted in a package helps verify compliance, while together they give more assurance that verification objectives are being achieved, possibly even providing redundancy. A verification package does one of three things for each verification objective:
+
+- **Established:** a verification mechanism in the package can show it on its own.
+- **Supported:** a mechanism in the package adds evidence, but cannot show it alone.
+- **Open:** no mechanism in the package bears on it.
 
 ## Executive summary
 
@@ -28,7 +60,7 @@ The site addresses three practical policy questions:
 - **A pacing proposal or bill is on my desk. What would verifying it take, and what would still be unverified?** Tick the rules it imposes; the package builder shows which mechanisms bear on them, which objectives they establish and which stay open.
 - **What do I give up if verification must be less intrusive or cheaper?** Weigh assurance against intrusiveness, cost and feasibility; the package builder shows the packages that no other package beats, and which one comes first for the chosen weights.
 
-## 1. Pacing proposals and how to verify them
+## 3. Pacing proposals and how to verify them
 
 Verification begins with the obligation being agreed. A proposal is a bundle of pacing rules, and confidence that one rule is being followed need not establish compliance with another. We therefore begin by separating the proposals into their rules and identifying the verification task each creates. This provides a common basis for comparing proposals whose ambitions and institutional arrangements differ.
 
@@ -84,7 +116,7 @@ This is the starting point for the subsequent assessment of verification mechani
 | Hardwired Pause | Count every chip able to train frontier models → A global census, or registration at licensed factories; Chips leave the count only through destruction → Verified destruction; Unaccounted chips are presumed hidden and charged to the host country → ?; During the pause, licensed operators separate from AI companies run approved models only → Chips that cannot train, eventually; The pause lasts only while the census is complete enough → The census itself |
 | We Must Pace the Frontier | Part 1:; Each frontier company opens its safety practices to independent review → Embedded evaluators with employee-like access; Common limits among companies in democratic countries, backed by regulation and based on capabilities → ?; Global agreements with China, from bans on narrow dangerous uses to a full pause → ?; Part 2:; Risk assessments before each frontier model is trained or used internally, with serious incidents disclosed → Key content shared with independent evaluators or regulators; Mandatory testing of frontier models for biology, cyber, loss-of-control and national-security risks → Government agencies or licensed third parties, with the power to block releases and internal training; A waiting period before a more capable model may be used to improve future models → ?; Capability thresholds, with training or deployment blocked unless safety and security requirements are met → Testing and auditing by a qualified agency |
 
-## 2. Verification mechanisms
+## 4. Verification mechanisms
 
 The next question is how the required evidence could be obtained. We examine verification mechanisms in terms of what they establish, where they reach, the access and effort they require, and how the parties involved can be expected to respond. These assessments provide the basis for considering mechanisms together in a verification package.
 
@@ -132,7 +164,7 @@ The filters connect the pacing rule being checked to the evidence needed to chec
 
 **Cloud workload metering.** Cloud providers check who their customers are and report when a project's use of computing power nears a limit. It is quick to set up, but blind to labs' own data centres.
 
-## 3. Verification package builder
+## 5. Verification package builder
 
 The verification package builder brings these assessments together. First, choose the pacing rules to verify, directly or by starting from a proposal, and the setting in which they would apply. Then choose how much weight to give each dimension of the comparison.
 
@@ -454,7 +486,7 @@ Thresholds and counting rules are easy to update, and metering can be lifted wit
 
 **Regulatory burden.** Regulators set common counting rules and thresholds, receive providers' reports, and audit their records and identity checks. Most of the work therefore falls on providers and reuses billing and customer checks that already exist for export controls, while agreed counting conventions avoid disputes about what counts. Reconciling reports across countries would, however, require an international body, for example one modelled on the Financial Action Task Force against money laundering.
 
-## 4. Appendix
+## 6. Appendix
 
 ### How we score
 

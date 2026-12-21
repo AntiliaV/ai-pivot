@@ -46,6 +46,14 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
   6. Whether to add one tool for hidden capacity next ("detecting undeclared sites": satellite and power monitoring, intelligence, whistleblowers), and score it first under the revised scoring method.
   7. With Charles too: the scoring package (see "Scoring" below), which needs a call.
   8. The three differences the proposal workflow found on the MIRI agreement (see "Proposal workflow" below), the first of which is about how the site words Compute cap and Training pause.
+  9. Assurance is scored as the share of verification objectives established, while Baker et al. (2025) say a regime is only as robust as its weakest subgoal. Should the site show the weakest objective as well as the share? (Noticed 21 Dec while drafting the Methodology section.)
+
+**Methodology section (Antilia's draft, 21 Dec; built, see `Decisions.md`).** Waiting for her:
+
+- The paragraphs on how the verification objectives are derived (from her methodology note; proposed in chat on 21 Dec), to go under "Pacing rules → verification objectives". Once in, shorten the opening of "What must be established to verify each rule", which says the same in one sentence.
+- The two drawings still to agree: verification objectives → verification mechanisms, and verification mechanisms → verification package (a grid was proposed in chat).
+- The glossary defines a verification mechanism as a way of checking that a pacing rule is followed; Methodology now says a verification objective. Align one with the other.
+- Three possible slips in her Methodology text, flagged on 21 Dec and left as written.
 
 **New site architecture (Antilia, 18 Dec; `Decisions.md`; rules in section 5 of the design guide).** Stage 1 is built: vocabulary ("verification mechanism" everywhere), section 01 with search, filters and proposals to tick, section 02 with the ranked table and the mechanism explorer, contents list with subsections, stronger underline for defined terms.
 
