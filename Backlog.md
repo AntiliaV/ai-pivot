@@ -48,13 +48,14 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
   8. The three differences the proposal workflow found on the MIRI agreement (see "Proposal workflow" below), the first of which is about how the site words Compute cap and Training pause.
   9. Assurance is scored as the share of verification objectives established, while Baker et al. (2025) say a regime is only as robust as its weakest subgoal. Should the site show the weakest objective as well as the share? (Noticed 21 Dec while drafting the Methodology section.)
 
-**Methodology section (Antilia's draft, 21 Dec; built with its two grids, see `Decisions.md`).** Waiting for her, all proposed in chat on 21 Dec:
+**Main page restructured on 21 Dec (Introduction, Methodology, section 03, proposals as records; see `Decisions.md`).** Waiting for her:
 
-- The paragraphs on how the verification objectives are derived, to go under "Pacing rules → verification objectives" (second version: anchored on the IAEA's "correct and complete" and Baker et al.; Koopmanschap & Barten left to the objectives table, as too specific to chips). Once in, shorten the opening of "What must be established to verify each rule".
-- A rewrite of section 03 around the chain proposal → rules → objectives → mechanisms → package: new title, new opening, and a new Table 1 of proposals against the seven pacing rules; the present Table 1 kept as "what each proposal says about verification, in its own terms", without calling its entries pacing rules.
-- A drawing of the whole chain for the Introduction (five boxes, each with one example).
-- Data: one record per proposal, from which the site's tables are derived (today a proposal is entered by hand in about seven tables). Suggested before, or together with, the section 03 rewrite.
+- The section 03 title "Pacing proposals and the pacing rules they impose" was Claude's proposal; her revision did not name one.
+- Her new text for section 03: one possible slip ("we keeps") and one sentence that may be incomplete ("This gap between the verification objectives and mechanisms that a proposal itself puts forward…"), flagged on 21 Dec and left as written. The text says Table 1 shows five proposals; it shows two until others are ticked.
+- Table 2 shows the same proposals as Table 1 (the two fixed ones, then the ticked ones); she asked for this only for Table 1.
+- The opening of "What must be established to verify each rule" still says the split is adapted from Baker et al. and Koopmanschap & Barten, in one sentence; Methodology now gives the longer account.
 - Package page: for Compute cap the card says the package establishes "whether what is declared is accurate" and then lists the same phrase as the principal unresolved issue (two objectives of the same kind, one established, one not). To reword.
+- Proposal workflow, next step: have the runs also draft the pairs of Table 1 and the description, so that `proposals.py record` prints a whole block.
 
 **New site architecture (Antilia, 18 Dec; `Decisions.md`; rules in section 5 of the design guide).** Stage 1 is built: vocabulary ("verification mechanism" everywhere), section 01 with search, filters and proposals to tick, section 02 with the ranked table and the mechanism explorer, contents list with subsections, stronger underline for defined terms.
 

@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-21 — Proposals stored one record each; section 03 rewritten; five kinds of objective kept
+
+Antilia's decisions. (1) Each proposal is one block in `Website text.md` and one record in the data; every table about proposals is built from them. Why: a proposal was entered by hand in about seven tables. The builder gives the same results as before for every proposal and rule (checked). (2) Section 03 follows her revision: "Implicit gaps in pacing proposals" (Table 1, always showing We Must Pace the Frontier and Hardwired Pause) and "Decomposing pacing proposals into pacing rules" (Table 2, a grid). (3) The five kinds of verification objective stay, justified from the IAEA and Baker et al.; Koopmanschap & Barten are left out of the general method as specific to chips. Also: chain drawing in the Introduction; highlight on "objectives" removed.
+
 ### 2026-12-21 — Main page: numbered "Introduction" and new "Methodology"; the package page loses its introduction
 
 Antilia's decision and her text. The introduction is split into 01 Introduction (three paragraphs) and 02 Methodology (four subsections following the chain proposal → rules → objectives → mechanisms → package); the other sections become 03 to 06. Why: the key terms were explained on the package page, after the reader needed them. Touched: `Website text.md`, the site's data, page and validator, guide section 5. Same day: two grids added for the last two steps (her choice over a tree), three slips corrected, the sentence on added assurance and redundancy softened, the glossary's definition of verification mechanism aligned (it checks a verification objective), and a line on the package page pointing to Methodology. Not yet in: the paragraphs on how the objectives are derived.

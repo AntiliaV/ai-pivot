@@ -13,6 +13,9 @@ The model's prompt is in "Prompts.md". This script does what needs no judgement:
         the site, set them against what the site says; writes combined.json and
         "Combined (to check).md" for the one human check
 
+  python3 proposals.py record "Runs/<today> — MIRI agreement (prompt version N)"
+        print the rows of the proposal's block in "Website text.md" that the runs settle
+
 It classifies nothing and changes nothing on the site. Needs Python 3 and pdftotext.
 """
 import datetime, json, re, subprocess, sys
@@ -41,19 +44,45 @@ def table_after(text, header_start):
     return rows
 
 
+def record_blocks(text):
+    """The proposal blocks of Website text.md ("## Proposal records"): name -> the lines of its block."""
+    start = text.index("## Proposal records")
+    end = text.find("\n## ", start + 5)
+    blocks = {}
+    for part in re.split(r"(?m)^### ", text[start:end if end != -1 else len(text)])[1:]:
+        name, _, body = part.partition("\n")
+        blocks[name.strip()] = body
+    return blocks
+
+
 def site():
-    """What the site already says: the pacing rules, and each proposal's rows."""
+    """What the site already says: the pacing rules, and each proposal's record."""
     text = WEBSITE_TEXT.read_text(encoding="utf-8")
     rules = table_after(text, "| Rule | What it means |")
-    filters = table_after(text, "| Proposal | How it handles physical compute |")
-    named = table_after(text, "| Proposal | Rules it would impose")
-    try:
-        also = {r[0]: [p.strip() for p in r[1].split(";") if p.strip() not in ("", "\u2014")] for r in table_after(text, "| Rule | Proposals that also contain it |")}
-    except StopIteration:
-        also = {}
-    return {"rules": [{"name": r[0], "meaning": r[1], "proposals": [p.strip() for p in r[2].split(";") if p.strip() not in ("", "\u2014")], "also": also.get(r[0], [])} for r in rules],
-            "filters": {r[0]: dict(zip([c[0] for c in CLASSES], r[1:4])) for r in filters},
-            "named": {r[0]: [x.strip() for x in r[1].split(";") if x.strip()] for r in named}}
+    filters, named, main, also = {}, {}, {}, {}
+    for name, body in record_blocks(text).items():
+        fields = dict((r[0], r[1]) for r in table_after(body, "| Field | Value |"))
+        filters[name] = {key: fields[label] for key, label in CLASSES}
+        for store, label in ((main, "Main limits"), (also, "Also contains")):
+            store[name] = [x.strip() for x in fields[label].split(";") if x.strip() not in ("", "\u2014")]
+        named[name] = [" \u2192 ".join(c for c in r if c) for r in table_after(body, "| Pacing rule it would impose | Verification it names |")]
+    return {"rules": [{"name": r[0], "meaning": r[1], "proposals": [n for n in main if r[0] in main[n]], "also": [n for n in also if r[0] in also[n]]} for r in rules],
+            "filters": filters, "named": named}
+
+
+def record(folder):
+    """Print, for a combined run, the rows of the proposal's block in Website text.md that the
+    runs settle: the three filter values and the pacing rules. Changes nothing."""
+    c = json.loads((Path(folder) / "combined.json").read_text(encoding="utf-8"))
+    print("### %s\n\n(description: to write)\n\n| Field | Value |\n|----|----|" % c["proposal"])
+    for key, label in CLASSES:
+        values = c["classifications"][key]
+        print("| %s | %s |" % (label, values[0] if len(set(values)) == 1 else "? (the runs differ: %s)" % "; ".join(values)))
+    for label, key in (("Main limits", "main"), ("Also contains", "also")):
+        print("| %s | %s |" % (label, "; ".join(c["proposed"][key]) or "\u2014"))
+    print("\nNot settled by the runs, to fill by hand: the description, Core / Partial / Option for each\n"
+          "verification mechanism, the four strategic fields, the two chart positions, and the table of\n"
+          "what the proposal requires and the verification it names.")
 
 
 def find_source(name):
@@ -283,6 +312,8 @@ if __name__ == "__main__":
         new_run(a[1], a[2], a[3:])
     elif len(a) == 2 and a[0] == "check-quotes":
         check_quotes(json.loads(Path(a[1]).read_text(encoding="utf-8")))
+    elif len(a) == 2 and a[0] == "record":
+        record(a[1])
     elif len(a) == 2 and a[0] == "combine":
         combine(a[1])
     else:
