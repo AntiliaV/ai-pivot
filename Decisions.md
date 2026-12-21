@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-21 — Block prompt added to the proposal workflow; site title, sources and defaults changed
+
+Antilia's decisions. (1) A second prompt (`Block prompt.md`, version 1) drafts a proposal's description, its Table 1 pairs and the centrality of each mechanism; the reading prompt stays frozen at version 6. Tested on the MIRI agreement and We Must Pace the Frontier: passages 39 of 39 and 24 of 25 found; mechanism values 4 of 5 and 5 of 5 the same as the site's. Drafts only; nothing put on the site. (2) Site title is now "Verifying agreements to pace frontier AI"; the appendix gains "Sources"; two proposals are ticked by default; the four key terms in Methodology are glossary terms, not bold; slips in section 03 corrected.
+
 ### 2026-12-21 — Proposals stored one record each; section 03 rewritten; five kinds of objective kept
 
 Antilia's decisions. (1) Each proposal is one block in `Website text.md` and one record in the data; every table about proposals is built from them. Why: a proposal was entered by hand in about seven tables. The builder gives the same results as before for every proposal and rule (checked). (2) Section 03 follows her revision: "Implicit gaps in pacing proposals" (Table 1, always showing We Must Pace the Frontier and Hardwired Pause) and "Decomposing pacing proposals into pacing rules" (Table 2, a grid). (3) The five kinds of verification objective stay, justified from the IAEA and Baker et al.; Koopmanschap & Barten are left out of the general method as specific to chips. Also: chain drawing in the Introduction; highlight on "objectives" removed.

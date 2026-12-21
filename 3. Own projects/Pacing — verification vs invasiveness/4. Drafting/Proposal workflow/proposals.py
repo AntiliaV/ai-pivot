@@ -13,8 +13,13 @@ The model's prompt is in "Prompts.md". This script does what needs no judgement:
         the site, set them against what the site says; writes combined.json and
         "Combined (to check).md" for the one human check
 
+  python3 proposals.py new-block "Runs/<today> — MIRI agreement (prompt version N)" TEXTDIR
+        after the three reading runs: fill "Block prompt.md" for one more run, which drafts the
+        description, the pairs of Table 1 and how central each verification mechanism is; save
+        its answer as block.json in the run's folder
   python3 proposals.py record "Runs/<today> — MIRI agreement (prompt version N)"
-        print the rows of the proposal's block in "Website text.md" that the runs settle
+        print the proposal's block for "Website text.md" as far as the runs settle it, with
+        notes on what to check
 
 It classifies nothing and changes nothing on the site. Needs Python 3 and pdftotext.
 """
@@ -70,19 +75,129 @@ def site():
             "filters": filters, "named": named}
 
 
+VALUES = ["Core", "Partial", "Option", "\u2014"]
+
+
+def site_mechanisms(text):
+    """The verification mechanisms and their one-paragraph descriptions, and the meanings of
+    Core, Partial and Option, as Website text.md gives them."""
+    start = text.index("### Explore verification mechanisms")
+    body = text[start:text.index("\n## ", start)]
+    found = re.findall(r"(?m)^\*\*(.+?)\.\*\* (.+)$", body)
+    legend = next(l for l in text.splitlines() if l.startswith("**Core:**"))
+    return found, legend
+
+
+def write_texts(text_dir, files):
+    """The source files as text with page markers, in text_dir. Returns the list for a prompt and the word count."""
+    text_dir = Path(text_dir).resolve()
+    text_dir.mkdir(parents=True, exist_ok=True)
+    listed, words = [], 0
+    for name in files:
+        body = "\n".join((MARKER % (i + 1, name)) + "\n" + page for i, page in enumerate(pages(name)) if page.strip())
+        target = text_dir / (name + ".txt")
+        target.write_text(body, encoding="utf-8")
+        words += len(body.split())
+        listed.append("- %s (the file is named \"%s\" in your answer)" % (target, name))
+    return listed, words
+
+
+def new_block(folder, text_dir):
+    """Fill Block prompt.md for a proposal whose three reading runs are in the folder."""
+    folder = Path(folder)
+    meta = json.loads((folder / "run.json").read_text(encoding="utf-8"))
+    files = sorted((folder / "runs").glob("run-*.json"))
+    if len(files) < RUNS:
+        sys.exit("%s needs its %d reading runs first." % (folder, RUNS))
+    if (folder / "Block prompt as given.md").exists():
+        sys.exit("%s already has a block prompt; a run is never overwritten." % folder)
+    full = (HERE / "Block prompt.md").read_text(encoding="utf-8")
+    version = int(re.search(r"version (\d+)", full.splitlines()[0]).group(1))
+    prompt = full[full.index("You are drafting the entry"):]
+    listed, words = write_texts(text_dir, meta["files"])
+    lists = []
+    for f in files:
+        run = json.loads(f.read_text(encoding="utf-8"))
+        lines = ["Reader %s:" % f.stem]
+        for o in run.get("obligations", []):
+            lines.append("- %s. %s Verification named: %s" % (o["id"], o.get("text", "").strip(), (o.get("verification_named") or "none named").strip()))
+        lists.append("\n".join(lines))
+    mechanisms, legend = site_mechanisms(WEBSITE_TEXT.read_text(encoding="utf-8"))
+    values = "\n".join("- " + part.strip().replace("**", "\"", 1).replace(":**", "\":", 1) for part in re.split(r"(?<=\.) (?=\*\*)", legend))
+    for key, value in [("{proposal name}", meta["proposal"]), ("{the source files}", "\n".join(listed)), ("{the readers' lists}", "\n\n".join(lists)),
+                       ("{the verification mechanisms, each with its description}", "\n".join("- %s: %s" % m for m in mechanisms)),
+                       ("{the values and their meanings}", values), ("{first mechanism}", mechanisms[0][0])]:
+        prompt = prompt.replace(key, value)
+    (folder / "Block prompt as given.md").write_text(prompt, encoding="utf-8")
+    meta["block_prompt_version"] = version
+    (folder / "run.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
+    print("Wrote \"Block prompt as given.md\" in %s (%s words of source).\nNext: give it to one run of %s, save the answer as block.json in the same folder, then run record." % (folder, words, MODEL))
+
+
+def cell(text):
+    """Text for a table cell: one line, no bar."""
+    return re.sub(r"\s+", " ", str(text)).replace("|", "/").strip()
+
+
 def record(folder):
-    """Print, for a combined run, the rows of the proposal's block in Website text.md that the
-    runs settle: the three filter values and the pacing rules. Changes nothing."""
-    c = json.loads((Path(folder) / "combined.json").read_text(encoding="utf-8"))
-    print("### %s\n\n(description: to write)\n\n| Field | Value |\n|----|----|" % c["proposal"])
+    """Print the proposal's block for Website text.md, as far as the runs settle it: the three filter
+    values and the pacing rules from the reading runs and, when block.json is there, the description,
+    how central each verification mechanism is, and the pairs of Table 1. Changes nothing."""
+    folder = Path(folder)
+    c = json.loads((folder / "combined.json").read_text(encoding="utf-8"))
+    block = json.loads((folder / "block.json").read_text(encoding="utf-8")) if (folder / "block.json").exists() else None
+    text = WEBSITE_TEXT.read_text(encoding="utf-8")
+    mechanisms, _ = site_mechanisms(text)
+    out, notes = [], []
+    out.append("### %s\n" % c["proposal"])
+    if block:
+        found, total, missing = check_quotes(block, quiet=True)
+        notes.append("Passages of the block run: %d of %d found word for word in the source files." % (found, total))
+        notes += ["NOT FOUND " + m for m in missing]
+        words = len(block.get("description", "").split())
+        out.append("[**%s**](address to add) (authors and year to add). %s\n" % (c["proposal"], block.get("description", "").strip()))
+        if not 80 <= words <= 130:
+            notes.append("The description has %d words (asked: 80 to 130)." % words)
+    else:
+        out.append("(description: to write)\n")
+    out.append("| Field | Value |\n|----|----|")
     for key, label in CLASSES:
         values = c["classifications"][key]
-        print("| %s | %s |" % (label, values[0] if len(set(values)) == 1 else "? (the runs differ: %s)" % "; ".join(values)))
+        out.append("| %s | %s |" % (label, values[0] if len(set(values)) == 1 else "? (the runs differ: %s)" % "; ".join(values)))
     for label, key in (("Main limits", "main"), ("Also contains", "also")):
-        print("| %s | %s |" % (label, "; ".join(c["proposed"][key]) or "\u2014"))
-    print("\nNot settled by the runs, to fill by hand: the description, Core / Partial / Option for each\n"
-          "verification mechanism, the four strategic fields, the two chart positions, and the table of\n"
-          "what the proposal requires and the verification it names.")
+        out.append("| %s | %s |" % (label, "; ".join(c["proposed"][key]) or "\u2014"))
+    for name, _ in mechanisms:
+        value = ((block or {}).get("mechanisms", {}).get(name) or {}).get("value", "?")
+        if block and value not in VALUES:
+            notes.append("%s: the value %r is not one of %s." % (name, value, ", ".join(VALUES)))
+        out.append("| %s | %s |" % (name, value))
+    out.append("\n| Pacing rule it would impose | Verification it names |\n|----|----|")
+    group = None
+    for pair in (block or {}).get("pairs", []):
+        if pair.get("group") and pair["group"] != group:
+            group = pair["group"]
+            out.append("| %s: | |" % cell(group).rstrip(":"))
+        out.append("| %s | %s |" % (cell(pair.get("requires", "")), cell(pair.get("names", "")) or "?"))
+        merged = sum(1 for ids in (pair.get("readers") or {}).values() if ids)
+        if merged < 2:
+            notes.append("Pair \"%s\": listed by %d of the %d readers." % (cell(pair.get("requires", ""))[:60], merged, c["runs"]))
+    print("\n".join(out))
+    blocks = record_blocks(text)
+    if block and c["proposal"] in blocks:
+        fields = dict((r[0], r[1]) for r in table_after(blocks[c["proposal"]], "| Field | Value |"))
+        same = [name for name, _ in mechanisms if fields.get(name) == block["mechanisms"].get(name, {}).get("value")]
+        notes.append("Against the site: %d of %d mechanism values are the same." % (len(same), len(mechanisms)))
+        for name, _ in mechanisms:
+            if name not in same:
+                notes.append("  %s: the site has %s, the run has %s (%s)" % (name, fields.get(name), block["mechanisms"].get(name, {}).get("value"), block["mechanisms"].get(name, {}).get("why", "")))
+        on_site = [r for r in table_after(blocks[c["proposal"]], "| Pacing rule it would impose | Verification it names |") if len(r) > 1 and r[1]]
+        notes.append("Against the site: the run has %d pairs (%d with no check named); the site has %d (%d with no check named)." % (
+            len(block["pairs"]), sum(1 for p in block["pairs"] if p.get("names", "?").strip() == "?"), len(on_site), sum(1 for r in on_site if r[1] == "?")))
+    print("\n--- Notes (not part of the block) ---")
+    if not block:
+        notes.append("No block.json: the description, the mechanism values and the pairs are still to fill (see new-block).")
+    notes.append("Not drafted by any run, and optional: the four strategic fields and the two chart positions.")
+    print("\n".join(notes))
 
 
 def find_source(name):
@@ -115,15 +230,7 @@ def new_run(proposal, text_dir, files):
     if folder.exists():
         sys.exit("%s already exists; a run is never overwritten." % folder)
     (folder / "runs").mkdir(parents=True)
-    text_dir = Path(text_dir).resolve()
-    text_dir.mkdir(parents=True, exist_ok=True)
-    listed, words = [], 0
-    for name in files:
-        body = "\n".join((MARKER % (i + 1, name)) + "\n" + page for i, page in enumerate(pages(name)) if page.strip())
-        target = text_dir / (name + ".txt")
-        target.write_text(body, encoding="utf-8")
-        words += len(body.split())
-        listed.append("- %s (the file is named \"%s\" in your answer)" % (target, name))
+    listed, words = write_texts(text_dir, files)
     prompt = (HERE / "Prompts.md").read_text(encoding="utf-8")
     prompt = prompt[prompt.index("You are one of several readers"):]
     rules = "\n".join("- %s: %s" % (r["name"], r["meaning"]) for r in site()["rules"])
@@ -160,6 +267,17 @@ def passages(run):
             yield o["id"] + " (status)", o["status_quote"]
     for key, c in run.get("classifications", {}).items():
         yield key, c
+    # A block run (Block prompt.md): the description, the pairs and the mechanisms.
+    for i, q in enumerate(run.get("description_quotes", [])):
+        yield "description, passage %d" % (i + 1), q
+    for i, pair in enumerate(run.get("pairs", [])):
+        for q in pair.get("quotes", []):
+            yield "pair %d" % (i + 1), q
+        for q in pair.get("names_quotes", []):
+            yield "pair %d (verification)" % (i + 1), q
+    for name, c in run.get("mechanisms", {}).items():
+        if c.get("quote"):
+            yield name, c
 
 
 def check_quotes(run, quiet=False):
@@ -312,6 +430,8 @@ if __name__ == "__main__":
         new_run(a[1], a[2], a[3:])
     elif len(a) == 2 and a[0] == "check-quotes":
         check_quotes(json.loads(Path(a[1]).read_text(encoding="utf-8")))
+    elif len(a) == 3 and a[0] == "new-block":
+        new_block(a[1], a[2])
     elif len(a) == 2 and a[0] == "record":
         record(a[1])
     elif len(a) == 2 and a[0] == "combine":

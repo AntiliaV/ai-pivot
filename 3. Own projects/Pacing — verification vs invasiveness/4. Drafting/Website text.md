@@ -4,7 +4,7 @@
 
 ## Site title
 
-Verifying agreements to pace AI
+Verifying agreements to pace frontier AI
 
 ## 1. Introduction
 
@@ -22,7 +22,7 @@ We examine this problem by connecting pacing proposals to the practical requirem
 
 ### Pacing proposal → pacing rules
 
-The goal of a **pacing proposal** is to impose multiple **pacing rules**:
+The goal of a pacing proposal is to impose multiple pacing rules:
 
 [Diagram: Pacing proposal → Pacing rule 1; Pacing rule 2; etc.]
 
@@ -30,7 +30,7 @@ An example of a pacing rule would be a cap on computing power.
 
 ### Pacing rules → verification objectives
 
-Verifying that a pacing rule is adequately followed requires particular things to be established, which we call “**verification objectives**”, following the literature on nuclear arms verification ([Bonin et al. 2020](https://www.osti.gov/servlets/purl/1798426)).
+Verifying that a pacing rule is adequately followed requires particular things to be established, which we call “verification objectives”, following the literature on nuclear arms verification ([Bonin et al. 2020](https://www.osti.gov/servlets/purl/1798426)).
 
 [Diagram: Pacing rule → Verification objective 1; Verification objective 2; etc.]
 
@@ -44,9 +44,9 @@ A violator needs only one gap, so a pacing rule is only as well verified as its 
 
 ### Verification objectives → verification mechanisms
 
-A **verification mechanism** is a way of checking that a verification objective is being achieved (which helps establish that a pacing rule is being followed).
+A verification mechanism is a way of checking that a verification objective is being achieved (which helps establish that a pacing rule is being followed).
 
-[Grid: | Verification mechanism A | Verification mechanism B // Verification objective 1 | Establishes | Supports // Verification objective 2 | Supports | No bearing // Verification objective 3 | No bearing | No bearing]
+[Grid: | Verification mechanism // Verification objective 1 | Establishes // Verification objective 2 | Supports // Verification objective 3 | No bearing]
 
 For example, verifying how much computing power each actor holds can be done using a register of chips. A verification mechanism might fail to fully achieve a verification objective on its own, but can help support the objective nonetheless.
 
@@ -80,11 +80,11 @@ We distinguish proposals by how they handle physical computing capacity, how the
 
 ### Implicit gaps in pacing proposals
 
-When putting forward certain pacing commitments, pacing proposals often suggest some associated verification procedures. However, a proposal’s commitment to verification can be much less specific than the pacing rule(s) it seeks to enforce. Table 1 illustrates this for five recent pacing proposals. The table pairs pacing rules with the verification the proposal itself names, and marks “Checks?” for each obligation for which no check is specified.
+When putting forward certain pacing commitments, pacing proposals often suggest some associated verification procedures. However, a proposal’s commitment to verification can be much less specific than the pacing rule(s) it seeks to enforce. Table 1 illustrates this for recent pacing proposals. The table pairs pacing rules with the verification the proposal itself names, and marks “Checks?” for each obligation for which no check is specified.
 
 [Table 1: Pacing rules and the verification each proposal names]
 
-This gap between the verification objectives and mechanisms that a proposal itself puts forward is why, throughout the analysis, we keeps the proposal’s stated arrangements distinct from the verification mechanisms that would be needed for verification.
+This gap between the pacing rules a proposal imposes and the verification objectives and mechanisms that the proposal itself puts forward is why, throughout the analysis, we keep the proposal’s stated arrangements distinct from the verification mechanisms that would be needed for verification.
 
 ### Decomposing pacing proposals into pacing rules
 
@@ -665,10 +665,26 @@ We score each verification mechanism on six criteria, shown on five-point meters
 - **Building the Pause Button:** A proposal to build, in advance, the infrastructure for an enforceable global pause, triggered by a computing-power threshold.
 - **Hardwired Pause:** A proposal to make a pause enforceable by the hardware itself: chips able to train frontier models are counted and licensed, and approved models run on chips that cannot train.
 - **We Must Pace the Frontier:** Dario Amodei's two 2026 essays on pacing AI development: a three-step plan, then five principles for legislation.
+- **Pacing proposal:** A document that sets out how frontier AI development should be paced, such as a draft treaty, a plan, a bill or an essay. A proposal is a bundle of pacing rules.
 - **Pacing rule:** One obligation that a pacing proposal imposes, such as a cap on computing power or a test before release. A proposal is a bundle of rules.
 - **Verification objective:** One thing that must be established to verify a pacing rule, such as how much computing power each actor holds.
 - **Verification mechanism:** A way of checking that a verification objective is being achieved, such as a register of chips, an inspection or a test of a model.
 - **Verification package:** A set of verification mechanisms used together to verify one or several pacing rules.
+
+### Sources
+
+- AI Futures Project (2026). [*AI 2040: Plan A*](https://www.ai-2040.com/), with its supplement by Romeo Dean, [*Verification Plan*](https://ai-2040.com/supplements/verification-plan).
+- Al Ramiah, A., Koopmanschap, R., Thorsteinson, J., Khan, S., Zhou, J., Noh, S., Meindertsma, J. and Shafiq, F. (2025). [*Toward a Global Regime for Compute Governance: Building the Pause Button*](https://arxiv.org/abs/2506.20530). arXiv:2506.20530. On this site: Building the Pause Button.
+- Amodei, D. (2026). [*We Must Pace the Frontier*](https://darioamodei.com/post/we-must-pace-the-frontier) and [*We Must Pace the Frontier, Part 2*](https://darioamodei.com/post/we-must-pace-the-frontier-part-2).
+- Ansari, S. (2026). [*Hardware-Level Governance of AI Compute: A Feasibility Taxonomy for Regulatory Compliance and Treaty Verification*](https://arxiv.org/abs/2604.04712). arXiv:2604.04712.
+- Baker, M., Kulp, G., Brundage, M., Marks, O. and Heim, L. (2025). [*Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment*](https://arxiv.org/abs/2507.15916). arXiv:2507.15916.
+- Bonin, B., Uribe, E., Reinhardt, J. and Hamel, M. (2020). [*Facilitating International Cooperation through a Metrics Framework for Comparative Assessment of Nuclear Arms Control Verification Methods*](https://www.osti.gov/servlets/purl/1798426). Proceedings of the INMM 61st Annual Meeting. Sandia National Laboratories, SAND2020-6216C.
+- Douglas, R., Dillon, C., Moore, N., Leech, G., Avin, S. et al. (2026). [*Pacing the Frontier: A Framework & Research Agenda*](https://pacing.tech/).
+- Harack, B., Trager, R. F., Reuel, A., Manheim, D., Brundage, M. et al. (2025). [*Verification for International AI Governance*](https://www.oxfordmartin.ox.ac.uk/publications/verification-for-international-ai-governance).
+- Hatz, S. and Lundgren, M. (2026). [*The Politics of Verification in Frontier AI Governance*](https://arxiv.org/abs/2612.24531). arXiv:2612.24531.
+- Koopmanschap, R. and Barten, O. (2026). [*How to Catch a GPU: A Taxonomy of Verification and Enforcement Mechanisms for International AI Agreements*](https://arxiv.org/abs/2607.22619). arXiv:2607.22619.
+- Scher, A., Abecassis, D., Barnett, P. and Abeyta, B. (2025). [*An International Agreement to Prevent the Premature Creation of Artificial Superintelligence*](https://arxiv.org/abs/2511.10783). Machine Intelligence Research Institute. arXiv:2511.10783. On this site: MIRI agreement.
+- Working Group on AI Pause Feasibility (2026). [*The Feasibility of a Hardwired Pause of Frontier AI Training*](https://hardwired-pause.ai/). Working paper. On this site: Hardwired Pause.
 
 ## Kept for the filters and the builder, not shown on the main page
 

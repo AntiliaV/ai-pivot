@@ -50,12 +50,12 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 
 **Main page restructured on 21 Dec (Introduction, Methodology, section 03, proposals as records; see `Decisions.md`).** Waiting for her:
 
-- The section 03 title "Pacing proposals and the pacing rules they impose" was Claude's proposal; her revision did not name one.
-- Her new text for section 03: one possible slip ("we keeps") and one sentence that may be incomplete ("This gap between the verification objectives and mechanisms that a proposal itself puts forward…"), flagged on 21 Dec and left as written. The text says Table 1 shows five proposals; it shows two until others are ticked.
-- Table 2 shows the same proposals as Table 1 (the two fixed ones, then the ticked ones); she asked for this only for Table 1.
+- Table 2 (proposals against the seven pacing rules): how to mark "main limit" and "also contains" so that it reads at a glance and scales (filled and half-filled marks proposed in chat on 21 Dec).
+- Section 04: move "Explore verification mechanisms" before "Strategic considerations"? Claude agreed in chat; not done.
+- New site text written by Claude on 21 Dec, to confirm: the glossary definition of "Pacing proposal"; the rewording of the sentence after Table 1; the entries of "Sources".
 - The opening of "What must be established to verify each rule" still says the split is adapted from Baker et al. and Koopmanschap & Barten, in one sentence; Methodology now gives the longer account.
 - Package page: for Compute cap the card says the package establishes "whether what is declared is accurate" and then lists the same phrase as the principal unresolved issue (two objectives of the same kind, one established, one not). To reword.
-- Proposal workflow, next step: have the runs also draft the pairs of Table 1 and the description, so that `proposals.py record` prints a whole block.
+- Block prompt (version 1, tested on two proposals; notes in `Proposal workflow/Runs/`): one passage not found for We Must Pace the Frontier; cloud workload metering for the MIRI agreement is Partial on the site and Option in the run; a trial on a proposal not yet on the site is the real test.
 
 **New site architecture (Antilia, 18 Dec; `Decisions.md`; rules in section 5 of the design guide).** Stage 1 is built: vocabulary ("verification mechanism" everywhere), section 01 with search, filters and proposals to tick, section 02 with the ranked table and the mechanism explorer, contents list with subsections, stronger underline for defined terms.
 
