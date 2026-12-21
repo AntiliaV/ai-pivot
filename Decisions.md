@@ -8,7 +8,7 @@
 
 ### 2026-12-21 — Main page: numbered "Introduction" and new "Methodology"; the package page loses its introduction
 
-Antilia's decision and her text. The introduction is split into 01 Introduction (three paragraphs) and 02 Methodology (four subsections following the chain proposal → rules → objectives → mechanisms → package); the other sections become 03 to 06. Why: the key terms were explained on the package page, after the reader needed them. Touched: `Website text.md`, the site's data, page and validator, guide section 5. Not yet in: the paragraphs on how the objectives are derived and two drawings (proposed in chat, awaiting her).
+Antilia's decision and her text. The introduction is split into 01 Introduction (three paragraphs) and 02 Methodology (four subsections following the chain proposal → rules → objectives → mechanisms → package); the other sections become 03 to 06. Why: the key terms were explained on the package page, after the reader needed them. Touched: `Website text.md`, the site's data, page and validator, guide section 5. Same day: two grids added for the last two steps (her choice over a tree), three slips corrected, the sentence on added assurance and redundancy softened, the glossary's definition of verification mechanism aligned (it checks a verification objective), and a line on the package page pointing to Methodology. Not yet in: the paragraphs on how the objectives are derived.
 
 ### 2026-12-20 — Prompt version 6 in force and frozen; the site's mapping refilled from it
 

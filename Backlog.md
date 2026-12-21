@@ -48,12 +48,13 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
   8. The three differences the proposal workflow found on the MIRI agreement (see "Proposal workflow" below), the first of which is about how the site words Compute cap and Training pause.
   9. Assurance is scored as the share of verification objectives established, while Baker et al. (2025) say a regime is only as robust as its weakest subgoal. Should the site show the weakest objective as well as the share? (Noticed 21 Dec while drafting the Methodology section.)
 
-**Methodology section (Antilia's draft, 21 Dec; built, see `Decisions.md`).** Waiting for her:
+**Methodology section (Antilia's draft, 21 Dec; built with its two grids, see `Decisions.md`).** Waiting for her, all proposed in chat on 21 Dec:
 
-- The paragraphs on how the verification objectives are derived (from her methodology note; proposed in chat on 21 Dec), to go under "Pacing rules → verification objectives". Once in, shorten the opening of "What must be established to verify each rule", which says the same in one sentence.
-- The two drawings still to agree: verification objectives → verification mechanisms, and verification mechanisms → verification package (a grid was proposed in chat).
-- The glossary defines a verification mechanism as a way of checking that a pacing rule is followed; Methodology now says a verification objective. Align one with the other.
-- Three possible slips in her Methodology text, flagged on 21 Dec and left as written.
+- The paragraphs on how the verification objectives are derived, to go under "Pacing rules → verification objectives" (second version: anchored on the IAEA's "correct and complete" and Baker et al.; Koopmanschap & Barten left to the objectives table, as too specific to chips). Once in, shorten the opening of "What must be established to verify each rule".
+- A rewrite of section 03 around the chain proposal → rules → objectives → mechanisms → package: new title, new opening, and a new Table 1 of proposals against the seven pacing rules; the present Table 1 kept as "what each proposal says about verification, in its own terms", without calling its entries pacing rules.
+- A drawing of the whole chain for the Introduction (five boxes, each with one example).
+- Data: one record per proposal, from which the site's tables are derived (today a proposal is entered by hand in about seven tables). Suggested before, or together with, the section 03 rewrite.
+- Package page: for Compute cap the card says the package establishes "whether what is declared is accurate" and then lists the same phrase as the principal unresolved issue (two objectives of the same kind, one established, one not). To reword.
 
 **New site architecture (Antilia, 18 Dec; `Decisions.md`; rules in section 5 of the design guide).** Stage 1 is built: vocabulary ("verification mechanism" everywhere), section 01 with search, filters and proposals to tick, section 02 with the ranked table and the mechanism explorer, contents list with subsections, stronger underline for defined terms.
 

@@ -36,15 +36,19 @@ For example, verification objectives for a cap on computing power would include 
 
 ### Verification objectives → verification mechanisms
 
-A **verification mechanism** is a way of checking that a verification objective is being achieved (which helps establishing that a pacing rule is being followed).
+A **verification mechanism** is a way of checking that a verification objective is being achieved (which helps establish that a pacing rule is being followed).
+
+[Grid: | Verification mechanism A | Verification mechanism B // Verification objective 1 | Establishes | Supports // Verification objective 2 | Supports | No bearing // Verification objective 3 | No bearing | No bearing]
 
 For example, verifying how much computing power each actor holds can be done using a register of chips. A verification mechanism might fail to fully achieve a verification objective on its own, but can help support the objective nonetheless.
 
 ### Verification mechanisms → verification package
 
-Within this project, a pacing rule counts as verified only as far as its objectives are established, which a single verification mechanism will often fail to do. For this reason, authors in the verification literature often recommend adopting by bringing multiple mechanisms together into a layered verification package ([Baker at al., 2025](https://arxiv.org/abs/2507.15916)).
+Within this project, a pacing rule counts as verified only as far as its objectives are established, which a single verification mechanism will often fail to do. For this reason, authors in the verification literature often recommend bringing multiple mechanisms together into a layered verification package ([Baker et al. 2025](https://arxiv.org/abs/2507.15916)).
 
-Each verification mechanism adopted in a package helps verify compliance, while together they give more assurance that verification objectives are being achieved, possibly even providing redundancy. A verification package does one of three things for each verification objective:
+[Grid: | Verification mechanism A | Verification mechanism B | → Verification package of A and B // Verification objective 1 | Establishes | Supports | Established // Verification objective 2 | Supports | No bearing | Supported // Verification objective 3 | No bearing | No bearing | Open]
+
+Each verification mechanism adopted in a package helps verify compliance, and together they cover more verification objectives than any one of them alone. A verification package does one of three things for each verification objective:
 
 - **Established:** a verification mechanism in the package can show it on its own.
 - **Supported:** a mechanism in the package adds evidence, but cannot show it alone.
@@ -536,7 +540,7 @@ We score each verification mechanism on six criteria, shown on five-point meters
 - **We Must Pace the Frontier:** Dario Amodei's two 2026 essays on pacing AI development: a three-step plan, then five principles for legislation.
 - **Pacing rule:** One obligation that a pacing proposal imposes, such as a cap on computing power or a test before release. A proposal is a bundle of rules.
 - **Verification objective:** One thing that must be established to verify a pacing rule, such as how much computing power each actor holds.
-- **Verification mechanism:** A way of checking that a pacing rule is followed, such as a register of chips, an inspection or a test of a model.
+- **Verification mechanism:** A way of checking that a verification objective is being achieved, such as a register of chips, an inspection or a test of a model.
 - **Verification package:** A set of verification mechanisms used together to verify one or several pacing rules.
 
 ## Kept for the filters and the builder, not shown on the main page
