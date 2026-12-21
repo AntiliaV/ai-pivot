@@ -12,7 +12,9 @@ An agreement to pace frontier AI development asks its participants to accept lim
 
 The difficulty is that the information needed to demonstrate compliance can itself be sensitive. A government may want evidence about a rival’s computing capacity without giving that rival access to its own facilities. A company may accept independent scrutiny while seeking to protect its research and security arrangements. An agreement must provide enough visibility to make restraint credible on terms that participants have reason to accept and maintain.
 
-This site develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how tradeoffs between verification and invasiveness affect the prospects for pacing AI development. This site's central question is practical: for the pacing proposals (and rules) under consideration, what could a verification package establish, what would remain unverified, and what would gaining more assurance ask of relevant parties? Pacing proposals provide starting points for the discussion; the mechanism assessments and package builder allow these questions to be explored more in depth.
+This site develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how tradeoffs between verification and invasiveness affect the prospects for pacing AI development. This site's central question is practical: for the pacing proposals (and rules) under consideration, what could a verification package establish, what would remain unverified, and what would gaining more assurance ask of relevant parties? Pacing proposals provide starting points for the discussion. The analysis gradually decomposes them into their respective verification objectives, which can then be checked by verification mechanisms. Verification mechanisms differ not only in what they check but also in strategic considerations, namely intrusiveness, cost and feasibility. The mechanism assessments and package builder allow these strategic questions to be explored more in depth.
+
+[Figure: From pacing proposal to verification package]
 
 [Chain: Pacing proposal → imposes → Pacing rules → each requires → Verification objectives → are checked by → Verification mechanisms → are combined into → Verification package]
 
@@ -24,6 +26,8 @@ We examine this problem by connecting pacing proposals to the practical requirem
 
 The goal of a pacing proposal is to impose multiple pacing rules:
 
+[Figure: A pacing proposal imposes several pacing rules]
+
 [Diagram: Pacing proposal → Pacing rule 1; Pacing rule 2; etc.]
 
 An example of a pacing rule would be a cap on computing power.
@@ -31,6 +35,8 @@ An example of a pacing rule would be a cap on computing power.
 ### Pacing rules → verification objectives
 
 Verifying that a pacing rule is adequately followed requires particular things to be established, which we call “verification objectives”, following the literature on nuclear arms verification ([Bonin et al. 2020](https://www.osti.gov/servlets/purl/1798426)).
+
+[Figure: A pacing rule requires several verification objectives]
 
 [Diagram: Pacing rule → Verification objective 1; Verification objective 2; etc.]
 
@@ -46,6 +52,8 @@ A violator needs only one gap, so a pacing rule is only as well verified as its 
 
 A verification mechanism is a way of checking that a verification objective is being achieved (which helps establish that a pacing rule is being followed).
 
+[Figure: What a verification mechanism does for each verification objective]
+
 [Grid: | Verification mechanism // Verification objective 1 | Establishes // Verification objective 2 | Supports // Verification objective 3 | No bearing]
 
 For example, verifying how much computing power each actor holds can be done using a register of chips. A verification mechanism might fail to fully achieve a verification objective on its own, but can help support the objective nonetheless.
@@ -53,6 +61,8 @@ For example, verifying how much computing power each actor holds can be done usi
 ### Verification mechanisms → verification package
 
 Within this project, a pacing rule counts as verified only as far as its objectives are established, which a single verification mechanism will often fail to do. For this reason, authors in the verification literature often recommend bringing multiple mechanisms together into a layered verification package ([Baker et al. 2025](https://arxiv.org/abs/2507.15916)).
+
+[Figure: What a verification package does for each verification objective]
 
 [Grid: | Verification mechanism A | Verification mechanism B | → Verification package of A and B // Verification objective 1 | Establishes | Supports | Established // Verification objective 2 | Supports | No bearing | Supported // Verification objective 3 | No bearing | No bearing | Open]
 
@@ -104,20 +114,6 @@ The ranking measures reliance within the selected proposals. A mechanism’s con
 
 **Core:** central or required. **Partial:** a broader or closely related check is discussed. **Option:** described as a possibility, without commitment. **—:** not discussed.
 
-### Strategic considerations
-
-Verification must give participants reason to keep accepting restraint. Its design therefore turns on both the evidence a verification mechanism can produce and the incentives created by collecting and sharing that evidence. Parties in different positions may value the same arrangement differently: [those ahead may favour rules that preserve their position, while those behind may favour rules that allow them to catch up](https://pacing.tech/#23-actors-and-their-incentives-around-pacing). These interests shape willingness to accept verification and efforts to work around it.
-
-A central difficulty is deciding how much access is enough. Evidence that reassures one party may expose information another considers commercially or strategically valuable. Access for outside assessors can also create opportunities for leaks and espionage. The question is consequently more specific than whether to demand greater transparency: what information is necessary to establish compliance, who needs to receive it, and how can unrelated sensitive information be protected? The answers affect both the strength of the checks and the willingness to participate.
-
-A second difficulty is distinguishing accurate declarations from complete ones. A party may provide convincing evidence about the facilities and activities it declares while leaving relevant activity undeclared. Scrutinising the declared activity more closely does not, by itself, resolve that uncertainty. A verification package must therefore be assessed against all the verification objectives needed to check the rule, including those concerning hidden capacity. Finding that capacity becomes harder as the computing power needed for a violation falls.
-
-Where a pacing rule acts also matters. Physical inputs are comparatively easy to count and describe consistently across participants. Rules on those inputs can consequently be easier to coordinate, but they constrain beneficial activity as well as activity of concern. Evidence about capabilities becomes available later and is harder to standardise. Meanwhile, developers can redirect effort towards routes that a rule leaves available, weakening its effect even while complying with its terms.
-
-Finally, verification must fit the setting. Arrangements available under one state’s law do not automatically provide credible verification between states. Some verification mechanisms suited to strong treaty verification still require substantial development; access, authority to judge compliance and credible responses to violations also require political agreement. We therefore assess verification packages through their evidential contributions, their demands on the parties and the responses those demands encourage.
-
-Sources: Douglas et al. (2026), [*Pacing the Frontier*](https://pacing.tech/); Harack et al. (2025), [*Verification for International AI Governance*](https://www.oxfordmartin.ox.ac.uk/publications/verification-for-international-ai-governance); Baker et al. (2025), [*Verifying International Agreements on AI*](https://arxiv.org/abs/2507.15916); Koopmanschap and Barten (2026), [*How to Catch a GPU*](https://arxiv.org/abs/2607.22619); Ansari (2026), [*Hardware-Level Governance of AI Compute*](https://arxiv.org/abs/2604.04712); Hatz and Lundgren (2026), [*The Politics of Verification in Frontier AI Governance*](https://arxiv.org/abs/2612.24531).
-
 ### Explore verification mechanisms
 
 The filters connect the pacing rule being checked to the evidence needed to check it. They distinguish which rule a verification mechanism helps verify, which kind of verification objective it establishes, and where in AI development or use it acts.
@@ -131,6 +127,20 @@ The filters connect the pacing rule being checked to the evidence needed to chec
 **Interconnect bandwidth cap.** A limit on how fast AI chips can exchange data, so that training large models becomes impractically slow while existing AI services keep running.
 
 **Cloud workload metering.** Cloud providers check who their customers are and report when a project's use of computing power nears a limit. It is quick to set up, but blind to labs' own data centres.
+
+### Strategic considerations
+
+Verification must give participants reason to keep accepting restraint. Its design therefore turns on both the evidence a verification mechanism can produce and the incentives created by collecting and sharing that evidence. Parties in different positions may value the same arrangement differently: [those ahead may favour rules that preserve their position, while those behind may favour rules that allow them to catch up](https://pacing.tech/#23-actors-and-their-incentives-around-pacing). These interests shape willingness to accept verification and efforts to work around it.
+
+A central difficulty is deciding how much access is enough. Evidence that reassures one party may expose information another considers commercially or strategically valuable. Access for outside assessors can also create opportunities for leaks and espionage. The question is consequently more specific than whether to demand greater transparency: what information is necessary to establish compliance, who needs to receive it, and how can unrelated sensitive information be protected? The answers affect both the strength of the checks and the willingness to participate.
+
+A second difficulty is distinguishing accurate declarations from complete ones. A party may provide convincing evidence about the facilities and activities it declares while leaving relevant activity undeclared. Scrutinising the declared activity more closely does not, by itself, resolve that uncertainty. A verification package must therefore be assessed against all the verification objectives needed to check the rule, including those concerning hidden capacity. Finding that capacity becomes harder as the computing power needed for a violation falls.
+
+Where a pacing rule acts also matters. Physical inputs are comparatively easy to count and describe consistently across participants. Rules on those inputs can consequently be easier to coordinate, but they constrain beneficial activity as well as activity of concern. Evidence about capabilities becomes available later and is harder to standardise. Meanwhile, developers can redirect effort towards routes that a rule leaves available, weakening its effect even while complying with its terms.
+
+Finally, verification must fit the setting. Arrangements available under one state’s law do not automatically provide credible verification between states. Some verification mechanisms suited to strong treaty verification still require substantial development; access, authority to judge compliance and credible responses to violations also require political agreement. We therefore assess verification packages through their evidential contributions, their demands on the parties and the responses those demands encourage.
+
+Sources: Douglas et al. (2026), [*Pacing the Frontier*](https://pacing.tech/); Harack et al. (2025), [*Verification for International AI Governance*](https://www.oxfordmartin.ox.ac.uk/publications/verification-for-international-ai-governance); Baker et al. (2025), [*Verifying International Agreements on AI*](https://arxiv.org/abs/2507.15916); Koopmanschap and Barten (2026), [*How to Catch a GPU*](https://arxiv.org/abs/2607.22619); Ansari (2026), [*Hardware-Level Governance of AI Compute*](https://arxiv.org/abs/2604.04712); Hatz and Lundgren (2026), [*The Politics of Verification in Frontier AI Governance*](https://arxiv.org/abs/2612.24531).
 
 ## 5. Verification package builder
 

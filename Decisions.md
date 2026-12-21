@@ -8,7 +8,7 @@
 
 ### 2026-12-21 — Block prompt added to the proposal workflow; site title, sources and defaults changed
 
-Antilia's decisions. (1) A second prompt (`Block prompt.md`, version 1) drafts a proposal's description, its Table 1 pairs and the centrality of each mechanism; the reading prompt stays frozen at version 6. Tested on the MIRI agreement and We Must Pace the Frontier: passages 39 of 39 and 24 of 25 found; mechanism values 4 of 5 and 5 of 5 the same as the site's. Drafts only; nothing put on the site. (2) Site title is now "Verifying agreements to pace frontier AI"; the appendix gains "Sources"; two proposals are ticked by default; the four key terms in Methodology are glossary terms, not bold; slips in section 03 corrected.
+Antilia's decisions. (1) A second prompt (`Block prompt.md`, version 1) drafts a proposal's description, its Table 1 pairs and the centrality of each mechanism; the reading prompt stays frozen at version 6. Tested on the MIRI agreement and We Must Pace the Frontier: passages 39 of 39 and 24 of 25 found; mechanism values 4 of 5 and 5 of 5 the same as the site's. Drafts only; nothing put on the site. (2) Site title is now "Verifying agreements to pace frontier AI"; the appendix gains "Sources"; two proposals are ticked by default; the four key terms in Methodology are glossary terms, not bold; slips in section 03 corrected. Later the same day: Table 2 uses filled and half-filled marks; in section 04 the mechanisms come before the strategic considerations; the five figures are numbered and titled; the Introduction's last sentence is replaced by her four sentences on strategic considerations.
 
 ### 2026-12-21 — Proposals stored one record each; section 03 rewritten; five kinds of objective kept
 

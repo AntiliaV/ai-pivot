@@ -50,12 +50,11 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 
 **Main page restructured on 21 Dec (Introduction, Methodology, section 03, proposals as records; see `Decisions.md`).** Waiting for her:
 
-- Table 2 (proposals against the seven pacing rules): how to mark "main limit" and "also contains" so that it reads at a glance and scales (filled and half-filled marks proposed in chat on 21 Dec).
-- Section 04: move "Explore verification mechanisms" before "Strategic considerations"? Claude agreed in chat; not done.
-- New site text written by Claude on 21 Dec, to confirm: the glossary definition of "Pacing proposal"; the rewording of the sentence after Table 1; the entries of "Sources".
+- Chain figure (Figure 1): show that strategic considerations (intrusiveness, cost, feasibility) apply to verification mechanisms and verification packages. Three ways proposed in chat on 21 Dec.
 - The opening of "What must be established to verify each rule" still says the split is adapted from Baker et al. and Koopmanschap & Barten, in one sentence; Methodology now gives the longer account.
 - Package page: for Compute cap the card says the package establishes "whether what is declared is accurate" and then lists the same phrase as the principal unresolved issue (two objectives of the same kind, one established, one not). To reword.
-- Block prompt (version 1, tested on two proposals; notes in `Proposal workflow/Runs/`): one passage not found for We Must Pace the Frontier; cloud workload metering for the MIRI agreement is Partial on the site and Option in the run; a trial on a proposal not yet on the site is the real test.
+- Block prompt (version 1, tested on two proposals; notes in `Proposal workflow/Runs/`): one passage not found for We Must Pace the Frontier; cloud workload metering for the MIRI agreement is Partial on the site and Option in the run.
+- **Try the block prompt on a proposal that is not yet on the site** (three reading runs, then the block run). Antilia, 21 Dec: not now.
 
 **New site architecture (Antilia, 18 Dec; `Decisions.md`; rules in section 5 of the design guide).** Stage 1 is built: vocabulary ("verification mechanism" everywhere), section 01 with search, filters and proposals to tick, section 02 with the ranked table and the mechanism explorer, contents list with subsections, stronger underline for defined terms.
 
