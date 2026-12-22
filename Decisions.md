@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-22 — The site shows the scores of the revised method; `Scoring method.md` rewritten to be read on its own
+
+Antilia's decisions. The scores of the round of 22 Dec (five criteria, model's medians, no human check, method not yet agreed by the group) replace the earlier scores on the site, so that Ernest sees what the procedure produces; "How we score" says how they are made and that they are unchecked. `Scoring method.md` keeps both methods; Part 2 now stands alone, with terms, a worked example and what is unchecked; setting, scales and rules of use unchanged. Touched: `Website text.md`, site data, pages, validator, self-checks, `scoring.py` (new step `site`), guide section 13.
+
 ### 2026-12-22 — Public READMEs carry nothing dated; the scoring review is not published
 
 Antilia's decisions. The READMEs of the public repository stay general introductions: no dated status and no account of which run happened when; an exception needs her agreement. The status paragraph was removed from `method/README.md` and its section on the model cut to one line. `Scoring criteria in other projects (review).md` was removed from the public repository as not helpful there; it stays in the drafting folder. It had been public since about 14:00 that day, and it remains in the repository's history.

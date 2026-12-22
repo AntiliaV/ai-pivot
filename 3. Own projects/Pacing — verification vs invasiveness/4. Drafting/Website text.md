@@ -1,6 +1,6 @@
 # Website text
 
-*The wording shown on the pacing explorer website. Scores and stances come from the "Step 1" table of each background mapping; sources come from each mapping's "Sources" list. Edit the text here, not in the site's code.*
+*The wording shown on the pacing explorer website. Scores, their justifications and their confidence come from the scoring round in force (`Scoring/Rounds/`, the file `Scores for the site.json`; the method is in `Scoring method.md`, Part 2). Stances come from the "Step 1" table of each background mapping; sources come from each mapping's "Sources" list. Edit the text here, not in the site's code.*
 
 ## Site title
 
@@ -639,20 +639,25 @@ Thresholds and counting rules are easy to update, and metering can be lifted wit
 
 ### How we score
 
-We score each verification mechanism on six criteria, shown on five-point meters (dots for what a mechanism achieves, squares for what it costs). A verification mechanism does not itself slow AI development; what matters is whether the pacing rule it lets us check would slow it if fully respected. "Relevance to pacing" therefore asks how many routes to more capable AI the verified rule would close. We distinguish four routes: more computing power for training, better algorithms, more training after the main run, and better ways of drawing out what a model can already do.
+We score each verification mechanism on the criteria below, shown on five-point meters (dots for what a mechanism achieves, squares for what it costs). Every score answers the same question: how does the mechanism perform as part of verifying an agreement between states to pace frontier AI development, where each state applies the mechanism on its own territory and the other parties must be able to rely on the result? What a mechanism can establish is not scored: it is recorded as the verification objectives the mechanism establishes or supports.
 
-| Shown as | What 1 means | What 5 means |
-|------------------------|------------------------|------------------------|
-| Relevance to pacing | What it verifies has little bearing on how fast AI develops | Verifies rules that close most routes, with little room to get around them |
-| Reaches the right actors | Reaches few relevant actors, or mainly hits beneficial work | Reaches nearly all relevant actors, with little spillover |
-| Detects violations | Violations mostly go undetected | Violations are detected quickly; enforcement is credible or automatic |
-| Holds up over time | Breaks when circumstances change; hard to lift | Adapts by design; can be lifted without leaving spare capacity ready to use |
-| Burden on government | Light reporting on records firms already keep | A standing international inspectorate, or new hardware standards |
-| Invasiveness for AI labs | Negligible effort; reveals nothing proprietary | Major disruption, deep access to secrets, or others can stop labs' chips |
+| Shown as | 1 | 2 | 3 | 4 | 5 |
+|----|----|----|----|----|----|
+| Spares beneficial work | Hits mainly beneficial work | Hits beneficial work about as much as the activity the rule aims at | Some spillover onto beneficial work | Spillover limited to work that closely resembles the activity the rule aims at | Little spillover |
+| Detects violations | Violations mostly undetectable | Detectable only from the violator's own reports, or too late to act on | Detectable for declared or large activity; blind to undeclared activity | Detected with confidence for declared activity, in time to act; some evidence on undeclared activity | Detected quickly and with confidence; enforcement credible or automatic |
+| Holds up over time | Breaks when circumstances shift; hard to lift | Works now but rests on a fixed parameter that is already moving (for example a compute threshold), with no way to revise it | Degrades gracefully but needs active revision | Stays useful if the compute needed for a violation falls tenfold, or has a built-in way to be revised; lifting it takes some unwinding | Adapts by design; can be lifted without an overhang |
+| Burden on government | Light reporting on records firms already keep | New records or reports from firms, handled by an existing body | A new body plus periodic audits | National bodies plus a shared international function (common standards, exchange of data, occasional joint checks) | A standing international inspectorate or new hardware standards |
+| Invasiveness for AI labs | Self-report: the lab declares, and nobody checks on its premises or systems | Records held by another firm, or monitoring from outside the lab | On-site inspection of declared facilities, at intervals | Continuous observation, or mechanisms built into the lab's hardware | As 4, and another party can stop or limit the lab's chips |
+
+**Two rules.** The score for detecting violations is given for the easiest of the mechanism's failure scenarios and not for the typical case, since a mechanism is only as reliable as its easiest way round; the scenario is named with the score. The score for invasiveness moves one level up when what is disclosed is among an AI lab's most sensitive assets in readable form (model weights, code or training data), and one level down when a privacy-preserving technique limits disclosure to the answer on compliance.
+
+**How a score is produced.** The scores are produced by an AI model which follows a written procedure, fixed before any score is given. For each mechanism, a first run of the model copies, word for word, the passages of the mechanism's page and of its sources that bear on each criterion, and a script confirms that every passage appears in its source. Five separate runs then score the mechanism from these passages alone, without seeing each other's answers, the scores of other mechanisms or any earlier score. The score shown is the middle one of the five, and the explanation shown with it is that of the first run which gave that score. Confidence is high when the five runs gave the same score, medium when they were within one level of each other, and low otherwise.
+
+**What has been checked.** In the procedure, one of the authors then checks every score against the passages. The scores shown have not yet had this check. While agreement between runs shows that the model is consistent, it does not show that the model is right, and each score should therefore be read as a model's reading of the sources. The full method, the prompts and the record of every run are in [the method folder of the site's repository](https://github.com/AntiliaV/verifying-pacing-agreements/tree/main/method).
 
 **Expected behaviours.** For four actors (AI labs, chip and cloud firms, a leading state, a trailing state), we state whether we expect them to *cooperate*, *circumvent* (comply on paper while evading in practice) or *undermine* (work to weaken the rule).
 
-**Our classifications.** In the table of the verification mechanisms most core to the proposals, mechanisms are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the mechanism with more Core entries. The scores, the values each proposal is given in the filters, the routes to more capable AI that each mechanism reaches, what each mechanism requires, what each mechanism asks of each party and what each mechanism establishes for each pacing rule are our reading of the proposals and of the sources listed on each mechanism's page.
+**Our classifications.** In the table of the verification mechanisms most core to the proposals, mechanisms are ranked by a weighted count (Core = 1, Partial = 0.5, Option = 0.2), with ties going to the mechanism with more Core entries. The values each proposal is given in the filters, the routes to more capable AI that each mechanism reaches, what each mechanism requires, what each mechanism asks of each party and what each mechanism establishes for each pacing rule are our reading of the proposals and of the sources listed on each mechanism's page.
 
 ### Glossary
 
@@ -673,6 +678,7 @@ We score each verification mechanism on six criteria, shown on five-point meters
 - **Firmware:** Low-level software built into a hardware device.
 - **Tamper-evidence:** Features, such as seals, that show whether a device has been opened or interfered with.
 - **Leading and trailing states:** A leading state is ahead in frontier AI, while a trailing state is behind and trying to catch up.
+- **Overhang:** Spare capacity to train AI that builds up while a limit is in force, for example chips that keep being made, and that can be used at once when the limit is lifted.
 - **Route to capability:** One of the ways AI becomes more capable: more computing power, better algorithms, more training after the main run, or better ways of drawing out what a model can already do.
 - **AI safety institute:** A government body that tests AI models, such as the UK AI Security Institute.
 - **Bandwidth:** How fast data can move between chips.

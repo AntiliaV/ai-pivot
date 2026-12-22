@@ -15,7 +15,7 @@
 3. **Do not say what is not covered.** The site describes what it contains. Gaps are recorded in the trackers, not shown to readers.
 4. **No hard-coded counts.** Write "the mechanisms", "the proposals", not "five mechanisms". Avoid "the first two … the remaining three". The exception is a count that belongs to the thing described (Amodei's five principles; five-point meters).
 5. **Plain language, short sentences; mechanisms spelled out.** As in the rest of Antilia's writing. Prefer "the ledger counts chips, so a cap on chips can be checked" to "the ledger enables compute governance".
-6. **Every sentence has a source.** Site text is copied from `Website text.md`; scores and justifications from the background mappings. The validator fails otherwise. Change the drafting file first, then the data.
+6. **Every sentence has a source.** Site text is copied from `Website text.md`; scores and their justifications from the scoring round in force (section 13); stances and sources from the background mappings. The validator fails otherwise. Change the drafting file first, then the data.
 7. **Her text is her text.** Wording Antilia supplies (the executive summary) is kept verbatim; slips are listed for her, never corrected unasked.
 8. **Neutral voice.** "We" for the authors; never "you" to the reader, except in the three policy questions, which are the reader's own words.
 
@@ -36,7 +36,7 @@
 13. **One font family for body text and interface** (the sans-serif stack), the serif for the title and section headings only (the introduction's first paragraph is in the body font like the rest: Antilia, 19 Dec 2026). Tables, captions, legends, cards and the package builder are all sans-serif.
 14. **A subsection follows one pattern:** bold heading (h3), at most one sentence of setup, then the caption and the table or figure, then at most one paragraph of what stands out. The proposals list is the exception: collapsible entries with an "Expand all" control.
 15. **Tables:** shaded header row; the first column sticky when the table scrolls sideways; wide tables scroll inside the page with the hint "Scroll →"; mechanism names link to the mechanism's page.
-16. **Scores** are shown as five-point meters with a word (Low … High, Light … Heavy), never as bare numbers; clicking a meter opens its justification and the rubric row it was scored against.
+16. **Scores** are shown as five-point meters with a word (Low … High, Light … Heavy), never as bare numbers; clicking a meter opens its justification, the failure scenario it was scored on (for detecting violations), the definition of the level scored and the confidence (section 13).
 17. **Defined terms** are marked with a dotted underline and explained on hover or tap; the glossary is the single list of them.
 18. **The package page** keeps this order: the mechanisms (chain and cards); the list for adding or removing mechanisms by hand; what this package establishes; what these choices cost (only when something is lost); why this package; who would work around it (by actor, with reasons); what it asks for; blind spots (routes only); how this was worked out (collapsed, and left out when the mechanisms were picked by hand); copy as text. Its choices (rules, the proposal they stand for, limits, conditions, priorities, mechanisms picked by hand) travel in the address, nothing is stored in the browser.
 19. **Appendix** blocks ("How we score", "Glossary") are collapsed by default and open for printing.
@@ -50,7 +50,7 @@
 
 ## 4. Process
 
-- Text lives in `Website text.md`; scores in the background mappings; everything else is the repository's data files. Change the source, copy to the data, run `python3 mechanisms/validate_data.py` and `node js/builder.tests.js`, look at the pages, commit. Antilia pushes.
+- Text lives in `Website text.md`; scores in the scoring round in force (section 13); stances and sources in the background mappings; everything else is the repository's data files. Change the source, copy to the data, run `python3 mechanisms/validate_data.py` and `node js/builder.tests.js`, look at the pages, commit. Antilia pushes.
 - The tables of what must be established for each rule (section 6 of `Website text.md`) are the only place that says which mechanisms bear on a rule. The rules table in the drafting file has three columns (rule, meaning, proposals); nothing about mechanisms is written there.
 - Classifications (the rules table, chart positions, routes, Core/Partial/Option cells) are judgement calls. Make them, mark nothing in the body, record them in the appendix line, and list them in `Backlog.md` for Antilia and Ernest to check.
 - Before a change that touches more than one section, re-read this guide.
@@ -154,3 +154,12 @@
 6. **Not published:** `Scoring criteria in other projects (review).md`. Antilia had it removed from the public repository on 22 Dec as not helpful there; the script refuses to copy it.
 7. **The READMEs of the public repository stay general introductions** (Antilia, 22 Dec). Nothing dated goes into `README.md` or `method/README.md`: no status as of a day, no account of which round or run happened when, no "so far". An exception needs her agreement first. In `method/README.md` the model is described in one line: the default model is Claude Opus, and the versions used. The same goes for wording that goes stale without a date: no prompt version numbers and no count of what has been tried. The README has no section on what happens when a prompt, the scales or the model changes; the procedure documents say it.
 
+## 13. Scores come from the scoring rounds (22 December 2026)
+
+1. **What the site shows.** At Antilia's request (22 Dec), the scores are those of the scoring round of 22 December, made under the revised method (`Scoring method.md`, Part 2), before the human check and before the group has agreed the method. The earlier scores stay in the background mappings.
+2. **The chain.** `python3 Scoring/scoring.py site Rounds/<date>` writes that round's `Scores for the site.json` (level, confidence, published justification, failure scenario; the human changes once the check is made). The site's data copies it (`scores` of each mechanism; `scoring` names the round), and the validator fails on any difference, and on any difference between the key under "How we score" and the round's scales. A score is never changed by hand.
+3. **Criteria and labels.** Five criteria: "Spares beneficial work" (the method's Targeting; label chosen by Claude, for Antilia to confirm), "Detects violations", "Holds up over time", "Burden on government", "Invasiveness for AI labs". "Relevance to pacing" and "Reaches the right actors" are gone.
+4. **The justifications are the model's sentences**, shown as the run wrote them, without the references to passages. They are not edited to the site's vocabulary.
+5. **"How we score"** holds, in order: what is scored and the setting; the key (each criterion with its five levels, word for word from the round's scales, as a numbered list); the two rules; how a score is produced; what has been checked; expected behaviours. The sentence "The scores shown have not yet had this check" is changed when the human check is made.
+6. **Glossary:** "Overhang" was added, because the scale for holding up over time uses the word.
+7. **The self-checks** no longer depend on the scores for the rules about supporting measures and limits: those checks use copies of the data with the scores they need set in the check itself.
