@@ -20,7 +20,7 @@ This site develops one part of the research agenda in [*Pacing the Frontier*](ht
 
 ## 2. Methodology
 
-We examine this problem by connecting pacing proposals to the practical requirements of checking them.
+The analysis proceeds in four steps, one for each arrow of Figure 1: from pacing proposals to pacing rules, from pacing rules to verification objectives, from verification objectives to verification mechanisms, and from verification mechanisms to a verification package.
 
 ### Pacing proposal → pacing rules
 

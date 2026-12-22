@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-22 — Revised scoring method run on all five mechanisms (trial; nothing changed on the site)
+
+Antilia asked for the draft method to be run on the four mechanisms it had not been tried on. Done as the round of 22 December: four new evidence sheets (235 passages, all found word for word), 25 scoring runs, none flagged. Every run reported its model as `claude-opus-5-6`, where the method names Opus 5.5, so the ledger was scored again too; its robustness came out at 3, against 4 on 20 December. `scoring.py` now makes the prompts itself, and both scripts' passage check ignores a dash that ends a line. Still open: the human check, the group's agreement, and which model the method fixes.
+
 ### 2026-12-21 — Block prompt added to the proposal workflow; site title, sources and defaults changed
 
 Antilia's decisions. (1) A second prompt (`Block prompt.md`, version 1) drafts a proposal's description, its Table 1 pairs and the centrality of each mechanism; the reading prompt stays frozen at version 6. Tested on the MIRI agreement and We Must Pace the Frontier: passages 39 of 39 and 24 of 25 found; mechanism values 4 of 5 and 5 of 5 the same as the site's. Drafts only; nothing put on the site. (2) Site title is now "Verifying agreements to pace frontier AI"; the appendix gains "Sources"; two proposals are ticked by default; the four key terms in Methodology are glossary terms, not bold; slips in section 03 corrected. Later the same day: Table 2 uses filled and half-filled marks; in section 04 the mechanisms come before the strategic considerations; the five figures are numbered and titled; the Introduction's last sentence is replaced by her four sentences on strategic considerations.

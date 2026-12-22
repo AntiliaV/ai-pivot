@@ -5,7 +5,10 @@ The procedure is in "../Scoring method.md" (draft revision, section 4). This scr
 what needs no judgement:
 
   python3 scoring.py new-round 2026-12-20        make Rounds/2026-12-20/ with the scales and prompts as used
+  python3 scoring.py prepare Rounds/2026-12-20 ledger TEXTDIR   write the mechanism's sources as text into TEXTDIR and fill the evidence prompt
+                                                 (the sources of each mechanism are listed in "Source files.json")
   python3 scoring.py check-quotes SHEET.json     confirm every passage of an evidence sheet is in its source file
+  python3 scoring.py run-prompt Rounds/2026-12-20 ledger        fill the scoring-run prompt from the frozen evidence sheet
   python3 scoring.py combine Rounds/2026-12-20   combine the runs (median, confidence, flags) and build the page for the human check
   python3 scoring.py apply-check Rounds/2026-12-20 "Human check (2026-12-20).json"   write the final table
   python3 scoring.py demo                        build "Check tool/Check scores (demo).html" from invented data
@@ -61,6 +64,99 @@ def new_round(name):
     print("Made %s. Next: put the frozen evidence sheets in evidence/, the runs in runs/, then run combine." % folder)
 
 
+MARKER = "===== page %d ====="
+PER_CRITERION = 12
+
+
+def scales_text(scales):
+    out = []
+    for c in scales["criteria"]:
+        out.append("**%s** (id: `%s`; 5 is the %s)" % (c["name"], c["id"], "heaviest" if c.get("reverse") else "best"))
+        out += ["- Level %d: %s" % (i + 1, level) for i, level in enumerate(c["levels"])]
+        out.append("")
+    return "\n".join(out).strip()
+
+
+def mechanism_page(name):
+    """A mechanism's page in Website text.md, without its tables (so that no score is visible)."""
+    text = WEBSITE_TEXT.read_text(encoding="utf-8")
+    start = text.index("## Mechanism pages")
+    at = text.index("### %s\n" % name, start)
+    end = re.search(r"^##+ ", text[at + 4:], flags=re.M)
+    body = text[at:at + 4 + end.start()] if end else text[at:]
+    return "\n".join(l for l in body.splitlines() if not l.startswith("|"))
+
+
+def one_liners():
+    """Each mechanism's one-paragraph description, from "Explore verification mechanisms"."""
+    text = WEBSITE_TEXT.read_text(encoding="utf-8")
+    start = text.index("### Explore verification mechanisms")
+    return re.findall(r"(?m)^\*\*(.+?)\.\*\* (.+)$", text[start:text.index("\n## ", start)])
+
+
+def prepare(folder, mechanism, text_dir):
+    """Write a mechanism's sources as text (a marker at the start of each page) into text_dir, and
+    the evidence prompt, filled in, into the round's folder."""
+    folder = Path(folder)
+    entry = json.loads((HERE / "Source files.json").read_text(encoding="utf-8"))[mechanism]
+    scales = json.loads((folder / "scales.json").read_text(encoding="utf-8"))
+    target = Path(text_dir).resolve() / mechanism / "sources"
+    target.mkdir(parents=True, exist_ok=True)
+    (target / (WEBSITE_TEXT.name + ".txt")).write_text(mechanism_page(entry["name"]), encoding="utf-8")
+    listed = ["- %s (named \"%s\" in your answer; give the section as \"where\")" % (target / (WEBSITE_TEXT.name + ".txt"), WEBSITE_TEXT.name)]
+    for name in entry["files"]:
+        text = source_text(name)
+        if text is None:
+            sys.exit("No file named %s under %s" % (name, INPUTS))
+        pages = text.split("\f") if "\f" in text else [text]
+        body = "\n".join((MARKER % (i + 1)) + "\n" + page for i, page in enumerate(pages) if page.strip()) if len(pages) > 1 else text
+        (target / (name.replace("/", "-") + ".txt")).write_text(body, encoding="utf-8")
+        listed.append("- %s (named \"%s\" in your answer)" % (target / (name.replace("/", "-") + ".txt"), name))
+    full = (HERE / "Prompts.md").read_text(encoding="utf-8")
+    prompt = full[full.index("You are preparing evidence"):full.index("## B. Scoring run")].strip()
+    others = "\n".join("- %s: %s" % (n, d) for n, d in one_liners() if n != entry["name"])
+    for key, value in [("{mechanism name}", entry["name"]), ("{mechanism id}", mechanism), ("{inputs folder}", str(target)),
+                       ("{the five scales, copied from scales.json}", scales_text(scales)),
+                       ("{the other mechanisms, each with its one-line description}", others)]:
+        prompt = prompt.replace(key, value)
+    prompt += ("\n\nThe files, as text. The mechanism's page comes first; the others are its sources, each with a marker line at the start of every page "
+               "(the marker is not part of the text; use its number for \"where\"):\n\n" + "\n".join(listed)
+               + "\n\nGive at most %d passages for each criterion: where there are more, keep those that bear most directly on the wording of the levels, in both directions. "
+                 "Use each criterion's id, as given in brackets above, in \"criterion\"." % PER_CRITERION)
+    (folder / ("Evidence prompt as given (%s).md" % mechanism)).write_text(prompt, encoding="utf-8")
+    print("Wrote the evidence prompt for %s and %d source files as text in %s." % (entry["name"], len(entry["files"]) + 1, target))
+
+
+def run_prompt(folder, mechanism):
+    """Fill the scoring-run prompt for a mechanism from its frozen evidence sheet."""
+    folder = Path(folder)
+    sheet = json.loads((folder / "evidence" / (mechanism + ".json")).read_text(encoding="utf-8"))
+    scales = json.loads((folder / "scales.json").read_text(encoding="utf-8"))
+    full = (HERE / "Prompts.md").read_text(encoding="utf-8")
+    prompt = full[full.index("You are one of several scorers"):]
+    prompt = prompt[:prompt.index("Return only this, as JSON:")]
+    lines = []
+    for c in scales["criteria"]:
+        lines.append("Filed under %s:\n" % c["name"])
+        for p in sheet["passages"]:
+            if p["criterion"] == c["id"]:
+                also = " [also about: %s]" % p["also_about"] if p.get("also_about") else ""
+                lines.append("- %s (%s, %s)%s: \u201c%s\u201d" % (p["id"], p["file"], p.get("where", ""), also, " ".join(p["quote"].split())))
+        lines.append("")
+    for key, value in [("{the setting sentence, copied from scales.json}", "> " + scales["setting"]),
+                       ("{the five scales, copied from scales.json}", scales_text(scales)),
+                       ("{the two rules of use, copied from scales.json}", "\n".join("- " + r for r in scales["rules"])),
+                       ("{mechanism name}", sheet["name"]), ("{the passages of the frozen evidence sheet}", "\n".join(lines).strip())]:
+        prompt = prompt.replace(key, value)
+    ids = ", ".join(c["id"] for c in scales["criteria"])
+    prompt += ('Return only this, as JSON, and make sure it is valid JSON (no comma before a closing brace):\n\n'
+               '{"mechanism": "%s", "run": RUN_NUMBER, "model": "<the exact model name you are running as, if you know it, otherwise \\"unknown\\">", "scores": {\n'
+               '  "<criterion id>": {"level": 3, "passages": ["P1", "P4"], "justification": "...", "scenario": "..."}\n}}\n\n'
+               'Use "level": null when you cannot score a criterion. Leave out "scenario" except for verifiability. The five criterion ids are: %s.\n' % (mechanism, ids))
+    (folder / ("Run prompt as given (%s).md" % mechanism)).write_text(prompt, encoding="utf-8")
+    print("Wrote the run prompt for %s (%d passages)." % (sheet["name"], len(sheet["passages"])))
+
+
 def source_text(name):
     """The text of a source file, found by name under the project's inputs (or the site's text)."""
     if name == WEBSITE_TEXT.name:
@@ -95,7 +191,9 @@ def check_quotes(sheet_path):
             cache[p["file"]] = None if text is None else squash(text)
         if cache[p["file"]] is None:
             print("NO FILE   %s: %s" % (p["id"], p["file"])); missing += 1
-        elif squash(p["quote"]) not in cache[p["file"]]:
+        elif squash(p["quote"]) not in cache[p["file"]] and squash(p["quote"]).replace("-", "") not in cache[p["file"]].replace("-", ""):
+            # The second test ignores dashes: a dash that ends a line in the source is dropped by squash
+            # as if it were a line-end hyphen, while the same dash inside a copied passage is kept.
             print("NOT FOUND %s in %s: %s..." % (p["id"], p["file"], p["quote"][:70])); missing += 1
     print("%d of %d passages found word for word." % (len(sheet["passages"]) - missing, len(sheet["passages"])))
     return missing == 0
@@ -181,6 +279,8 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     if args[:1] == ["new-round"] and len(args) == 2: new_round(args[1])
     elif args[:1] == ["check-quotes"] and len(args) == 2: sys.exit(0 if check_quotes(args[1]) else 1)
+    elif args[:1] == ["prepare"] and len(args) == 4: prepare(args[1], args[2], args[3])
+    elif args[:1] == ["run-prompt"] and len(args) == 3: run_prompt(args[1], args[2])
     elif args[:1] == ["combine"] and len(args) == 2: combine(args[1])
     elif args[:1] == ["apply-check"] and len(args) == 3: apply_check(args[1], args[2])
     elif args == ["demo"]: demo()

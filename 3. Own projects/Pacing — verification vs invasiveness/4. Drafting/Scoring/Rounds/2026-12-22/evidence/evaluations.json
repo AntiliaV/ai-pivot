@@ -1,0 +1,429 @@
+{
+  "mechanism": "evaluations",
+  "name": "Independent capability evaluation",
+  "prepared": "2026-12-22",
+  "model": "as reported by the run: claude-opus-5-6",
+  "passages": [
+    {
+      "id": "P1",
+      "criterion": "targeting",
+      "quote": "Evaluations are the best-targeted mechanism, as they restrict only models with dangerous capabilities.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Under ideal conditions"
+    },
+    {
+      "id": "P2",
+      "criterion": "targeting",
+      "quote": "Evaluations are the only mechanism here that measures capability itself rather than computing power. Under ideal conditions, they therefore catch gains from every route, whether these come from more computing power, better algorithms, more training after the main run, or better ways of drawing out what a model can do.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Under ideal conditions"
+    },
+    {
+      "id": "P3",
+      "criterion": "targeting",
+      "quote": "The quality of evaluations and safeguards will greatly affect the rates of false positives and negatives, and thereby influence the magnitudes of the economic effects on different actors.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "5.7 Case B: Restricting access to dangerous biological capabilities"
+    },
+    {
+      "id": "P4",
+      "criterion": "targeting",
+      "quote": "Difficulties again arise with what to do about non-covered actors, though in the case of narrow restrictions on usage compliance may be less costly for model providers than with broad restrictions, since the majority of their customers might see limited gains from access to these capabilities anyway, and exceptions could plausibly be tailored for legitimate cases.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "3.5 Case B: Restricting access to dangerous biological capabilities"
+    },
+    {
+      "id": "P5",
+      "criterion": "targeting",
+      "quote": "That said, the correspondence between evaluations and real-world risks can be quite fraught and hard to predict : the jaggedness of AI capabilities means that individual evaluation performance often corresponds poorly to behavior on tasks in the wild.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "4.1. Before pacing"
+    },
+    {
+      "id": "P6",
+      "criterion": "targeting",
+      "quote": "According to Righetti, a model that ‘fails’ an evaluation for a dangerous capability is likely to be safe (in relation to the associated risk), but a model that ‘passes’ the same evaluation is not necessarily dangerous.47 For example, a model that can answer questions about biology cannot necessarily help a non-expert create a bioweapon.",
+      "file": "2503.18956v1.pdf",
+      "where": "p. 11"
+    },
+    {
+      "id": "P7",
+      "criterion": "targeting",
+      "quote": "In an international AI race context, evaluations of another country’s AI systems could reduce race dynamics by building trust that all parties are following agreements to move slowly; they are a more direct measure of AI capabilities progress than compute thresholds (see Story 1 in the appendix for motivation).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 39"
+    },
+    {
+      "id": "P8",
+      "criterion": "targeting",
+      "quote": "Broadly speaking, I am most enthusiastic about pacing based on what a given frontier AI system can do, and how safe we observe it to be. For example, one possible scheme might be a series of “checkpoints”: if models have capability X, then they need to be accompanied by certifications of alignment properties Y and Z — such as some combination of evaluations, interpretability analyses, and audits of training environments — which demonstrate their alignment properties.",
+      "file": "Dario Amodei — We Must Pace the Frontier.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P9",
+      "criterion": "targeting",
+      "quote": "Once embedded evaluators are operating within a critical mass of US AI companies, then verifiable pacing becomes more viable. In particular, it becomes possible to pace based on detailed properties of models or training pipelines.",
+      "file": "Dario Amodei — We Must Pace the Frontier.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P10",
+      "criterion": "targeting",
+      "quote": "We would prefer to limit training based on the capabilities of the trained system. But no one has the technical ability to confidently predict what a new AI will or won’t be able to do before it is trained. Computational resources are an available proxy.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 24"
+    },
+    {
+      "id": "P11",
+      "criterion": "targeting",
+      "quote": "We envision CTB reviews that also involve capability evaluations to make sure AIs aren’t getting dangerously capable in specific domains. They could also look at the training data to ensure AIs aren’t being trained for specifically dangerous tasks (like automating AI research), or to test for unexpected AI behavior.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 45"
+    },
+    {
+      "id": "P12",
+      "criterion": "targeting",
+      "quote": "Under the RSP framework, AI development should be allowed to continue until auditors have clear evidence that models already possess dangerous capabilities.",
+      "file": "2310.20563v2.pdf",
+      "where": "p. 5"
+    },
+    {
+      "id": "P13",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "However, they only act at the gate, and only on models that labs submit, missing models that are never submitted, models used only inside labs, and risks for which nobody has written a test.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Under ideal conditions"
+    },
+    {
+      "id": "P14",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "The lab submits a weaker version or setup (fewer mechanisms, less supporting software), or changes the model after approval. Proving that the tested model is the one in use is the hardest problem; proposed fixes include matching a digital fingerprint of the model's weights and running models on secure hardware.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Failure scenarios"
+    },
+    {
+      "id": "P15",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Labs keep training, or use a model internally, without submitting it; catching this requires the mechanisms that track computing power.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Failure scenarios"
+    },
+    {
+      "id": "P16",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Furthermore, evaluations can generally only set a lower bound on capability, because of the challenges of elicitation and the risk that models alter their behavior in response to recognizing they are being evaluated.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "4.1. Before pacing"
+    },
+    {
+      "id": "P17",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Currently, external evaluations rely almost entirely on trust that AI developers are not acting adversarially. Given that the present threat model and international verification context involve a substantial departure from this assumption, significant changes are needed.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 41"
+    },
+    {
+      "id": "P18",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Existing problems include: Evaluators may not be able to elicit the highest level of capability that could occur in deployment, e.g., due to lack of evaluation resources or access (Casper et al., 2024; METR, 2024), undiscovered capability elicitation techniques (Davidson et al., 2023), or either model developers or models themselves purposefully underperforming (Greenblatt, Roger, et al., 2024; Weij et al., 2024).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 41"
+    },
+    {
+      "id": "P19",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "It is also impossible to anticipate all the scenarios in which AI could cause harm, and all the dangerous capabilities that could enable those scenarios.44 Therefore, evaluations cannot provide total confidence in a model’s safety—nor do researchers claim they can. As the UK AISI has stated, evaluations cannot currently ‘act as a ”certification” function (i.e., provide confident assurances that a particular system is ”safe”).’",
+      "file": "2503.18956v1.pdf",
+      "where": "p. 10"
+    },
+    {
+      "id": "P20",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Embedded evaluators can check at the level of nuts and bolts whether an AI company is actually following the training, deployment, operational, and safeguards practices they claim to be following. Any pacing commitments will inevitably involve a lot of ambiguity, judgement calls, and “letter of the law vs spirit of the law”, and it seems vital to have a neutral third party who can actually see the details.",
+      "file": "Dario Amodei — We Must Pace the Frontier.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P21",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "This approach relies on having an exhaustive list of scenarios, an exhaustive list of dangerous capabilities, and an exhaustive set of evaluations that can track those capabilities with proven accuracy. None of these exist. Neither experts nor RSP proposals have concrete or comprehensive lists of dangerous scenarios, exhaustive lists of dangerous capabilities, or reliable evaluations for those capabilities.",
+      "file": "2310.20563v2.pdf",
+      "where": "p. 6"
+    },
+    {
+      "id": "P22",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "(e) In the event that monitoring indicates worrisome AI capabilities or behaviors, the CTB can issue an order to pause a training run or class of training runs until it deems it safe for the training run to proceed.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 23"
+    },
+    {
+      "id": "P23",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "For workloads that consist of final training runs there can be an extra step that involves running evaluations that also get verified for correctness, and then final model approval for release leads to the model weights being downloaded from the opaque internal database and transported to the inference-only clusters.",
+      "file": "Verification Plan - AI 2040 Plan A.pdf",
+      "where": "p. 2"
+    },
+    {
+      "id": "P24",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Existing methods of evaluating models are imperfect and could misestimate critical safety-relevant properties, leading to a false sense of security regarding whitelisted models.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 145"
+    },
+    {
+      "id": "P25",
+      "criterion": "regulatory-burden",
+      "quote": "Governments need accredited evaluators (today, national AI safety institutes and some private auditors), with scarce experts and secure facilities for testing models without exposing them. They must also set thresholds and decision rules in advance – including what happens when results are inconclusive – and agree to recognise each other's results.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Regulatory burden"
+    },
+    {
+      "id": "P26",
+      "criterion": "regulatory-burden",
+      "quote": "Testing capacity must keep up with the pace of frontier releases, and regional institutes could serve states without their own.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Regulatory burden"
+    },
+    {
+      "id": "P27",
+      "criterion": "regulatory-burden",
+      "quote": "Testing also requires scarce experts, while frontier models are released every few months.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Under ideal conditions"
+    },
+    {
+      "id": "P28",
+      "criterion": "regulatory-burden",
+      "quote": "Under an international agreement, AISIs would likely need to be able to mutually recognise each other’s evaluation results. As Ziosi and others explain, this is because AISIs may only be able to conduct evaluations requiring high levels of model access and security clearance on models developed in their jurisdiction.",
+      "file": "2503.18956v1.pdf",
+      "where": "p. 20"
+    },
+    {
+      "id": "P29",
+      "criterion": "regulatory-burden",
+      "quote": "They also recommend establishing ‘regional AISIs’ to support states that lack AISIs or the expertise and resources necessary for auditing.",
+      "file": "2503.18956v1.pdf",
+      "where": "p. 20"
+    },
+    {
+      "id": "P30",
+      "criterion": "regulatory-burden",
+      "quote": "The joint testing of Anthropic and OpenAI’s models by the UK and US AISIs demonstrates the viability of third-party audits by public bodies and information sharing among international AISIs.",
+      "file": "2503.18956v1.pdf",
+      "where": "p. 24"
+    },
+    {
+      "id": "P31",
+      "criterion": "regulatory-burden",
+      "quote": "Coordination: The control surface here is less widely legible than in the compute cap example, and relies upon the existence of a trustworthy evaluator with sufficient expertise to make determinations. Participating governments would need to agree on evaluation standards, and recognize qualified evaluators.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "3.5 Case B: Restricting access to dangerous biological capabilities"
+    },
+    {
+      "id": "P32",
+      "criterion": "regulatory-burden",
+      "quote": "They may have to document all training runs, run intense evaluations at each checkpoint, host auditors, and await legal review for deployments. This is both a burden and a source of a potential moat: the fixed cost of establishing such a function is a barrier to new entrants.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "5.1. Covered developers"
+    },
+    {
+      "id": "P33",
+      "criterion": "regulatory-burden",
+      "quote": "Evaluations are conducted at CTB facilities or monitored CCCs, by CTB officials. Officials from Parties to the Agreement may be informed which tests are conducted, and the CTB may provide a summary of the test results. Parties will not gain access to AI models they did not train, except when granted access by the model owner, and the CTB will take steps to ensure the security of sensitive information.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 45"
+    },
+    {
+      "id": "P34",
+      "criterion": "regulatory-burden",
+      "quote": "Concretely, we could have a system where the US and Chinese regulators each pick third-party risk assessors who periodically evaluate companies and assess the level of extreme risk (or precursors to extreme risk) over that period. The regu‐lators would decide on risk thresholds for what is allowed.",
+      "file": "AI-2040.pdf",
+      "where": "p. 56"
+    },
+    {
+      "id": "P35",
+      "criterion": "regulatory-burden",
+      "quote": "If there are irreparable vulnerabilities in existing AI hardware, it could take multiple years before the seemingly simple guarantees necessary for authentic model evaluations—the correct model is evaluated, and sensitive information is not leaked—can be achieved with high confidence.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 41"
+    },
+    {
+      "id": "P36",
+      "criterion": "regulatory-burden",
+      "quote": "I believe all frontier labs should partner with government to formalize the idea of permanent embedded evaluators to better prevent and document internal alignment incidents like those that have occurred in the last few months, and to implement regulation focused on keeping capabilities in balance with safety.",
+      "file": "Dario Amodei — We Must Pace the Frontier.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P37",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Tests can be updated quickly, and a gate can be lifted model by model. However, the science remains immature, test questions leak into training data, and confidence in the results weakens precisely as models become more capable.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Failure scenarios"
+    },
+    {
+      "id": "P38",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Under ideal conditions, they therefore catch gains from every route, whether these come from more computing power, better algorithms, more training after the main run, or better ways of drawing out what a model can do. Used as a gate (e.g. \"no release or further training above this threshold\"), they act directly on what pacing is ultimately concerned with.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Under ideal conditions"
+    },
+    {
+      "id": "P39",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Evaluators lack time, access or experts, or are captured by the labs they test. In turn, thresholds become targets that labs train their models to pass.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Failure scenarios"
+    },
+    {
+      "id": "P40",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Yet dangerous capability evaluations fail to address unknown failure modes.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 3"
+    },
+    {
+      "id": "P41",
+      "criterion": "robustness-and-flexibility",
+      "quote": "The threshold can be adjusted when a model reaches a given level of performance using fewer computational resources than the previous state of the art. While evaluations are not sufficient as a direct primary trigger for a pause due to unknown risks, they are valuable for calibrating the compute threshold itself over time against known capability benchmarks.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 4"
+    },
+    {
+      "id": "P42",
+      "criterion": "robustness-and-flexibility",
+      "quote": "And until the science of evaluations progresses (Apollo Research, 2024), a substantial safety margin to account for their imprecision would be necessary.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 4"
+    },
+    {
+      "id": "P43",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Testing and evaluation of AI models becomes more diﬃcult as they increase in capabilities. More intelligent models are more capable of deceiving tests, and thus may appear aligned while having serious problems that go undetected.",
+      "file": "Dario Amodei — We Must Pace the Frontier.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P44",
+      "criterion": "robustness-and-flexibility",
+      "quote": "These tests will inform whether the thresholds set in Article IV, Article V, Article VII, and Article VIII need to be revised. The methods used for reviews will be determined by the CTB and may be updated.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 45"
+    },
+    {
+      "id": "P45",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Due to the risk of under-eliciting capabilities, model evaluations may not be able to assess risks from advanced AI systems, including in a verification context.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 42"
+    },
+    {
+      "id": "P46",
+      "criterion": "robustness-and-flexibility",
+      "quote": "For instance, techniques for capability elicitation (assisting with evaluation efficacy) may benefit from work by automated researchers.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 144"
+    },
+    {
+      "id": "P47",
+      "criterion": "robustness-and-flexibility",
+      "quote": "As such, whitelisting processes may evolve over time in response to input from improved understanding of AI safety, newly discovered adversarial methods for jailbreaking or eliciting dangerous capabilities, empirical evidence about AI models’ effects on society, or input from affected constituencies.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 46"
+    },
+    {
+      "id": "P48",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Looking for an exhaustive list of scenarios is a flawed exercise in itself, in a domain where capabilities of AI systems are regularly discovered long after they are deployed to millions of people.",
+      "file": "2310.20563v2.pdf",
+      "where": "p. 6"
+    },
+    {
+      "id": "P49",
+      "criterion": "invasiveness-for-labs",
+      "quote": "In an independent capability evaluation, an assessor gets controlled access to a specific version of a model before a decision is made, such as releasing it or training it further.",
+      "file": "Website text.md",
+      "where": "Independent capability evaluation, Introduction"
+    },
+    {
+      "id": "P50",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Each frontier AI company commits to giving ongoing, employee-like access to a team of embedded third-party evaluators (such as METR), whose role is to verify adherence to safety practices and commitments, report incidents, and help assess the alignment of not just completed AI models but training pipelines and processes.",
+      "file": "Dario Amodei — We Must Pace the Frontier.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P51",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Access to workspaces, tools, and permissions mostly comparable to what internal risk assessment teams have. We’ll make some exceptions, such as where the law or our contracts require it, or to protect customers’ and partners’ private information. We’ll also establish strong internal norms reinforcing reviewers’ access to relevant information, including through live conversations with employees.",
+      "file": "Dario Amodei — We Must Pace the Frontier.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P52",
+      "criterion": "invasiveness-for-labs",
+      "quote": "These auditors would only require black-box access, whereby they interact with a model like a normal user and assess its outputs.",
+      "file": "2503.18956v1.pdf",
+      "where": "p. 20"
+    },
+    {
+      "id": "P53",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Other evaluations require grey or white-box access, allowing auditors to examine a model’s ‘inner workings’.95 At most, this includes weights, activations, and gradients, and the ability to fine-tune the model.",
+      "file": "2503.18956v1.pdf",
+      "where": "p. 20"
+    },
+    {
+      "id": "P54",
+      "criterion": "invasiveness-for-labs",
+      "quote": "These audits should include evaluations conducted by AISIs or other public bodies with grey or white box access to models. Evaluations should occur during development at intervals approved by AISIs.",
+      "file": "2503.18956v1.pdf",
+      "where": "p. 26"
+    },
+    {
+      "id": "P55",
+      "criterion": "invasiveness-for-labs",
+      "quote": "While evaluations are sometimes conceptualized as a static set of questions to which a model generates responses, effective evaluations may require more access, such as fine-tuning or access to model internals (Bucknall & Trager, 2023; Casper et al., 2024). In that case, lower-tech approaches, such as using inspectors in a mutually trusted data center with strong security, may be desirable, as they allow evaluators substantial access.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 42"
+    },
+    {
+      "id": "P56",
+      "criterion": "invasiveness-for-labs",
+      "quote": "On-chip and data center-level security mechanisms allow for secure external evaluations. The model remains with the developer, an inspector can be confident that the evaluations were properly run and not spoofed, and the developer cannot see what evaluations were run.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 100"
+    },
+    {
+      "id": "P57",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Mandatory evaluation by third parties may increase the risk of leaks and industrial espionage.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "4.3. During pacing"
+    },
+    {
+      "id": "P58",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Continued access to compute may be contingent on the developer granting third-party evaluators visibility into every run, which can be evidenced by logs of compute usage obtained from the compute provider.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "4.5 Case A: A cap on frontier training",
+      "also_about": "Cloud workload metering"
+    },
+    {
+      "id": "P59",
+      "criterion": "invasiveness-for-labs",
+      "quote": "(d) The CTB may monitor such training runs, and the Party will provide checkpoints of the model to the CTB upon request, including the final trained model [initial details for such monitoring would need to be described in an Annex].",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 23"
+    },
+    {
+      "id": "P60",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Ideally: (1) each risk assessor would evaluate all relevant AI companies in both the US and China, (2) AI companies from both countries would be legally compelled to let risk assessors interview their employees, and (3) the risk assessors would aim to be transparent in their methodology.",
+      "file": "AI-2040.pdf",
+      "where": "p. 56"
+    }
+  ]
+}

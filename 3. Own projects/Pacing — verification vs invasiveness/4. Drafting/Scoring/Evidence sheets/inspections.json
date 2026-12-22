@@ -1,0 +1,406 @@
+{
+  "mechanism": "inspections",
+  "name": "Physical chip inspection",
+  "prepared": "2026-12-22",
+  "model": "as reported by the run: claude-opus-5-6",
+  "passages": [
+    {
+      "id": "P1",
+      "criterion": "targeting",
+      "quote": "On its own, inspection does little to slow AI development, as it verifies hardware rather than what the hardware is used for; its main value lies in making the ledger credible.",
+      "file": "Website text.md",
+      "where": "Under ideal conditions, how does this contribute to pacing?",
+      "also_about": "Chip production ledger"
+    },
+    {
+      "id": "P2",
+      "criterion": "targeting",
+      "quote": "Inspectors can check physical limits on training, such as how chips are cabled together, or devices that let a data centre run models but not train them.",
+      "file": "Website text.md",
+      "where": "Under ideal conditions, how does this contribute to pacing?",
+      "also_about": "Interconnect bandwidth cap"
+    },
+    {
+      "id": "P3",
+      "criterion": "targeting",
+      "quote": "Importantly, inspections do not stop chips from being used, and monitored data centres can keep serving AI models.",
+      "file": "Website text.md",
+      "where": "Under ideal conditions, how does this contribute to pacing?"
+    },
+    {
+      "id": "P4",
+      "criterion": "targeting",
+      "quote": "The large-scale computational resources needed for frontier AI systems are both unattainable for virtually all but the wealthiest consumers and reasonably easy to distinguish from other computations with minimally intrusive inspections.",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 68"
+    },
+    {
+      "id": "P5",
+      "criterion": "targeting",
+      "quote": "Even if physical inspections are permitted, they will end up focusing on whether there are AI chips present and what those AI chips are doing (as this is what’s relevant to the AI-related international agreement).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 143"
+    },
+    {
+      "id": "P6",
+      "criterion": "targeting",
+      "quote": "Unfortunately, this might include data centers that are highly sensitive (e.g., running the government’s classified networks), so it may be politically difficult to have physical inspections. As mentioned, there are hundreds or thousands of such data centers, so inspecting them all is difficult.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 143"
+    },
+    {
+      "id": "P7",
+      "criterion": "targeting",
+      "quote": "They are also intrusive and disruptive as they require temporarily deactivating and removing chips from server racks to attest their authenticity.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 45"
+    },
+    {
+      "id": "P8",
+      "criterion": "targeting",
+      "quote": "AI companies aware of the impending agreement can preemptively implement security measures, allowing inspectors to verify rather than install monitoring systems. These efforts can help ensure minimal disruption to everyday use of AI systems.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 54"
+    },
+    {
+      "id": "P9",
+      "criterion": "targeting",
+      "quote": "The coalition works to develop tamper-resistant on-chip mechanisms for such purposes, as finer-grained control permits greater use of AI chips for safe applications, with fewer inspections.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 6"
+    },
+    {
+      "id": "P10",
+      "criterion": "targeting",
+      "quote": "On the other hand, a hardwired pause would involve imposing new constraints on liberties that individuals and businesses currently enjoy, such as the liberty to buy an unrestricted number of accelerator GPUs, to train AI models of unlimited size, or to operate chip fabs and data centers without being subject to inspections.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 141"
+    },
+    {
+      "id": "P11",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "An inspection shows which chips were present, absent or altered at one moment, but says nothing about what the chips computed before or after the visit, nor about sites nobody declared.",
+      "file": "Website text.md",
+      "where": "Introduction"
+    },
+    {
+      "id": "P12",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "States refuse foreign inspectors at strategic or military sites, or delay access to run down the clock. Without a response agreed in advance, inspection rights fail precisely where suspicion is highest.",
+      "file": "Website text.md",
+      "where": "Failure scenarios"
+    },
+    {
+      "id": "P13",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "This case illustrates why physical inspections of packaging or serial numbers are insufficient as a verification mechanism. The smugglers successfully deceived auditors who conducted on-site inspections with relatively unsophisticated measures such as transferring labels and serial numbers to dummy servers and repackaging them in authentic boxes.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 40"
+    },
+    {
+      "id": "P14",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Proper physical inspections are more accurate, and potentially more secure, than PLV. Detecting diversion with physical inspections has greater value than detecting the same diversion with PLV because physical inspections provide more detailed information and are more likely to directly prove that diversion has occurred.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 15"
+    },
+    {
+      "id": "P15",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "IAPS estimates that physical checks would cost about $2.5 million per million chips per year to detect 95% of chip diversion within 6 months. We estimate that at least 3 million controlled data center chips would be subject to location verification.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 85"
+    },
+    {
+      "id": "P16",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "While inspecting all chips presumably would involve unacceptable overhead, inspections of a small number of random and/or risk-based inspections should be sufficient to achieve statistical confidence that large-scale tampering of chips is not occurring.",
+      "file": "CNAS-Report-Tech-Secure-Chips-Jan-24-finalb.pdf",
+      "where": "p. 32"
+    },
+    {
+      "id": "P17",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Conservatively, if treaty authorities sampled and inspected 2400 chips in each production line per year, then even if there were only a one in four chance of their inspection recognizing a chip as an illicit chip, a diversion of 1% of production in that line would be recognized within six months with 95% probability.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 78"
+    },
+    {
+      "id": "P18",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "The CCP agrees to Plan A: Chinese compute vendors declare their sales, and China allows in-person inspections from US auditors into their datacenters and semiconductor supply chain. The PRC does not declare its hidden stockpile of $8B smuggled chips.",
+      "file": "AI-2040.pdf",
+      "where": "p. 45"
+    },
+    {
+      "id": "P19",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Within a week of starting Plan A negotiations, the US and China have carried out a compute declaration and supply chain record audit, allowing each other to send a few hundred people into each other’s countries to inspect and audit records. This lets them reduce their already relatively small uncertainties over each other’s compute. Each side’s best guess is now that the other could have hidden at most around 1.5M H100e from the declaration (with the 80% CI reaching about 4M), which is about 4% of the leading AI company’s R&D compute and about 0.5% of total world compute.",
+      "file": "Verification Plan - AI 2040 Plan A.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P20",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Many of the other verification methods can identify sites that may potentially house AI chips. Inspections can then be used to confirm or disprove these suspicions. This will be a necessary part of both domestic and international verification efforts.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 52"
+    },
+    {
+      "id": "P21",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Access to a suspected site must be granted by the nation in which the site is present within 24 hours of the Executive Council calling for a challenge inspection. During this time, the site may be surveilled, and any people or vehicles leaving the site may be inspected by officials from a Party.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 40"
+    },
+    {
+      "id": "P22",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "If there is a worry that routine physical inspections would not be frequent enough to detect chips being moved and used, it may be necessary for reported data centers to have security to prevent chip theft and undergo continuous monitoring—security cameras watching chips and perimeter controls—in order to prevent chip smuggling.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 15"
+    },
+    {
+      "id": "P23",
+      "criterion": "regulatory-burden",
+      "quote": "Inspection requires an inspectorate of trained, security-vetted staff, with rights of access and agreed rules for warrants, disputes and inspections of suspected hidden sites.",
+      "file": "Website text.md",
+      "where": "Regulatory burden"
+    },
+    {
+      "id": "P24",
+      "criterion": "regulatory-burden",
+      "quote": "While periodic visits to declared sites represent a moderate effort, continuous monitoring (cameras, seals, sensors) and short-notice inspections of suspected sites would require a standing international body, comparable to nuclear safeguards. Automated location checks on chips could lighten this load, with inspectors sent only to investigate alerts.",
+      "file": "Website text.md",
+      "where": "Regulatory burden"
+    },
+    {
+      "id": "P25",
+      "criterion": "regulatory-burden",
+      "quote": "Additionally, costs grow with the number of sites, at roughly \\$9–49 per chip inspected plus \\$2,600–6,000 per visit to a cluster (CSET estimate), so that in practice inspections focus on large facilities and chip factories, chosen according to risk.",
+      "file": "Website text.md",
+      "where": "Under ideal conditions, how does this contribute to pacing?"
+    },
+    {
+      "id": "P26",
+      "criterion": "regulatory-burden",
+      "quote": "While reliable, physical checks are resource-intensive because they require many auditors counting large quantities of chips across geographically dispersed data centers.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 45"
+    },
+    {
+      "id": "P27",
+      "criterion": "regulatory-burden",
+      "quote": "However, while physical inspections can be repeatable (multiple times a year), they cannot be conducted at the same rate as PLV without incurring significant additional costs from auditor salaries and travel expenditures. Poor repeatability and high cost-per-chip are the greatest limitations of physical inspections.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 15"
+    },
+    {
+      "id": "P28",
+      "criterion": "regulatory-burden",
+      "quote": "Such a program could be implemented at a fairly low cost compared to the existing budget of the Bureau of Industry and Security, but likely would require additional funding beyond the Bureau’s current budget to scale to global stocks of tens of millions of controlled AI chips.",
+      "file": "CNAS-Report-Tech-Secure-Chips-Jan-24-finalb.pdf",
+      "where": "p. 32"
+    },
+    {
+      "id": "P29",
+      "criterion": "regulatory-burden",
+      "quote": "Additionally, we predict the need for a substantial international inspection process to verify a number of the treaty’s provisions. How that inspection cadre is recruited, trained, deployed, and retained implies a potentially large standing unit of inspectors, support personnel, and associated technical verification equipment or procedures.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 61"
+    },
+    {
+      "id": "P30",
+      "criterion": "regulatory-burden",
+      "quote": "The challenge inspection will be conducted by a team of inspectors who are approved by both the Party being inspected and the Party that requested the inspection. The CTB is responsible for working with Parties to maintain lists of approved inspectors for this purpose.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 40"
+    },
+    {
+      "id": "P31",
+      "criterion": "regulatory-burden",
+      "quote": "Verification would involve regular and surprise audits of chip production and distribution records. Inspectors, who would be appointed by an international oversight body or national regulators, would cross-check registry entries with fab output logs and facility-level records, customs and shipping documents, and purchase and deployment data from major cloud or compute users.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 17",
+      "also_about": "Chip production ledger"
+    },
+    {
+      "id": "P32",
+      "criterion": "regulatory-burden",
+      "quote": "Every major datacenter owner and companies with a major role in the supply chain publicly declare their records about purchases and sales, and allow auditors and inspectors into each other’s countries and companies to verify the records and count of final chips.",
+      "file": "Verification Plan - AI 2040 Plan A.pdf",
+      "where": "p. 1",
+      "also_about": "Chip production ledger"
+    },
+    {
+      "id": "P33",
+      "criterion": "regulatory-burden",
+      "quote": "There are some costs in hiring physical inspectors. Poorly set limits could make inference less efficient. Additional physical security could be expensive, depending on the necessary level.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 131",
+      "also_about": "Interconnect bandwidth cap"
+    },
+    {
+      "id": "P34",
+      "criterion": "regulatory-burden",
+      "quote": "As mentioned, there are hundreds or thousands of such data centers, so inspecting them all is difficult.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 143"
+    },
+    {
+      "id": "P35",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Methods, frequency and scope are easy to adjust, and visits can stop at once when no longer needed. However, access can be withdrawn overnight in a crisis, and restarting inspections after a breakdown is harder than continuing them.",
+      "file": "Website text.md",
+      "where": "Failure scenarios"
+    },
+    {
+      "id": "P36",
+      "criterion": "robustness-and-flexibility",
+      "quote": "While the methods work today, the obstacle is negotiating access to private and state facilities.",
+      "file": "Website text.md",
+      "where": "Introduction"
+    },
+    {
+      "id": "P37",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Challenge inspections may be conducted in a given Party’s territory at most 20 times per year, and this limit can be changed by consensus of the Executive Council.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 40"
+    },
+    {
+      "id": "P38",
+      "criterion": "robustness-and-flexibility",
+      "quote": "The methods used for verification will be determined and updated by the CTB, in accordance with the process described in Article III.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 31"
+    },
+    {
+      "id": "P39",
+      "criterion": "robustness-and-flexibility",
+      "quote": "So as the war begins, datacenters start going dark to the world–inspectors turned away, monitoring devices unplugged. Now the only people who know what’s happening on them are their owners.",
+      "file": "AI-2040.pdf",
+      "where": "p. 66"
+    },
+    {
+      "id": "P40",
+      "criterion": "robustness-and-flexibility",
+      "quote": "The quantity and types of chips in a data center can be confirmed with physical inspections and continuous monitoring. These exclusions face one core issue: progress in the field of distributed training may make even small AI compute clusters useful for large training runs when combined together, complicating compute-based verification.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 25"
+    },
+    {
+      "id": "P41",
+      "criterion": "robustness-and-flexibility",
+      "quote": "The first has the major downside of being politically difficult due to the access requirements for international inspectors or continuous monitoring. However, it is technically feasible today, whereas the second approach will likely not be feasible for at least two years.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 15",
+      "also_about": "Chip production ledger"
+    },
+    {
+      "id": "P42",
+      "criterion": "robustness-and-flexibility",
+      "quote": "PLV, relative to physical inspections, is more cost-effective and scales better in the long term as more chips are deployed.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 2"
+    },
+    {
+      "id": "P43",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Because issuance of licenses would depend on satisfying these inequalities, states desiring more licenses would have an incentive to keep their ledgers clean, for example by limiting the rate at which dark compute accumulates in their state, or by agreeing to allow more inspector access to assure other states that a given compute source could contribute very little to covert evasion.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 44"
+    },
+    {
+      "id": "P44",
+      "criterion": "robustness-and-flexibility",
+      "quote": "For subsequent generations of AI chips, hardware security features could be further hardened, working toward full “tamper-proofing” to make physical inspections less necessary.",
+      "file": "CNAS-Report-Tech-Secure-Chips-Jan-24-finalb.pdf",
+      "where": "p. 5"
+    },
+    {
+      "id": "P45",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Inspectors see layouts, security arrangements and customers, so that each side fears what the other's inspectors learn.",
+      "file": "Website text.md",
+      "where": "Failure scenarios"
+    },
+    {
+      "id": "P46",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Surprise visits, seals and cameras narrow the gap, but require more access.",
+      "file": "Website text.md",
+      "where": "Failure scenarios"
+    },
+    {
+      "id": "P47",
+      "criterion": "invasiveness-for-labs",
+      "quote": "At home, if inspectors only count chips.",
+      "file": "Website text.md",
+      "where": "Expected behaviours (why), AI labs"
+    },
+    {
+      "id": "P48",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Moreover, physical inspections can be relatively intrusive depending on the number of chips inspected, as proper inspections require deactivating the chips, removing them from server racks, verifying their unique identifiers (e.g., serial numbers), and attesting their authenticity.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 10"
+    },
+    {
+      "id": "P49",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Less-intrusive physical inspections—for example, only examining the server’s packaging or unpacking the server but not opening the device to view the individual chips—can allow bad actors to trick auditors and are therefore less reliable.",
+      "file": "CSET-Tracking-AI-Chips.pdf",
+      "where": "p. 10"
+    },
+    {
+      "id": "P50",
+      "criterion": "invasiveness-for-labs",
+      "quote": "On-site inspections intended to verify the number of chips an actor has access to might inadvertently reveal other sensitive information, and monitoring computational workloads is likely unacceptably intrusive in the international context with current techniques.",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 78"
+    },
+    {
+      "id": "P51",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Initially inspectors are given ongoing physical access to chips, as is likely needed for robust chip-use verification [1, 55].",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 6"
+    },
+    {
+      "id": "P52",
+      "criterion": "invasiveness-for-labs",
+      "quote": "More sensitive facilities might have more technical/automated verification methods, less extensive physical access for foreign inspectors, and enhanced security protocols for inspector access.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 32"
+    },
+    {
+      "id": "P53",
+      "criterion": "invasiveness-for-labs",
+      "quote": "In cases where the CTB assesses that current verification methods cannot provide sufficient assurance that the AI hardware is not being used for prohibited activities, AI hardware must be powered off, and its non-operation continually verified by in-person inspectors or other CTB-approved verification mechanisms.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 31"
+    },
+    {
+      "id": "P54",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Physical inspections could be implemented immediately but require physical access to data centers, i.e., international inspectors visiting data centers, counting existing chips, and setting up security cameras, with the primary goal of ensuring declared chips do not leave their data centers.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 4"
+    },
+    {
+      "id": "P55",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Verification mechanisms that make use of physical inspections, or compute tracking in general, may be much more difficult if AI data centers are part of military installations, as there is an increased risk of sensitive information leaking.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 54"
+    },
+    {
+      "id": "P56",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Unfortunately the Chinese insist on being able to verify compliance themselves, but allowing Chinese inspectors and monitoring devices into US datacenters is a nonstarter.",
+      "file": "AI-2040.pdf",
+      "where": "p. 81"
+    }
+  ]
+}

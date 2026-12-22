@@ -1,0 +1,428 @@
+{
+  "mechanism": "bandwidth",
+  "name": "Interconnect bandwidth cap",
+  "prepared": "2026-12-22",
+  "model": "as reported by the run: claude-opus-5-6",
+  "passages": [
+    {
+      "id": "P1",
+      "criterion": "targeting",
+      "quote": "The cap is well targeted, sparing most existing AI services, although very large models split across servers, as well as some scientific computing, also need fast links.",
+      "file": "Website text.md",
+      "where": "Under ideal conditions, how does this contribute to pacing?"
+    },
+    {
+      "id": "P2",
+      "criterion": "targeting",
+      "quote": "A bandwidth cap exploits this gap by limiting how fast chips can communicate, so that large-scale training becomes impractically slow while existing AI services keep running.",
+      "file": "Website text.md",
+      "where": "Introduction"
+    },
+    {
+      "id": "P3",
+      "criterion": "targeting",
+      "quote": "Therefore, each inference node can be isolated or limited from other inference nodes so that it can still conduct inference without being able to efficiently conduct training.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P4",
+      "criterion": "targeting",
+      "quote": "Text summarization, text-to-image, and text-to-video all remain below 1 MB/s. Image generation produces the highest sustained traffic (~700 KB/s during generation bursts) but still stays roughly an order of magnitude below training levels.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P5",
+      "criterion": "targeting",
+      "quote": "But production inference could look different at frontier labs and could have a larger traffic footprint.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 2"
+    },
+    {
+      "id": "P6",
+      "criterion": "targeting",
+      "quote": "For example, a significant amount of chip use is experimentation (Denain and Wu 2025), not final training runs, and this chip use may involve workloads that look different to production training or production inference.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P7",
+      "criterion": "targeting",
+      "quote": "As with any alert, the stricter the bandwidth threshold used, the more robust this mechanism is, but if it's too low we run the risk of false positives.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 2"
+    },
+    {
+      "id": "P8",
+      "criterion": "targeting",
+      "quote": "For example, they may not be robust to shifts in AI development practices, and the relevant limits could be strict enough that they impose costs on permitted AI activity (e.g., only permitting text inference but not inference with bandwidth-heavy modalities such as images or videos).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 27"
+    },
+    {
+      "id": "P9",
+      "criterion": "targeting",
+      "quote": "Interconnect limits may prohibit the use of models that generate images, audio, or videos, if these require large outputs (above the thresholds).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 131"
+    },
+    {
+      "id": "P10",
+      "criterion": "targeting",
+      "quote": "However, it may be necessary to block the generation of images and other high-bandwidth-requiring content, which would be costly; this may be an acceptable cost given the high-stakes nature of the situation.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 132"
+    },
+    {
+      "id": "P11",
+      "criterion": "targeting",
+      "quote": "For example, using the algorithms of 2025, AI training requires much higher bandwidth compared to AI inference. Thus, if the chips are connected using low-bandwidth networking cables, they are effectively limited such that they can engage in inference but not training.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 33"
+    },
+    {
+      "id": "P12",
+      "criterion": "targeting",
+      "quote": "This might allow a lot of inference to continue (less costly), but also might not slow down AI development robustly (inference is used as rollouts for data to be used in federated learning training run elsewhere).",
+      "file": "Verification Plan - AI 2040 Plan A.pdf",
+      "where": "p. 1, footnote 4"
+    },
+    {
+      "id": "P13",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Additionally, it only reaches sites where it is installed, so that other mechanisms must find undeclared sites.",
+      "file": "Website text.md",
+      "where": "Under ideal conditions, how does this contribute to pacing?"
+    },
+    {
+      "id": "P14",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Training traffic runs over unmonitored network cards, shared storage or other side channels, or is disguised as loading a model onto chips, which legitimately requires high bandwidth.",
+      "file": "Website text.md",
+      "where": "Failure scenarios"
+    },
+    {
+      "id": "P15",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Software-only versions can be faked by the operator, who controls the reporting software. The 2026 prototype also sampled traffic only every 15 seconds, leaving room for bursts in between.",
+      "file": "Website text.md",
+      "where": "Failure scenarios"
+    },
+    {
+      "id": "P16",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "In our software-only implementation, this mechanism runs the prover’s software on the prover’s hardware, giving the prover control over the entire measurement and reporting pipeline.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P17",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Even with DiLoCo syncing every 500 steps, the regular spikes of hundreds of MB/s are vastly distinguishable from inference traffic operating at roughly 10 KB/s as shown above. Consequently, our alerting rule configured to flag durable bursts over a low threshold (e.g. 1 MB/s) easily catches the optimized distributed training approach.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P18",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "This is also a security issue, since an adversary could set up their violating workflow to run in between the sampling window, and never trigger the alert this way (until the 2GB per 1 hour limit is hit, in which case cumulative bytes alert fires).",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 2"
+    },
+    {
+      "id": "P19",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "If we were to go beyond alerting, and set a hard limit on internode bandwidth, 1MB/s limit prevents violating training runs to complete in a reasonable time.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P20",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Verification with physical inspections and security cameras appears straightforward. It may be less straightforward to deal with the various security issues with such an approach—namely that pods must only be able to communicate via the throttled channel, and there are no secret communication devices present.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 130"
+    },
+    {
+      "id": "P21",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Fortunately, negative claims may not have this issue: if a pod of chips has interconnect limits placed on them, it is infeasible for them to be acting as part of a larger, parallel training run, regardless of the efficiency or completeness of declared workloads.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 30"
+    },
+    {
+      "id": "P22",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Interconnect bandwidth requirements appear promising for permitting AI inference while blocking large AI training runs, they seem less spoofable than other high-level chip measures, and they could likely be implemented with existing technology, but this approach has numerous drawbacks.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 31"
+    },
+    {
+      "id": "P23",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "This can be physically verified without access to details about what the chips are doing (e.g., with security cameras and special networking equipment). While this approach does not make large training impossible, it can make the time cost sufficiently burdensome to act as a strong deterrent.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 120"
+    },
+    {
+      "id": "P24",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "For example, a training run could be split into many smaller sub-tasks that individually obey cluster limits but collectively perform a thresholdexceeding computation. Without mechanisms to link and audit compute usage across time or across disconnected clusters, such circumvention may be difficult to detect.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 13"
+    },
+    {
+      "id": "P25",
+      "criterion": "regulatory-burden",
+      "quote": "Regulators must audit facilities: checking network maps and cabling, approving changes to network layout and procedures for loading models, and inspecting sites at random, including the supply of networking hardware.",
+      "file": "Website text.md",
+      "where": "Regulatory burden"
+    },
+    {
+      "id": "P26",
+      "criterion": "regulatory-burden",
+      "quote": "While the cap itself is cheap to install, checking that every link is covered requires staff who understand data-centre networks. Caps built into chips would add standards and certification.",
+      "file": "Website text.md",
+      "where": "Regulatory burden"
+    },
+    {
+      "id": "P27",
+      "criterion": "regulatory-burden",
+      "quote": "Simple software monitors and limiters can be deployed with small investment from the engineering team (on a scale of a couple person weeks). Monitor and limiters are designed to be easily retrofittable with minimal assumptions on underlying hardware and software ecosystems, so can be deployed without modifying core code.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P28",
+      "criterion": "regulatory-burden",
+      "quote": "Organizations can initially implement this mechanism as a voluntary measure, and then later regulation could require it, and enforcement could be verified by external parties.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P29",
+      "criterion": "regulatory-burden",
+      "quote": "To implement this from a governance perspective, international or national regulators would need to mandate limits on interconnect bandwidth or maximum cluster sizes for frontier-relevant hardware. Chip manufacturers would then be required to produce hardware that enforces these limits, either intrinsically (through chip design) or extrinsically (through facility-level infrastructure constraints). Data centers would need to be brought into compliance through certification and oversight schemes.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 12"
+    },
+    {
+      "id": "P30",
+      "criterion": "regulatory-burden",
+      "quote": "These methods are relatively fast to deploy and do not require new hardware, but depend on facility-level integrity and ongoing oversight.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 12"
+    },
+    {
+      "id": "P31",
+      "criterion": "regulatory-burden",
+      "quote": "Verification would require ensuring that physical and logical interconnect limits are actually enforced. This could involve active monitoring, such as in-person audits, surveillance cameras, and cable inspections, tamper-resistant enclosures, to prevent reconfiguration of chip clusters after inspection, and intrinsic telemetry or receipts, showing interconnect topology and chip communication logs.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 13"
+    },
+    {
+      "id": "P32",
+      "criterion": "regulatory-burden",
+      "quote": "This mechanism requires physical verification, e.g., regular random physical inspections and security cameras in data centers to detect any modifications to interconnect, and monitoring of the supply chain for interconnect equipment (to ensure the approved low-interconnect cables have not been tampered with to make them too performant).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 121"
+    },
+    {
+      "id": "P33",
+      "criterion": "regulatory-burden",
+      "quote": "There are some costs in hiring physical inspectors. Poorly set limits could make inference less efficient. Additional physical security could be expensive, depending on the necessary level.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 131"
+    },
+    {
+      "id": "P34",
+      "criterion": "regulatory-burden",
+      "quote": "This would require downgrading existing interconnect between pods and likely creating new hardware that can modulate interconnect in a verifiable way (merely plugging/unplugging cables would work but may not be a desirable long-term solution).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 130"
+    },
+    {
+      "id": "P35",
+      "criterion": "regulatory-burden",
+      "quote": "Practical preparation includes establishing facilities to receive relocated chips, installing required security infrastructure (tamper-proof cameras, bandwidth limiters), and training personnel for the consolidation process.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 54"
+    },
+    {
+      "id": "P36",
+      "criterion": "regulatory-burden",
+      "quote": "All encrypted traffic from outside the data center would pass through an internationally-operated router machine to small, physically isolated clusters within the data center and connected only to the router.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 51"
+    },
+    {
+      "id": "P37",
+      "criterion": "robustness-and-flexibility",
+      "quote": "New methods synchronise rarely and could make a fixed cap obsolete; they also make training easier to spread across many small sites, which are harder to monitor.",
+      "file": "Website text.md",
+      "where": "Failure scenarios"
+    },
+    {
+      "id": "P38",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Lifting the cap is as easy as reconnecting cables, which also means that training capacity returns at once. A fixed cap must therefore be revised as training methods change.",
+      "file": "Website text.md",
+      "where": "Failure scenarios"
+    },
+    {
+      "id": "P39",
+      "criterion": "robustness-and-flexibility",
+      "quote": "This undermines the core premise that limiting interconnect bandwidth will significantly delay or degrade frontier model training (Clark, 2025). As distributed training becomes more efficient, the effectiveness of fixed-set mechanisms may rapidly diminish.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 13"
+    },
+    {
+      "id": "P40",
+      "criterion": "robustness-and-flexibility",
+      "quote": "While fixed-set mechanisms may offer some near-term benefits, their long-term utility is increasingly questionable due to rapid progress in distributed training methods and the difficulty of reliably detecting task fragmentation. As such, they should be pursued only in combination with other mechanisms that directly track or limit total compute usage over time.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 13"
+    },
+    {
+      "id": "P41",
+      "criterion": "robustness-and-flexibility",
+      "quote": "One potential benefit of this interconnect-restriction approach is that it’s flexible: physically verifiable interconnect limits can be changed relatively easily (rather than manufactured-in limits), so it may not be a major issue that the pod-size limits for training and inference will be very different.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 123"
+    },
+    {
+      "id": "P42",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Flexibility is also convenient if there are changes to the safety landscape and it becomes possible to safely conduct large training runs; it is easy to do this by switching networking equipment. The flexibility also gives treaty signatories an easy out if they choose to leave the treaty and its requirements.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 123"
+    },
+    {
+      "id": "P43",
+      "criterion": "robustness-and-flexibility",
+      "quote": "However, the flexible nature of this mechanism is also a limitation: it would be very easy to break such a treaty agreement if, for instance, there is a domestic change in priorities (e.g., the U.S. pulling out of the JCPOA). If we need mechanisms that are likely to last decades, interconnect bandwidth restrictions would need to be more permanent than just being based on networking equipment.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 123"
+    },
+    {
+      "id": "P44",
+      "criterion": "robustness-and-flexibility",
+      "quote": "We think it is unlikely that improvements here will be sufficient to close the gradient—token gap, so interconnect limits could still be useful. However, this means that the particular interconnect limits used may need to change with time.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 130"
+    },
+    {
+      "id": "P45",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Restricting large AI training runs by using interconnect limits would also be vulnerable to substantial algorithmic progress as the compute requirements for some dangerous level of training may drop over time. Interconnect limits may also lose efficacy if there are certain substantial shifts in training methods or the AI development paradigm.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 131"
+    },
+    {
+      "id": "P46",
+      "criterion": "robustness-and-flexibility",
+      "quote": "The specific implementation details of interconnect limits would have to change in response to changes in AI development practices, and some such changes might render interconnect limits ineffective (e.g., if the between-pod interconnect requirements for training drop below those for inference).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 131"
+    },
+    {
+      "id": "P47",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Current distributed training methods are still differentiated from inference, but further advances in distributed training may enable training below the limits.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P48",
+      "criterion": "robustness-and-flexibility",
+      "quote": "The interconnect differences between training and inference are primarily true for full weight pre-training. By contrast, reinforcement learning (RL) involves performing a large amount of inference paired with a small amount of traditional “training”. Another method that deviates from this norm is LoRA, training a small fraction of weights and thus involving less inter-node traffic.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P49",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Notably, it reveals almost nothing to regulators, who see traffic volumes rather than models, code or data.",
+      "file": "Website text.md",
+      "where": "Under ideal conditions, how does this contribute to pacing?"
+    },
+    {
+      "id": "P50",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Network traffic reports of bandwidth size and flows do not disclose PII or sensitive company data. Depending on who the information is accessible to, it could leak some information about the AI models running, but this risk could be mitigated easily.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P51",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Interconnect limits analyze only metadata about communication—specifically, the amount and rate of communication—whereas network taps typically collect and analyze the actual content of communication.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P52",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Prover installs the verifier-provided monitoring agent on their infrastructure to export inter-node communication metrics.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P53",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Minimal: Trust-based attestation — the prover asserts compliance without independent verification.",
+      "file": "De-risking Interconnect Limits for AI Verification | MIRI TGT.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P54",
+      "criterion": "invasiveness-for-labs",
+      "quote": "This is likely implementable with minor modifications to existing technology, physical access and monitoring of compute, but without any code access; this approach is discussed in the appendix.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 5"
+    },
+    {
+      "id": "P55",
+      "criterion": "invasiveness-for-labs",
+      "quote": "This equipment’s presence and switch state can be verified through occasional physical inspections and security cameras. This is a convenient verification mechanism because the regulator does not need to access the most sensitive information: the algorithms, weights, and data being used.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 121"
+    },
+    {
+      "id": "P56",
+      "criterion": "invasiveness-for-labs",
+      "quote": "This mechanism requires physical verification, e.g., regular random physical inspections and security cameras in data centers to detect any modifications to interconnect, and monitoring of the supply chain for interconnect equipment (to ensure the approved low-interconnect cables have not been tampered with to make them too performant).",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 121"
+    },
+    {
+      "id": "P57",
+      "criterion": "invasiveness-for-labs",
+      "quote": "It is distinct because it can be retrofitted to chips already in use via networking equipment, but it requires physical access to data centers for verification.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 120"
+    },
+    {
+      "id": "P58",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Verification would require ensuring that physical and logical interconnect limits are actually enforced. This could involve active monitoring, such as in-person audits, surveillance cameras, and cable inspections, tamper-resistant enclosures, to prevent reconfiguration of chip clusters after inspection, and intrinsic telemetry or receipts, showing interconnect topology and chip communication logs.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 13"
+    },
+    {
+      "id": "P59",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Restrictions on the bandwidth and latency between different chips, or between chips and their data center network, in order to distinguish permitted inference from prohibited training.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 32"
+    },
+    {
+      "id": "P60",
+      "criterion": "invasiveness-for-labs",
+      "quote": "All encrypted traffic from outside the data center would pass through an internationally-operated router machine to small, physically isolated clusters within the data center and connected only to the router.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 51"
+    }
+  ]
+}

@@ -293,6 +293,11 @@ def check_quotes(run, quiet=False):
         on_page = isinstance(page, int) and 1 <= page <= len(cache[name]) and text in cache[name][page - 1]
         whole = "".join(cache[name])
         anywhere = text and text in whole
+        if text and not anywhere and text.replace("-", "") in whole.replace("-", ""):
+            # A dash that ends a line in the source is dropped by squash as if it were a line-end hyphen,
+            # while the same dash inside a copied passage is kept. Compared again without dashes.
+            anywhere = True
+            q["page_note"] = "found once dashes are ignored (a dash ends a line in the source)"
         if text and not anywhere:
             # A passage that runs across a page break: its two parts are both there, close together.
             for k in range(30, len(text) - 30):

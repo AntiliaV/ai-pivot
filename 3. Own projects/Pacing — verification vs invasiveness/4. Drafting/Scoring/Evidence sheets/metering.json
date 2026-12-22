@@ -1,0 +1,421 @@
+{
+  "mechanism": "metering",
+  "name": "Cloud workload metering",
+  "prepared": "2026-12-22",
+  "model": "as reported by the run: claude-opus-5-6",
+  "passages": [
+    {
+      "id": "P1",
+      "criterion": "targeting",
+      "quote": "Within the cloud, coverage is broad, extending to every customer above a threshold, including small and foreign ones. As a result, metering bites hardest on smaller labs and academics who depend on the cloud, rather than on leading labs with their own data centres.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Under ideal conditions"
+    },
+    {
+      "id": "P2",
+      "criterion": "targeting",
+      "quote": "billing records show how much computing power was used but not what for: research classifiers distinguish training from other work with about 95% accuracy, which is too unreliable for enforcement.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Under ideal conditions"
+    },
+    {
+      "id": "P3",
+      "criterion": "targeting",
+      "quote": "The intent of the proposed regulatory frameworks is not to encompass the entirety of compute providers' customer base indiscriminately. Rather, the focus is limited to those actors who are in a position to develop or deploy frontier AI systems—based on their compute usage—warranting closer scrutiny and potential regulation. This targeted approach ensures that regulatory measures are both effective and proportional, avoiding unnecessary encumbrances on smaller entities or individual users who do not fall within the relevant frontier AI activities.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 9"
+    },
+    {
+      "id": "P4",
+      "criterion": "targeting",
+      "quote": "AI safety regulations could be applied only to those using large amounts of compute and waived for smaller customers.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 16"
+    },
+    {
+      "id": "P5",
+      "criterion": "targeting",
+      "quote": "Given the large scale of the frontier AI workloads we are interested in detecting and classifying, we can place a strong initial filter on which specific workloads warrant attention, ignoring the vast majority of workloads run on a compute provider’s infrastructure.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 23"
+    },
+    {
+      "id": "P6",
+      "criterion": "targeting",
+      "quote": "Lastly, even a 5% error rate may be prohibitively high in production, given the potential consequences of reporting a false positive to a regulator.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 25"
+    },
+    {
+      "id": "P7",
+      "criterion": "targeting",
+      "quote": "Increasing regulatory requirements on both compute providers and customers can increase the barriers to entry, preventing smaller, less well-resourced actors from entering the market. This risks intensifying power concentration among hyperscalers.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 39"
+    },
+    {
+      "id": "P8",
+      "criterion": "targeting",
+      "quote": "A skeptic might worry that even a presently high threshold for KYC checks will ultimately cover a sizable portion of the AI industry as compute usage increases, causing significant frictions to economic activity.",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 63"
+    },
+    {
+      "id": "P9",
+      "criterion": "targeting",
+      "quote": "For example, the executive order directs the U.S. Department of Commerce to establish Know-YourCustomer requirements for the provision to foreigners of enough compute to train a 1026 operations model.132 Buying that amount of compute from a cloud compute provider would currently cost no less than $100 million at on-demand prices.133 No individual consumer, or even university lab or start-up, is going to be operating at that level, only large companies.",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 68"
+    },
+    {
+      "id": "P10",
+      "criterion": "targeting",
+      "quote": "As a risk-reducing policy, reporting compute usage critically relies on compute usage as a proxy for risk. But, as we discuss in Section 3.A, compute usage is a good high-level proxy for risk for general-purpose frontier AI systems, but not necessarily for some narrow AI capabilities.",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 40"
+    },
+    {
+      "id": "P11",
+      "criterion": "targeting",
+      "quote": "By tying compute access to verified identities, declared project purposes, and auditable records, this approach creates a transparent, traceable system that deters misuse. It ensures that high-risk actors (such as sanctioned entities or anonymous users seeking to train powerful models) are blocked or flagged.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 17"
+    },
+    {
+      "id": "P12",
+      "criterion": "targeting",
+      "quote": "Developing principled standards for measuring training compute is essential for ensuring that safety measures are applied in a proportionate and appropriate way.",
+      "file": "Issue Brief: Measuring Training Compute - Frontier Model Forum.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P13",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "leading labs increasingly train on their own or partners' hardware, which falls outside metering unless on-site reporting is added;",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Under ideal conditions"
+    },
+    {
+      "id": "P14",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "With honest providers, identity checks that stop customers from splitting work across accounts, and labels linking all the training runs of one model, a limit on training can be enforced for cloud customers; evading a reporting threshold for the very largest training runs would require spreading the work across more than ten providers.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Under ideal conditions"
+    },
+    {
+      "id": "P15",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Several of these techniques could be used in real-time to establish whether a customer is engaging in an activity that might be subject to regulatory oversight.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 9"
+    },
+    {
+      "id": "P16",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "The difficulty of classifying workloads increases if a compute customer is actively trying to disguise the nature of their workload. This kind of obfuscation may become likely in cases where a customer has a strong financial, criminal, or political incentive to avoid regulatory oversight.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 25"
+    },
+    {
+      "id": "P17",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Detecting training runs distributed across the data centers of a single provider is relatively straightforward due to the provider’s consolidated insight into infrastructure and relevant customer metrics. However, when workloads are distributed across multiple providers, compute providers face significant challenges in consolidating data for analysis.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 38"
+    },
+    {
+      "id": "P18",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "It could be desirable to be able to prevent or pause runs if the total amount of compute used exceeds the limit permitted by present approvals, if deployed models are actively causing harm, or if the developer is on the Entity List. Compute providers already have the ability to ration or cut off compute access to their customers.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 33"
+    },
+    {
+      "id": "P19",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Since the AI developer and the compute provider are essentially the same entity, they may be incentivized to collude, weakening the verification and enforcement capabilities provided by an independent compute provider. In such cases, prudential regulations, whistleblower schemes, or even direct inspections by the regulator may be necessary to ensure adequate supervision.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 39"
+    },
+    {
+      "id": "P20",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "A key issue is that an adversary could split a single workload so that it appears to be multiple workloads. Know Your Customer (KYC) rules are a step toward such a registry, but they are unlikely to be applicable in the context of international verification.",
+      "file": "Scher & Thiergart 2024 — Mechanisms to verify international agreements about AI development.pdf",
+      "where": "p. 83"
+    },
+    {
+      "id": "P21",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Cloud providers would log all access and usage patterns, tied to unique user identities and then be required to deny compute access above regulatory thresholds to unverified users. They would also report suspicious activity or unauthorized requests to regulators.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 18"
+    },
+    {
+      "id": "P22",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "On its own, this does not prevent non-parties from accessing AI chips in Parties remotely (i.e., cloud computing, or Infrastructure-as-a-Service), but such chips would be under CTB monitoring to ensure they are not being used in violation of Article IV.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 31"
+    },
+    {
+      "id": "P23",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Inference traffic and power usage would be reported per cluster and reconciled to power station and inference provider records.",
+      "file": "Hardwired Pause.pdf",
+      "where": "p. 51"
+    },
+    {
+      "id": "P24",
+      "criterion": "verifiability-and-enforceability",
+      "quote": "Continued access to compute may be contingent on the developer granting third-party evaluators visibility into every run, which can be evidenced by logs of compute usage obtained from the compute provider.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "§4.5"
+    },
+    {
+      "id": "P25",
+      "criterion": "regulatory-burden",
+      "quote": "It requires no new technology and exposes relatively little, because providers report numbers they already hold.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Introduction"
+    },
+    {
+      "id": "P26",
+      "criterion": "regulatory-burden",
+      "quote": "Regulators set common counting rules and thresholds, receive providers' reports, and audit their records and identity checks. Most of the work therefore falls on providers and reuses billing and customer checks that already exist for export controls, while agreed counting conventions avoid disputes about what counts.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Regulatory burden"
+    },
+    {
+      "id": "P27",
+      "criterion": "regulatory-burden",
+      "quote": "Reconciling reports across countries would, however, require an international body, for example one modelled on the Financial Action Task Force against money laundering.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Regulatory burden"
+    },
+    {
+      "id": "P28",
+      "criterion": "regulatory-burden",
+      "quote": "Compute providers are inherently record keepers by virtue of their role and technical necessity. They store and process valuable technical data during large AI deployments and training runs for billing purposes, resource management, and service-level agreement tracking (see Section 3 for more detail).",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 14"
+    },
+    {
+      "id": "P29",
+      "criterion": "regulatory-burden",
+      "quote": "Leveraging compute in this manner can help reduce regulatory burdens because each compute provider (i) typically services multiple AI firms,12 thereby streamlining the regulatory process, and (ii) screens potential targets for regulation by the scale of compute usage (which can be supplemented by further criteria), whether it is used for training or deployment.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 11"
+    },
+    {
+      "id": "P30",
+      "criterion": "regulatory-burden",
+      "quote": "While strict internal policies are necessary to ensure the integrity of such metadata, this kind of usage policy would likely not require any significant deviation from existing policies for sensitive customer data handling, or deviation from the kinds of data that are already often collected (AWS, 2024g; CoreWeave, 2022; FluidStack, 2022; Google Cloud, 2024c; Lambda Labs, 2022; Microsoft, 2024a).",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 28"
+    },
+    {
+      "id": "P31",
+      "criterion": "regulatory-burden",
+      "quote": "Ongoing training and government and industry engagement could help ensure expectations are clear and requirements are met in a way that minimizes regulatory burden. Additional government capacity would likely be required to ensure appropriate spot checks and investigations can be carried out.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 34"
+    },
+    {
+      "id": "P32",
+      "criterion": "regulatory-burden",
+      "quote": "Building on existing efforts, the US could establish a centralized authority within the Department of Commerce responsible for AI risk management and engagement with compute providers and AI developers.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 34"
+    },
+    {
+      "id": "P33",
+      "criterion": "regulatory-burden",
+      "quote": "International compute oversight coordination could be developed in a similar form to the Financial Action Task Force, which currently works to achieve international consistency in the application of anti-money laundering and counter-terrorism financing (AML/CTF) safeguards and regulations (Financial Action Task Force, 2024b). A similar body for compute oversight could facilitate information sharing and help align regulatory approaches and enforcement between international jurisdictions (Egan & Heim, 2023).",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 36"
+    },
+    {
+      "id": "P34",
+      "criterion": "regulatory-burden",
+      "quote": "Governance would require governments or an international regulatory body to mandate that largescale compute providers (e.g. AWS, Microsoft Azure, Google Cloud) implement KYC protocols for users exceeding defined compute thresholds. This would include identity verification, documentation of intended AI projects, and confirmation of compliance with safety regulations. Cloud providers would be legally obligated to collect and maintain these records and report suspicious activity to oversight bodies.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 18"
+    },
+    {
+      "id": "P35",
+      "criterion": "regulatory-burden",
+      "quote": "Regulators would inspect cloud providers’ KYC records, usage logs, and system configurations to ensure proper implementation. Identity checks would be cross-referenced with global watchlists to flag unauthorized users.",
+      "file": "Building the Pause button.pdf",
+      "where": "p. 18"
+    },
+    {
+      "id": "P36",
+      "criterion": "regulatory-burden",
+      "quote": "Comprehensively assessing and reporting on every variant would be extremely expensive and provide limited additional information.",
+      "file": "Issue Brief: Measuring Training Compute - Frontier Model Forum.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P37",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Thresholds and counting rules are easy to update, and metering can be lifted without leaving anything behind. However, its coverage erodes as frontier training moves off the cloud.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Failure scenarios"
+    },
+    {
+      "id": "P38",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Leading labs move frontier training to their own data centres, where provider and developer are the same company.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Failure scenarios"
+    },
+    {
+      "id": "P39",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Work is split across accounts, shell companies, providers or countries to stay under the limit; identity checks and project labels make this costly, but not impossible.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Failure scenarios"
+    },
+    {
+      "id": "P40",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Furthermore, the threshold should be constantly re-evaluated as frontier AI evolves and algorithmic innovations reduce the cost of training powerful systems and if our understanding of how to predict risks from compute in particular systems grows (Pilz et al., 2024).",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 33"
+    },
+    {
+      "id": "P41",
+      "criterion": "robustness-and-flexibility",
+      "quote": "In order to ensure that infrastructure governance measures are effective, regulators and compute providers need to be kept aware of how the state-of-the-art algorithms and hardware are changing; classification techniques need to be updated over time to track these advancements.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 37"
+    },
+    {
+      "id": "P42",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Practically, this leads to the necessity of involving more than ten compute providers to distribute the workload sufficiently to circumvent the threshold. This requirement imposes substantial logistical and performance challenges.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 38"
+    },
+    {
+      "id": "P43",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Unilateral action by any one country—even those with a significant IaaS market share like the US—also risks incentivizing compute providers and customers to shift to lower regulatory environments.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 36"
+    },
+    {
+      "id": "P44",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Moreover, the viability of compute as a governance node may be challenged by developments in hardware and software, which could reduce the need for large-scale data center usage (Sastry et al., 2024; Pilz et al., 2024). These proposals should therefore be complemented by other regulatory measures as required.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 40"
+    },
+    {
+      "id": "P45",
+      "criterion": "robustness-and-flexibility",
+      "quote": "This method allows for more flexible and context-sensitive regulation than broad brush policies (like denying chips). Regulation could adapt to the rapidly evolving landscape of AI development and deployment while ensuring compliance with established legal and ethical standards.",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 60"
+    },
+    {
+      "id": "P46",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Regulatory thresholds (like a training compute threshold of 1026 operations) or listbased controls on technologies, such as those used in export controls, can become outdated fairly quickly. This applies in both directions: changing circumstances might mean that controls are either too loose—e.g., because a new technology has not yet been controlled, or an old technology has become newly riskier—or too strict—e.g., because a controlled item is freely attainable on the open market (Mastanduno 1992).",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 71"
+    },
+    {
+      "id": "P47",
+      "criterion": "robustness-and-flexibility",
+      "quote": "If compute providers become enforcement points (see §4.5 ), a developer might opt to integrate vertically, building its own datacenters or moving to compute providers in jurisdictions where it expects favorable enforcement.",
+      "file": "Pacing The Frontier: An Agenda.webarchive",
+      "where": "§5.1"
+    },
+    {
+      "id": "P48",
+      "criterion": "robustness-and-flexibility",
+      "quote": "Then keeping tabs on the rest of the smaller clusters and taking measures to avoid them being possibly used in a covert project. We are not confident in the modelling of this concentration in datacenter sizes, so the exact cutoffs and interventions may need to be different.",
+      "file": "Verification Plan - AI 2040 Plan A.pdf",
+      "where": "p. 1"
+    },
+    {
+      "id": "P49",
+      "criterion": "invasiveness-for-labs",
+      "quote": "It requires no new technology and exposes relatively little, because providers report numbers they already hold.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Introduction"
+    },
+    {
+      "id": "P50",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Records of who trains what, and when, become a target for espionage.",
+      "file": "Website text.md",
+      "where": "Cloud workload metering, Failure scenarios"
+    },
+    {
+      "id": "P51",
+      "criterion": "invasiveness-for-labs",
+      "quote": "For example, high-level compute utilization data could be made available to regulators upon request, while detailed retained information may be kept confidential unless required for enforcement or legal proceedings.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 15"
+    },
+    {
+      "id": "P52",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Spot checks (including those triggered by reports or events that raise suspicion) may be adequate for less risky activities, while continuous monitoring to ensure that customer-submitted records are accurate may be mandated for riskier ones.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 16"
+    },
+    {
+      "id": "P53",
+      "criterion": "invasiveness-for-labs",
+      "quote": "On the most basic level, regulation could be crafted to require providers to refrain from providing compute to developers to train a model above a certain threshold until the developer proves they have taken appropriate regulatory steps, such as notifying the government of a large training run or obtaining relevant approvals.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 17"
+    },
+    {
+      "id": "P54",
+      "criterion": "invasiveness-for-labs",
+      "quote": "For example, rather than reporting all metrics to the US government, compute providers could instead only report when they have reasonable grounds to suspect a violation of regulations or standards has occurred.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 33"
+    },
+    {
+      "id": "P55",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Since the AI developer and the compute provider are essentially the same entity, they may be incentivized to collude, weakening the verification and enforcement capabilities provided by an independent compute provider. In such cases, prudential regulations, whistleblower schemes, or even direct inspections by the regulator may be necessary to ensure adequate supervision.",
+      "file": "2403.08501v2.pdf",
+      "where": "p. 39"
+    },
+    {
+      "id": "P56",
+      "criterion": "invasiveness-for-labs",
+      "quote": "We note that this information would likely be both strategically and commercially sensitive. A regulator aggregating such information would have great insight into the state of frontier capabilities and their attendant commercial and national security opportunities and risks. This information would be a uniquely attractive target for commercial and sovereign espionage.",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 40"
+    },
+    {
+      "id": "P57",
+      "criterion": "invasiveness-for-labs",
+      "quote": "For example, required reporting from cloud providers on customer usage could reveal sensitive information about companies or individuals. This visibility may reveal information about computational activities in which individuals have a legitimate privacy interest,121 or in which companies have a trade secret interest.",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 62"
+    },
+    {
+      "id": "P58",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Take KYC for cloud AI training: applying KYC only to direct purchasers of large amounts of cloud AI compute capacity (as Executive Order 14110 proposes) would impose almost no privacy burdens on consumers. KYC could also feasibly draw on indicators already readily available—such as chip hours, types of chips, and how GPUs are networked—preserving privacy for compute providers and consumers (Egan and Heim 2023).",
+      "file": "2402.08797v1.pdf",
+      "where": "p. 70"
+    },
+    {
+      "id": "P59",
+      "criterion": "invasiveness-for-labs",
+      "quote": "Depending on the mix of verification methods adopted, some Parties may use analogous methods, building on the light-touch monitoring that is common practice for cloud computing providers to collect about customer workloads.",
+      "file": "MIRI agreement.pdf",
+      "where": "p. 32"
+    }
+  ]
+}
