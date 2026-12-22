@@ -1,6 +1,6 @@
 # Website text
 
-*The wording shown on the pacing explorer website. Scores, their justifications and their confidence come from the scoring round in force (`Scoring/Rounds/`, the file `Scores for the site.json`; the method is in `Scoring method.md`, Part 2). Stances come from the "Step 1" table of each background mapping; sources come from each mapping's "Sources" list. Edit the text here, not in the site's code.*
+*The wording shown on the pacing explorer website. Scores, their justifications and their confidence come from the scoring round in force (`Scoring/Rounds/`, the file `Scores for the site.json`; the method is in `Scoring method.md`). Stances come from the "Step 1" table of each background mapping; sources come from each mapping's "Sources" list. Edit the text here, not in the site's code.*
 
 ## Site title
 
@@ -653,7 +653,7 @@ We score each verification mechanism on the criteria below, shown on five-point 
 
 **How a score is produced.** The scores are produced by an AI model which follows a written procedure, fixed before any score is given. For each mechanism, a first run of the model copies, word for word, the passages of the mechanism's page and of its sources that bear on each criterion, and a script confirms that every passage appears in its source. Five separate runs then score the mechanism from these passages alone, without seeing each other's answers, the scores of other mechanisms or any earlier score. The score shown is the middle one of the five, and the explanation shown with it is that of the first run which gave that score. Confidence is high when the five runs gave the same score, medium when they were within one level of each other, and low otherwise.
 
-**What has been checked.** In the procedure, one of the authors then checks every score against the passages. The scores shown have not yet had this check. While agreement between runs shows that the model is consistent, it does not show that the model is right, and each score should therefore be read as a model's reading of the sources. The full method, the prompts and the record of every run are in [the method folder of the site's repository](https://github.com/AntiliaV/verifying-pacing-agreements/tree/main/method).
+**How to read a score.** While agreement between runs shows that the model is consistent, it does not show that the model is right, and each score should therefore be read as a model's reading of the sources. The full method, the prompts and the record of every run are in [the method folder of the site's repository](https://github.com/AntiliaV/verifying-pacing-agreements/tree/main/method).
 
 **Expected behaviours.** For four actors (AI labs, chip and cloud firms, a leading state, a trailing state), we state whether we expect them to *cooperate*, *circumvent* (comply on paper while evading in practice) or *undermine* (work to weaken the rule).
 

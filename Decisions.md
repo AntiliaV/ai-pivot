@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-22 — The method texts hold only the method in force, with no work in progress
+
+Antilia's decisions. `Scoring method.md` now holds one method, called "the method": the method agreed on 12 Nov was removed from it (its text is in this repository's history, commit 4fdd480 and earlier; its scores stay in the background mappings), as were the list of changes from it, the tags not yet recorded and every "not yet". "How we score" on the site no longer says the scores are unchecked; so as not to imply a check, it no longer mentions the check at all. Status lives in the round records and the trackers (guide section 13, item 8).
+
 ### 2026-12-22 — The site shows the scores of the revised method; `Scoring method.md` rewritten to be read on its own
 
 Antilia's decisions. The scores of the round of 22 Dec (five criteria, model's medians, no human check, method not yet agreed by the group) replace the earlier scores on the site, so that Ernest sees what the procedure produces; "How we score" says how they are made and that they are unchecked. `Scoring method.md` keeps both methods; Part 2 now stands alone, with terms, a worked example and what is unchecked; setting, scales and rules of use unchanged. Touched: `Website text.md`, site data, pages, validator, self-checks, `scoring.py` (new step `site`), guide section 13.
