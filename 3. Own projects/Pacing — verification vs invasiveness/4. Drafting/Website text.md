@@ -12,7 +12,7 @@ An agreement to pace frontier AI development asks its participants to accept lim
 
 The difficulty is that the information needed to demonstrate compliance can itself be sensitive. A government may want evidence about a rival’s computing capacity without giving that rival access to its own facilities. A company may accept independent scrutiny while seeking to protect its research and security arrangements. An agreement must provide enough visibility to make restraint credible on terms that participants have reason to accept and maintain.
 
-This site develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how tradeoffs between verification and invasiveness affect the prospects for pacing AI development. This site's central question is practical: for the pacing proposals (and rules) under consideration, what could a verification package establish, what would remain unverified, and what would gaining more assurance ask of relevant parties? Pacing proposals provide starting points for the discussion. The analysis gradually decomposes them into their respective verification objectives, which can then be checked by verification mechanisms. Verification mechanisms differ not only in what they check but also in strategic considerations, namely intrusiveness, cost and feasibility. The mechanism assessments and package builder allow these strategic questions to be explored more in depth.
+This site develops one part of the research agenda in [*Pacing the Frontier*](https://pacing.tech/): understanding how tradeoffs between verification and invasiveness affect the prospects for pacing AI development. **This site's central question is practical: for the pacing proposals (and rules) under consideration, what could a verification package establish, what would remain unverified, and what would gaining more assurance ask of relevant parties?** Pacing proposals provide starting points for the discussion. The analysis gradually decomposes them into their respective verification objectives, which can then be checked by verification mechanisms. Verification mechanisms differ not only in what they check but also in strategic considerations, namely intrusiveness, cost and feasibility. The mechanism assessments and package builder allow these strategic questions to be explored more in depth.
 
 [Figure: From pacing proposal to verification package]
 
@@ -74,9 +74,9 @@ Each verification mechanism adopted in a package helps verify compliance, and to
 
 ## Executive summary
 
-Any credible, substantive and sustained agreement to pace frontier AI development must be accompanied by solid verification mechanisms, irrespective of the specific pacing policy adopted. This site compares mechanisms for verifying such an agreement, and what each verification mechanism would ask of governments, AI developers and infrastructure providers.
+Any credible, substantive and sustained agreement to pace frontier AI development must be accompanied by a robust verification strategy. This site asks: for a given pacing proposal, what could verification establish, what would remain unverified, and what would gaining more assurance ask of relevant parties? We answer this question by comparing mechanisms for verifying pacing rules, and how separate mechanisms could be combined to form a verification package.
 
-The site addresses three practical policy questions:
+Examples of practical policy questions the site can help answer include:
 
 - **Which verification mechanisms do most proposals depend on, and what does each ask of AI labs and governments?** The mechanisms that the selected proposals rely on are ranked, and each has its own page: what it establishes, how actors are expected to respond, its failure scenarios and the burden it places on government.
 - **A pacing proposal or bill is on my desk. What would verifying it take, and what would still be unverified?** Tick the rules it imposes; the package builder shows which mechanisms bear on them, which objectives they establish and which stay open.
