@@ -50,7 +50,6 @@ With Ernest Lo and Charles Dillon; at least one day a week. The project's conver
 
 **Scores of the new scoring method put on the site on 22 Dec (see `Decisions.md`; guide section 13).** Waiting for her:
 
-- The label "Spares beneficial work" for the method's Targeting criterion: Claude recommends keeping it; she has not said.
 - Burden on government is now Heavy (4 or 5) for every mechanism but the interconnect bandwidth cap, because every score is given for an agreement between states. With equal weights, the suggested package for four of the five proposals is now the ledger with metering, where it was metering alone.
 
 **Main page restructured on 21 Dec (Introduction, Methodology, section 03, proposals as records; see `Decisions.md`).** Waiting for her:

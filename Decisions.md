@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-22 — The method agreed on 12 Nov archived; "Spares beneficial work" confirmed
+
+Antilia's decisions. A word-for-word copy of the scoring method agreed on 12 Nov is in `Archive/` (`2026-12-22 — Pacing — scoring method agreed 12 Nov 2026 (replaced by the current method).md`), because `Scoring method.md` no longer holds it and the background mappings' "Step 1" tables still follow it. The site keeps the label "Spares beneficial work" for the Targeting criterion.
+
 ### 2026-12-22 — The method texts hold only the method in force, with no work in progress
 
 Antilia's decisions. `Scoring method.md` now holds one method, called "the method": the method agreed on 12 Nov was removed from it (its text is in this repository's history, commit 4fdd480 and earlier; its scores stay in the background mappings), as were the list of changes from it, the tags not yet recorded and every "not yet". "How we score" on the site no longer says the scores are unchecked; so as not to imply a check, it no longer mentions the check at all. Status lives in the round records and the trackers (guide section 13, item 8).
