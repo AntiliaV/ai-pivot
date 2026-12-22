@@ -6,6 +6,14 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-22 — Executive summary rewritten; passages stay private; proposal workflow also names Opus 5.6
+
+Antilia's decisions. (1) The executive summary is her new text: it states the site's question and how it is answered, then gives the three policy questions as examples; the central question is in bold in the Introduction. (2) Passages quoted from sources stay out of the public repository (file, page and length only). (3) The proposal prompts and `proposals.py` name Claude Opus 5.6 for runs from now on; the frozen reading prompt's wording is unchanged, and the site's mapping still comes from the runs of 20 December, which reported Opus 5.5. (4) `CLAUDE.md` records the method folder as the one exception to keeping `4. Drafting/` private.
+
+### 2026-12-22 — Decisions of 20 and 21 December that had not been logged (added after a check)
+
+(1) 20 Dec, package page: the two sections on rules and on what can be verified became one, "Pacing rules split into verification objectives: what can and cannot be verified?", with rules that open and close (her sketch); for a proposal it gives two counts, all its rules and its main limits alone. (2) 20 Dec, declined: the one-page summaries by a collaborator and the one-page `AI 2040 Plan A.pdf` are left out of the proposal runs. (3) 20 Dec: prompt version 4 was tested and not put in force, because its status question gave different answers by kind of text. (4) 21 Dec, Figure 1: one bracket only, under verification mechanisms and verification package, labelled "Strategic considerations & tradeoffs"; she declined a bracket under the first three boxes and naming intrusiveness, cost and feasibility there. (5) 21 Dec, declined for now: trying the block prompt on a proposal not yet on the site.
+
 ### 2026-12-22 — Method folder published; scoring model fixed on Opus 5.6; fifth Methodology subsection
 
 Antilia's decisions. (1) `method/` in the public repository now holds copies of the method documents, made by `tools/publish_method.py`, so that collaborators and readers can see how results are produced. Quoted passages and people's names are left out. This is an exception to the rule that nothing from `4. Drafting/` is published. (2) The scoring method names Claude Opus 5.6, the model the runs now report; the round of 22 December is the first under it. (3) Methodology gains "How strategic considerations and tradeoffs are analysed", and a one-sentence opening.
