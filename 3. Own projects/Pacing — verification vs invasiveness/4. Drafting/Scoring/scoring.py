@@ -22,7 +22,7 @@ HERE = Path(__file__).resolve().parent
 METHOD = HERE.parent / "Scoring method.md"
 INPUTS = HERE.parent.parent / "0. Inputs"
 WEBSITE_TEXT = HERE.parent / "Website text.md"
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 RUNS = 5
 # Criteria where 5 is the heaviest, as the method says under the table.
 REVERSE = {"regulatory-burden", "invasiveness-for-labs"}

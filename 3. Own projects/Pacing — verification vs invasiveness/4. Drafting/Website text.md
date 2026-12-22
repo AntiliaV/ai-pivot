@@ -72,6 +72,14 @@ Each verification mechanism adopted in a package helps verify compliance, and to
 - **Supported:** a mechanism in the package adds evidence, but cannot show it alone.
 - **Open:** no mechanism in the package bears on it.
 
+### How strategic considerations and tradeoffs are analysed
+
+What a verification mechanism can establish is only part of its assessment. Verification also has to be accepted and kept up by those it applies to. For each verification mechanism we therefore record what it asks of each party, how different actors can be expected to respond to it (cooperate, circumvent or undermine), and three costs: how intrusive it is for AI labs, how heavy a burden it places on government, and how soon it could be in place.
+
+A verification package takes these from its mechanisms, on the worst case: it is as intrusive as its most intrusive mechanism, as costly as its most burdensome one, and available only when its slowest one is.
+
+The tradeoff is between these three and assurance, the share of verification objectives a package establishes. The package builder does not settle it. The reader chooses how much weight to give each, and the builder shows which packages no other package beats. How the scores are produced is set out in “How we score” in the appendix.
+
 ## Executive summary
 
 Any credible, substantive and sustained agreement to pace frontier AI development must be accompanied by a robust verification strategy. This site asks: for a given pacing proposal, what could verification establish, what would remain unverified, and what would gaining more assurance ask of relevant parties? We answer this question by comparing mechanisms for verifying pacing rules, and how separate mechanisms could be combined to form a verification package.

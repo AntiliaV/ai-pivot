@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-22 — Method folder published; scoring model fixed on Opus 5.6; fifth Methodology subsection
+
+Antilia's decisions. (1) `method/` in the public repository now holds copies of the method documents, made by `tools/publish_method.py`, so that collaborators and readers can see how results are produced. Quoted passages and people's names are left out. This is an exception to the rule that nothing from `4. Drafting/` is published. (2) The scoring method names Claude Opus 5.6, the model the runs now report; the round of 22 December is the first under it. (3) Methodology gains "How strategic considerations and tradeoffs are analysed", and a one-sentence opening.
+
 ### 2026-12-22 — Revised scoring method run on all five mechanisms (trial; nothing changed on the site)
 
 Antilia asked for the draft method to be run on the four mechanisms it had not been tried on. Done as the round of 22 December: four new evidence sheets (235 passages, all found word for word), 25 scoring runs, none flagged. Every run reported its model as `claude-opus-5-6`, where the method names Opus 5.5, so the ledger was scored again too; its robustness came out at 3, against 4 on 20 December. `scoring.py` now makes the prompts itself, and both scripts' passage check ignores a dash that ends a line. Still open: the human check, the group's agreement, and which model the method fixes.
