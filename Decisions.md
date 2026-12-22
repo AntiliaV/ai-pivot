@@ -6,6 +6,10 @@
 
 ------------------------------------------------------------------------
 
+### 2026-12-22 — Public READMEs carry nothing dated; the scoring review is not published
+
+Antilia's decisions. The READMEs of the public repository stay general introductions: no dated status and no account of which run happened when; an exception needs her agreement. The status paragraph was removed from `method/README.md` and its section on the model cut to one line. `Scoring criteria in other projects (review).md` was removed from the public repository as not helpful there; it stays in the drafting folder. It had been public since about 14:00 that day, and it remains in the repository's history.
+
 ### 2026-12-22 — Executive summary rewritten; passages stay private; proposal workflow also names Opus 5.6
 
 Antilia's decisions. (1) The executive summary is her new text: it states the site's question and how it is answered, then gives the three policy questions as examples; the central question is in bold in the Introduction. (2) Passages quoted from sources stay out of the public repository (file, page and length only). (3) The proposal prompts and `proposals.py` name Claude Opus 5.6 for runs from now on; the frozen reading prompt's wording is unchanged, and the site's mapping still comes from the runs of 20 December, which reported Opus 5.5. (4) `CLAUDE.md` records the method folder as the one exception to keeping `4. Drafting/` private.
